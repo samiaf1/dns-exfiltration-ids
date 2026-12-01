@@ -1,0 +1,97 @@
+====================================================================================================
+LEAVE-ONE-TOOL-GROUP-OUT EVALUATION — DNS exfiltration detector (v2, tie-safe threshold)
+FAST=False | benign hosts=6118 (split by host 70/10/20) | benign rows train=752,595 val=18,978 test=26,053 | benign TEST hosts=1224
+Threshold per fold: 99th percentile of benign VALIDATION scores; alarm only if score > threshold (tie-safe, so validation FPR <= 1%). Test hosts/tools never used for calibration.
+LightGBM 200 trees, lr 0.05, 63 leaves, class_weight=balanced.
+====================================================================================================
+
+OVERALL RESULTS (each unseen tool group tested once; benign counted once)
+                         set accuracy precision  recall      F1     FPR mean_AUC worst_tool_recall          worst_tool mean_FP_hosts
+         A all-29 (baseline)   76.30%    99.97%  75.53%  86.05%   0.60%   0.9308            54.53%             dnscat2   95.3 / 1224
+                    B no-TTL   87.74%    99.95%  87.38%  93.24%   1.23%   0.9659            66.55%        cobaltstrike  150.7 / 1224
+   S lexical (no rate feats)   84.61%    99.97%  84.12%  91.36%   0.76%   0.8820            55.75%           ozymandns  106.3 / 1224
+            C lexical + rate   99.96%    99.99%  99.97%  99.98%   0.45%   0.9998            99.86% ggy666 (dnspot+tcp)   57.9 / 1224
+   C2 C without packet sizes   99.96%    99.99%  99.97%  99.98%   0.31%   0.9998            99.86% ggy666 (dnspot+tcp)   46.7 / 1224
+D = C OR benign-only anomaly   99.92%    99.95%  99.97%  99.96%   1.50%      NaN            99.87% ggy666 (dnspot+tcp)  147.6 / 1224
+
+OVERALL CONFUSION MATRICES
+
+  A all-29 (baseline)
+                    predicted benign   predicted attack
+    actual benign             25,897                156
+    actual attack            192,230            593,307
+
+  B no-TTL
+                    predicted benign   predicted attack
+    actual benign             25,733                320
+    actual attack             99,165            686,372
+
+  S lexical (no rate feats)
+                    predicted benign   predicted attack
+    actual benign             25,854                199
+    actual attack            124,740            660,797
+
+  C lexical + rate
+                    predicted benign   predicted attack
+    actual benign             25,937                116
+    actual attack                231            785,306
+
+  C2 C without packet sizes
+                    predicted benign   predicted attack
+    actual benign             25,973                 80
+    actual attack                234            785,303
+
+  D = C OR benign-only anomaly
+                    predicted benign   predicted attack
+    actual benign             25,661                392
+    actual attack                226            785,311
+
+PER TOOL RECALL (rows = unseen tool group, columns = model)
+set                   A all-29 (baseline)  B no-TTL  S lexical (no rate feats)  C lexical + rate  C2 C without packet sizes  D = C OR benign-only anomaly
+held_out                                                                                                                                                 
+cobaltstrike                       66.09%    66.55%                     66.57%            99.98%                     99.99%                        99.98%
+dns2tcp                            83.42%    83.42%                     83.42%            99.98%                     99.98%                        99.98%
+dnscat2                            54.53%   100.00%                    100.00%           100.00%                    100.00%                       100.00%
+dnsexfiltrator(+mod)               99.03%    98.76%                     99.91%           100.00%                    100.00%                       100.00%
+ggy666 (dnspot+tcp)                80.74%   100.00%                     99.92%            99.86%                     99.86%                        99.87%
+iodine                             69.00%    69.38%                     69.94%           100.00%                    100.00%                       100.00%
+ozymandns                         100.00%   100.00%                     55.75%           100.00%                    100.00%                       100.00%
+
+PER TOOL FPR (rows = unseen tool group, columns = model)
+set                   A all-29 (baseline)  B no-TTL  S lexical (no rate feats)  C lexical + rate  C2 C without packet sizes  D = C OR benign-only anomaly
+held_out                                                                                                                                                 
+cobaltstrike                        0.51%     1.31%                      1.19%             0.23%                      0.17%                         1.29%
+dns2tcp                             0.48%     1.20%                      0.70%             0.36%                      0.24%                         1.42%
+dnscat2                             1.04%     1.36%                      0.69%             0.37%                      0.20%                         1.44%
+dnsexfiltrator(+mod)                0.65%     1.41%                      0.69%             0.68%                      0.16%                         1.73%
+ggy666 (dnspot+tcp)                 0.75%     1.26%                      0.54%             0.40%                      0.92%                         1.46%
+iodine                              0.46%     1.10%                      0.62%             0.35%                      0.18%                         1.41%
+ozymandns                           0.32%     0.96%                      0.91%             0.74%                      0.30%                         1.80%
+
+PER TOOL F1 (rows = unseen tool group, columns = model)
+set                   A all-29 (baseline)  B no-TTL  S lexical (no rate feats)  C lexical + rate  C2 C without packet sizes  D = C OR benign-only anomaly
+held_out                                                                                                                                                 
+cobaltstrike                       79.54%    79.80%                     79.83%            99.97%                     99.98%                        99.87%
+dns2tcp                            90.87%    90.72%                     90.82%            99.92%                     99.94%                        99.71%
+dnscat2                            70.49%    99.88%                     99.94%            99.96%                     99.98%                        99.87%
+dnsexfiltrator(+mod)               99.43%    99.20%                     99.87%            99.91%                     99.98%                        99.78%
+ggy666 (dnspot+tcp)                89.28%    99.88%                     99.91%            99.89%                     99.84%                        99.80%
+iodine                             81.61%    81.81%                     82.25%            99.97%                     99.98%                        99.86%
+ozymandns                          99.93%    99.80%                     71.41%            99.84%                     99.94%                        99.62%
+
+PER TOOL BENIGN HOSTS WITH A FALSE ALARM (out of 1224 unseen benign hosts)
+set                   A all-29 (baseline)  B no-TTL  S lexical (no rate feats)  C lexical + rate  C2 C without packet sizes  D = C OR benign-only anomaly
+held_out                                                                                                                                                 
+cobaltstrike                           88       166                        146                40                         23                           136
+dns2tcp                                91       145                         99                47                         43                           136
+dnscat2                               126       166                         99                54                         28                           143
+dnsexfiltrator(+mod)                   94       168                        101                89                         26                           175
+ggy666 (dnspot+tcp)                   127       170                         96                57                        131                           149
+iodine                                 76       116                         88                49                         27                           138
+ozymandns                              65       124                        115                69                         49                           156
+
+NOTE: in every test fold the held-out attack rows (65k-145k) outnumber benign test rows (~26k),
+so accuracy/precision/F1 reflect that mix. For deployment, FPR on unseen benign hosts and
+recall on unseen tools are the meaningful numbers.
+
+Total runtime: 6.2 min | files in /Users/kamal/Desktop/loto_final

@@ -1,0 +1,30 @@
+{
+  "features": [
+    "character_entropy",
+    "conv_freq_vowels_consonants",
+    "distinct_A_records",
+    "dns_domain_name_length",
+    "dns_subdomain_name_length",
+    "duration",
+    "max_continuous_alphabet_len",
+    "max_continuous_consonants_len",
+    "max_continuous_numeric_len",
+    "max_continuous_same_alphabet_len",
+    "numerical_percentage",
+    "vowels_consonant_ratio",
+    "sub_hex_ratio",
+    "sub_pure_hex",
+    "sub_b32_ratio",
+    "sub_digit_ratio",
+    "sub_n_labels",
+    "sub_max_label",
+    "sub_mean_label",
+    "sub_std_label",
+    "sub_frac_long_labels",
+    "sld_queries_per_min",
+    "sld_unique_subs_per_min",
+    "sld_unique_ratio"
+  ],
+  "threshold": 0.5,
+  "threshold_1pct_fpr": 2.946278246169398e-07
+}

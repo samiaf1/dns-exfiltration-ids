@@ -1,0 +1,43 @@
+CICIDS-2018 files: 10
+
+Friday-02-03-2018_TrafficForML_CICFlowMeter.csv rows: 1,048,575  port 445:  41,706
+Friday-16-02-2018_TrafficForML_CICFlowMeter.csv rows: 1,048,575  port 445:       0
+Friday-23-02-2018_TrafficForML_CICFlowMeter.csv rows: 1,048,575  port 445:  55,991
+Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv rows: 7,948,748  port 445: 430,293
+Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv rows:   331,125  port 445:  14,734
+Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv rows: 1,048,575  port 445:  57,168
+Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv rows: 1,048,575  port 445:  50,261
+Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv rows: 1,048,575  port 445:  40,304
+Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv rows: 1,048,575  port 445:      51
+Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv rows:   613,104  port 445:  21,287
+
+Total flows in CICIDS-2018: 16,233,002 | port 445: 711,795
+
+=== Port-445 flows by label (model trained on 2017 only, never saw 2018) ===
+                flows  layer1_flagged  exfil_shaped  labelled_EXFIL  layer1_%  EXFIL_%
+Label                                                                                 
+Benign         706330          286150             0               0     40.51      0.0
+Infilteration    5465            2196             0               0     40.18      0.0
+
+=== Benign port-445 traffic, cross-dataset (train 2017 -> test 2018) ===
+Benign flows                 : 706,330
+Layer 1 false positive rate  : 40.51%   (2017 unseen days: 0.8%)
+Layer 1+2 labelled EXFIL     : 0 (0.000%)
+-> EXFIL alerts per 1M benign SMB flows: 0  (these go to Layer 3 for triage)
+
+Per day:
+                       flows  layer1_pct  exfil_pct
+day                                                
+Friday-02-03-2018      41706      39.714        0.0
+Friday-23-02-2018      55991      38.322        0.0
+Thuesday-20-02-2018   430293      41.021        0.0
+Thursday-01-03-2018    11555      50.783        0.0
+Thursday-15-02-2018    57168      38.320        0.0
+Thursday-22-02-2018    50261      39.627        0.0
+Wednesday-14-02-2018   40304      36.711        0.0
+Wednesday-21-02-2018      51     100.000        0.0
+Wednesday-28-02-2018   19001      47.787        0.0
+
+Benign flows that moved >=1MB out: 0 -> labelled EXFIL: 0
+
+Saved /Users/kamal/Desktop/dns-exfiltration-ids/cicids2018_port445_scored.csv

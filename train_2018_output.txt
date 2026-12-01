@@ -1,0 +1,32 @@
+2018 benign port-445 flows: 706,330 | other labels: 5,465
+2017 benign port-445 flows: 1,932
+
+=== Leave-One-Day-Out on CICIDS-2018 benign ===
+Held-out day              train     test  FP rate
+Friday-02-03-2018       664,624   41,706    1.14%
+Friday-23-02-2018       650,339   55,991    1.40%
+Thuesday-20-02-2018     276,037  430,293    0.47%
+Thursday-01-03-2018     694,775   11,555    4.07%
+Thursday-15-02-2018     649,162   57,168    1.22%
+Thursday-22-02-2018     656,069   50,261    1.11%
+Wednesday-14-02-2018    666,026   40,304    1.36%
+Wednesday-21-02-2018                  51   (too few flows, skipped)
+Wednesday-28-02-2018    687,329   19,001    2.86%
+
+Mean FP on unseen 2018 days: 1.70%  (flow-weighted 0.87%)
+
+=== Cross-dataset, reverse direction (train 2018 -> test 2017) ===
+FP on 2017 benign port-445 : 48.19%
+Flagged on 2018 non-benign labels (5,465 flows): 1.81%
+
+=== Lab traffic scored by the 2018-trained model ===
+set                               flows  big (>=1MB out)  L1 flagged  EXFIL
+R1 attack (50MB x 6 tools)           81               20          39     20
+R2 attack (1-100MB, mget)            34               26          26     26
+R2 benign Mac (mixed work)           10                3           5      0
+R3 benign Mac (downloads)            10                5           5      5
+
+Attack sessions that moved >=1MB: 46 -> labelled EXFIL: 46
+Attack noise (<1MB): 69 -> L1 flagged: 19
+
+Saved smb_if_v3_2018.pkl / smb_scaler_v3_2018.pkl (v2 models untouched)
