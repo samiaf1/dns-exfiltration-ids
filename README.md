@@ -1,29 +1,35 @@
-# DNS Exfiltration Detection — LightGBM Model
+# DNS Exfiltration Detection using Machine Learning
 
-## Project Overview
-A machine learning-based Intrusion Detection System (IDS) that detects DNS data exfiltration attacks using a LightGBM binary classifier.
-
-## Model Performance
-- **AUC: 1.0000** on held-out test set
-- Zero false positives, zero false negatives
-- Live lab test: scored 0.80–0.81 against real dnscat2 attack traffic
-
-## Approach
-- **Algorithm:** LightGBM gradient boosting
-- **Split:** 60% train / 20% validation / 20% test
-- **Features:** 29 flow-based features (TTL statistics, packet sizes, domain entropy, etc.)
-- **Top signal:** TTL behavior explains 55.8% of model gain
-
-## Files
-| File | Description |
-|---|---|
-| `Lightgmb_validation.ipynb` | Full training pipeline — data loading, split, training, evaluation |
-| `dns_lgbm_model_v2.txt` | Trained LightGBM model (native .txt format) |
-| `confusion_matrix_v2.png` | Test set confusion matrix |
-| `feature_importance_final.png` | Feature importance heatmap |
+Detecting data exfiltration over DNS tunnels, validated with Leave-One-Tool-Out so results
+reflect real generalization to unseen tools — not memorization of the training set.
 
 ## Dataset
-DNS Exfiltration Dataset — flow-based features from dnscat2, iodine, cobaltStrike, dns2tcp, and benign traffic.
+9 DNS-tunnel tools + benign traffic (~797k benign, ~785k malicious flows).
+Sources: Daumel/dns-exfiltration-dataset and ggyggy666/DNS-Tunnel-Datasets.
 
-## Live Testing
-Deployed on an IDS VM and tested against real dnscat2 attack in a lab environment (Kali attacker → Ubuntu victim). Model correctly flagged all attack traffic.
+## Key results (Leave-One-Tool-Out, mean +/- std over 5 seeds)
+| Model | Recall (unseen tools) | Worst tool | False-positive rate |
+|---|---|---|---|
+| A - original 29 features | 73.2% | 50.7% | 0.49% |
+| B - drop TTL | 86.3% | 60.0% | 1.02% |
+| C - domain-shape + query rate | 99.98% | 99.93% | 0.76% |
+| C2 - final model | 99.98% | 99.94% | 0.47% |
+
+Random splits gave a misleading ~100% due to train/test leakage. Under strict LOTO the naive
+model fails on unseen tools; the final model (C2) detects 99.98% of attacks from tools never
+seen in training, at 0.47% false positives.
+
+## Live deployment
+The trained model was deployed on the IDS and flagged a live DNS tunnel it never trained on
+(new domain, random subdomains): 280/300 queries detected at max confidence.
+
+## Files
+- scripts/loto_final.py - LOTO validation with full metrics
+- scripts/live_detect.py - deployment detector (scores a captured pcap)
+- results/ - metric tables
+- models/c2_model/ - saved model + metadata
+
+## Next steps
+- Cross-dataset test (CIC-Bell-DNS-EXF-2021, independent source)
+- Throttled-tunnel robustness test
+- Per-tool comparison vs DNSSEC
