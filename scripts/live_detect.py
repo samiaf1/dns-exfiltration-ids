@@ -24,6 +24,27 @@ def reg(d):
 def sub(d, s):
     d, s = d.rstrip('.'), s.rstrip('.'); return d[:-len(s)].rstrip('.') if s and d.endswith(s) else d
 
+def raw_dns(p, ts, src, dst):
+    # fallback when dpkt fails on non-UTF-8 names (e.g. iodine raw encoding)
+    if len(p) < 12: return
+    did = int.from_bytes(p[0:2], 'big'); qr = p[2] >> 7; qd = int.from_bytes(p[4:6], 'big')
+    if qr == 0:
+        if qd == 0: return
+        off, labels = 12, []
+        while off < len(p):
+            n = p[off]
+            if n == 0 or n >= 0xC0: break
+            labels.append(p[off+1:off+1+n].decode('latin-1')); off += 1 + n
+        nm = '.'.join(labels)
+        if not nm: return
+        i = len(rows)
+        rows.append({"ts": ts, "src": src, "domain": nm, "sld": reg(nm), "dur": 0.0, "arec": 0})
+        pend[(src, dst, did)] = (i, ts)
+    else:
+        key = (dst, src, did)
+        if key in pend:
+            i, qts = pend.pop(key); rows[i]["dur"] = max(ts - qts, 0.0)
+
 rows, pend = [], {}
 with open(PCAP, "rb") as fh:
     magic = fh.read(4); fh.seek(0)
@@ -37,10 +58,13 @@ with open(PCAP, "rb") as fh:
             if tr.dport != 53 and tr.sport != 53: continue
             payload = tr.data
             if isinstance(tr, dpkt.tcp.TCP) and len(payload) > 2: payload = payload[2:]
-            dns = dpkt.dns.DNS(payload)
             src, dst = '.'.join(map(str, ip.src)), '.'.join(map(str, ip.dst))
+            try:
+                dns = dpkt.dns.DNS(payload)
+            except UnicodeDecodeError:
+                raw_dns(payload, ts, src, dst); continue
             if dns.qr == dpkt.dns.DNS_Q and dns.qd:
-                nm = dns.qd[0].name; nm = nm.decode() if isinstance(nm, bytes) else nm
+                nm = dns.qd[0].name; nm = nm.decode('latin-1') if isinstance(nm, bytes) else nm
                 i = len(rows)
                 rows.append({"ts": ts, "src": src, "domain": nm, "sld": reg(nm), "dur": 0.0, "arec": 0})
                 pend[(src, dst, dns.id)] = (i, ts)
@@ -50,9 +74,12 @@ with open(PCAP, "rb") as fh:
                     i, qts = pend.pop(key)
                     rows[i]["dur"] = max(ts - qts, 0.0)
                     rows[i]["arec"] = sum(1 for rr in dns.an if rr.type == dpkt.dns.DNS_A)
-        except Exception:
+        except Exception as _e:
+            import collections as _c; ERR=globals().setdefault('ERR',_c.Counter())
+            ERR[type(_e).__name__+': '+str(_e)[:60]]+=1
             continue
 
+print("SKIPPED:",dict(globals().get("ERR",{})))
 if not rows:
     sys.exit("No DNS queries found in the capture.")
 df = pd.DataFrame(rows)
