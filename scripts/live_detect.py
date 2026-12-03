@@ -24,6 +24,20 @@ def reg(d):
 def sub(d, s):
     d, s = d.rstrip('.'), s.rstrip('.'); return d[:-len(s)].rstrip('.') if s and d.endswith(s) else d
 
+def dns_ok(p):
+    # structural check: rejects non-DNS payloads on port 53, accepts raw 8-bit names (iodine)
+    if len(p) < 17 or ((p[2] >> 3) & 0xF) != 0 or int.from_bytes(p[4:6], 'big') != 1: return False
+    off, total = 12, 0
+    while off < len(p):
+        n = p[off]
+        if n == 0: break
+        if n > 63: return False
+        off += 1 + n; total += n + 1
+        if total > 255: return False
+    else:
+        return False
+    return off + 5 <= len(p) and int.from_bytes(p[off+3:off+5], 'big') in (1, 3, 4, 255)
+
 def raw_dns(p, ts, src, dst):
     # fallback when dpkt fails on non-UTF-8 names (e.g. iodine raw encoding)
     if len(p) < 12: return
@@ -58,6 +72,7 @@ with open(PCAP, "rb") as fh:
             if tr.dport != 53 and tr.sport != 53: continue
             payload = tr.data
             if isinstance(tr, dpkt.tcp.TCP) and len(payload) > 2: payload = payload[2:]
+            if not dns_ok(payload): raise ValueError('non-DNS payload on port 53')
             src, dst = '.'.join(map(str, ip.src)), '.'.join(map(str, ip.dst))
             try:
                 dns = dpkt.dns.DNS(payload)
