@@ -7,7 +7,7 @@ PCAP = sys.argv[1]
 MDIR = os.path.expanduser(sys.argv[2] if len(sys.argv) > 2 else "~/c2_model")
 meta = json.load(open(os.path.join(MDIR, "c2_meta.json")))
 model = joblib.load(os.path.join(MDIR, "c2_model.pkl"))
-FEATS, THR = meta["features"], meta["threshold"]
+FEATS, THR = meta["features"], float(__import__("os").environ.get("THR", meta["threshold"]))
 HEX, B32 = set("0123456789abcdef"), set("abcdefghijklmnopqrstuvwxyz234567")
 
 def entropy(s):
@@ -61,7 +61,7 @@ with open(PCAP, "rb") as fh:
             src, dst = '.'.join(map(str, ip.src)), '.'.join(map(str, ip.dst))
             try:
                 dns = dpkt.dns.DNS(payload)
-            except UnicodeDecodeError:
+            except (UnicodeDecodeError, dpkt.UnpackError):
                 raw_dns(payload, ts, src, dst); continue
             if dns.qr == dpkt.dns.DNS_Q and dns.qd:
                 nm = dns.qd[0].name; nm = nm.decode('latin-1') if isinstance(nm, bytes) else nm
