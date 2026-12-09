@@ -1,0 +1,3 @@
+lab,ip,host_role,evidence
+lab_singh,172.31.1.6,resolver,"top client in every university file; forwards client queries upstream to 172.31.3.121"
+lab_singh,172.31.3.121,upstream_resolver,"only receives queries forwarded by 172.31.1.6"

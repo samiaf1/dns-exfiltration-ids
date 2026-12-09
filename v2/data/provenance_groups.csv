@@ -1,0 +1,12 @@
+source,label,tool,tool_group,lab,source_collection,lab_confidence,doc_verified,host_role,notes
+kaggle,1,iodine,iodine,lab_chen,"Chen et al., DNS covert channel detection using LSTM",documented,kaggle_readme,endpoint,"198.41.0.110-114; 2019-04-18..19; per-tool fixed answer TTL"
+kaggle,1,dns2tcp,dns2tcp,lab_chen,"Chen et al., DNS covert channel detection using LSTM",documented,kaggle_readme,endpoint,"198.41.0.127-128; 2019-04-24"
+kaggle,1,dnscat2,dnscat2,lab_chen,"Chen et al., DNS covert channel detection using LSTM",documented,kaggle_readme,endpoint,"198.41.0.129-133; 2019-04-29..05-01"
+kaggle,1,ozymandns,ozymandns,lab_chen,"Chen et al., DNS covert channel detection using LSTM",documented,kaggle_readme,endpoint,"198.41.0.134; 2019-05-06..19"
+kaggle,1,cobaltstrike,cobaltstrike,lab_chen,"Chen et al., DNS covert channel detection using LSTM",documented,kaggle_readme,endpoint,"198.41.0.135-137; 2019-06-04..05; DET and dns_shell external tests share this lab"
+kaggle,1,dnsexfiltrator,dnsexfiltrator,lab_daumel,"Kaggle dataset author's own network",documented,kaggle_readme,endpoint,"192.168.0.164; 2024-12-10"
+kaggle,1,dnsexfiltrator_modified,dnsexfiltrator,lab_daumel,"Kaggle dataset author's own network",documented,kaggle_readme,endpoint,"same host and day; modified variant (concept background: Ziza et al. 2023, not the capture source) -> same tool_group"
+kaggle,1,dnspot,dnspot,lab_gao,"Gao et al., GraphTunnel (IEEE TIFS 2024)",documented,kaggle_readme,endpoint,"192.168.117.128; 2023-09-09; Gao: simulated standard network environment"
+kaggle,1,tcp_over_dns,tcp_over_dns,lab_gao,"Gao et al., GraphTunnel (IEEE TIFS 2024)",documented,kaggle_readme,endpoint,"113.54.129.232; 2023-09-04; answer rate 53.8%"
+kaggle,0,normal:top_1_million_domains,normal,lab_gao,"Gao et al., GraphTunnel (IEEE TIFS 2024)",documented,kaggle_readme,endpoint,"192.168.68.62; 2023-08-05..06; top 1M domains limited to names WITH a subdomain; scripted crawl"
+kaggle,0,normal:university_traffic,normal,lab_singh,"Singh et al., Detecting bot-infected machines using DNS fingerprinting",documented,kaggle_readme,mixed,"172.31.x campus; Mon/Wed/Thu/Fri 8am-10pm, 2016-04-25..29; 5515 clients; resolver roles in campus_hosts.csv; answer rate 60.3%"

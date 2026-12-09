@@ -1,1 +1,8 @@
 cicids2018_port445_scored.csv
+v2/__pycache__/
+v2/data/features/
+v2/data/TEST_repaired.csv.gz
+v2/data/splits/host_counts.csv
+v2/data/splits/attack_pairs.csv
+v2/data/splits/cache_fingerprint.txt
+*.orig

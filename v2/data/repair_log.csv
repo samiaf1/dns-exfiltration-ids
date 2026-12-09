@@ -1,0 +1,155 @@
+md5,result,dirty_columns
+a02476716ad7e4f40c90808cdb6a07ff,clean,{}
+6c5f6087758b04ccdaedf88493e7ebff,clean,{}
+a8809393edf8f610f4798dbf5a89fb91,clean,{}
+70b144e91ef4e4980436b2083509e024,clean,{}
+814c0d107f5f146efcc00124b7f5fcfb,clean,{}
+dc41761c47f5a9299965a906298b679d,clean,{}
+67eac23dd5f71c9dafcbcc8ffd6c8b3f,clean,{}
+84df7e1a52016abec7c2785c78a5dab6,clean,{}
+63f1e74a4fa01b932a13e18da5b33aa1,clean,{}
+8b579a421bae58e2c57211d280a66fe2,clean,{}
+253af349f9abf48448fa5e355968226d,clean,{}
+e9aac0df2825b6cd1edcb653ea64fbc8,clean,{}
+7a6a38f6204495663a89315c3df6006e,clean,{}
+90d4a9225ef9f09aab7d9797c25dff4e,clean,{}
+bc23e3fddbf4db0f0e8707494a8fdb3a,clean,{}
+575e6888913affa36f45861714a512fb,clean,{}
+efa5abde91d1c7523c0d3365827272cc,clean,{}
+9fbed5c39b1afc38f338c1b51cb384c6,clean,{}
+5144fbae36593f332523627645016525,clean,{}
+611145373ae132c4e14c50e2e4a2ab6c,clean,{}
+022f176d7a0f1f8a624bf3eb8286eedf,clean,{}
+44918b77c827e8c3be0d39c4a8bf06d0,clean,{}
+3ef30e491aed3da428c326a044584223,clean,{}
+9bd6425a9d25247c7b06ca3d7fdd34e6,clean,{}
+c2791a5b6c3cdcaa1163c9d4e6dbba69,clean,{}
+f58d69e4847b555f74e4f21bf4d5146d,clean,{}
+429b84bf7a9350a7e3e9f33cf227d131,clean,{}
+cdc85f354085cbee0012ba4773eff36d,clean,{}
+bd9a7365ab5d48122671360c213dc2c8,clean,{}
+d752051b97b4eba51b1429f911310b5e,clean,{}
+203f8847fa3fda0e25398fd4b677064b,clean,{}
+1c0769e1d7713ee943d9c7458cfa2be1,clean,{}
+b5d7be8c31ac5556f6d43a11c6123dd6,clean,{}
+53e8a65fb6a9d5a5a80670425ee4e44f,clean,{}
+5fd886425180b8033f24fe706b1b7bf0,clean,{}
+809d1b839eb80f327b245f499af2c59a,clean,{}
+5d930e81a52d6e7807debd2d3cc70ee0,clean,{}
+798a2d46d16ea72a795886eb23d8adab,clean,{}
+a9814100ec19131e3293c4acb01d318e,clean,{}
+d82bdbb8bf460482c240e9f62bb36c25,clean,{}
+5d641623de3b77b461c09888f165b77e,clean,{}
+d0f908c421bdfba0055c8d404a237266,clean,{}
+cf068bcf13fa880fd7d4fb86b3bf164a,clean,{}
+7382e8de079a2252f1dd6f154dc82c91,clean,{}
+f99c30782117cf0f53ab4560361ab6c1,clean,{}
+5688fec815971158a8272d5a05580c76,clean,{}
+7cefd7d15f803e2131952e1144a6c91a,clean,{}
+54a9c8f113d9d5ae0df5f1914515fe8b,clean,{}
+c7e478be62b2feff302a7b1c8235a4a5,clean,{}
+2bc93f616acbd16110b7e5b722fdf629,clean,{}
+1c2351139d518b53cceb29640b44cfaa,clean,{}
+bf812c039a523e6220f4cda92e48944a,clean,{}
+c3bdaa24e6f470d94f5f76c143636ed7,clean,{}
+0dcd6e83c3a6c910699dfa72433f785e,clean,{}
+a57b2e948b71fa0c5dfc300c80d3ea28,clean,{}
+7e1bfd3535f0af3ced7296b821199bfb,clean,{}
+3fe3169564976adffc3074c3d4a9ee18,clean,{}
+d2cc968f7a8f111e20986d5124b84175,clean,{}
+868ca1eb38d910e5b62037fd5e65ee83,clean,{}
+d6de2874ca6339f483836ed435f130ec,clean,{}
+39c9b7d6d6eea57e5dc277febca7d363,clean,{}
+44066e55646e8908f7f2516ea180f840,clean,{}
+6e08d343d095d618843414b254724629,clean,{}
+e4f06ce9989e7ce79b943b0120994cd0,clean,{}
+e18f1063ab0c3540d4173089f8754a8b,clean,{}
+5eb4559036c72f67c03ae003d0273248,clean,{}
+54f94dfd8814de55328afeb2ea92b76d,clean,{}
+fd6399f6d9ba4c27ad624397cdd8de0c,clean,{}
+96df4c55966086deb73f0885f68988c4,repaired (8/8 checks),"{'qname': 75, 'reg_domain': 75}"
+44d09879e1b691fba060d82bea86e9ca,repaired (8/8 checks),"{'qname': 204, 'reg_domain': 204}"
+d174e7570d20e1fb203fbf8fbf1b5955,repaired (8/8 checks),"{'qname': 411, 'reg_domain': 411}"
+00c13ab5e5192f95b39f6aa925d02866,repaired (8/8 checks),"{'qname': 146, 'reg_domain': 146}"
+0c4e78c0515c8bb1cdcb7455b051ebdc,repaired (8/8 checks),"{'qname': 107, 'reg_domain': 107}"
+f856064ce7d92c6641264498fd66c744,repaired (8/8 checks),"{'qname': 328, 'reg_domain': 328}"
+efb232f65f8431bf8c87ed605982b2a9,repaired (8/8 checks),"{'qname': 218, 'reg_domain': 218}"
+3e56cb030bc4426066170627915093a1,repaired (8/8 checks),"{'qname': 299, 'reg_domain': 299}"
+77774972298f6c05fff42519b8651c6c,repaired (8/8 checks),"{'qname': 199, 'reg_domain': 199}"
+23a59a61a1590cd6d0bfbd2061dacd40,repaired (8/8 checks),"{'qname': 199, 'reg_domain': 199}"
+851b5310d0435bd3c6e7c8935943abf0,repaired (8/8 checks),"{'qname': 245, 'reg_domain': 245}"
+f5b9b9fe5c3449be26fbc55f52bc9647,repaired (8/8 checks),"{'qname': 191, 'reg_domain': 191}"
+b22c83a6b897970a04edd7fd94bd2276,repaired (8/8 checks),"{'qname': 105, 'reg_domain': 105}"
+f69f4fd0d9f5cad29e321c2e68128694,repaired (8/8 checks),"{'qname': 42, 'reg_domain': 42}"
+2fdb43fb4066947ecaa677a7845eabef,repaired (8/8 checks),"{'qname': 152, 'reg_domain': 152}"
+880752f9f2ff38a11f9e68a9214a8e26,repaired (8/8 checks),"{'qname': 150, 'reg_domain': 149}"
+c8741a3a050e5ed4a009f6dff473b87d,repaired (8/8 checks),"{'qname': 254, 'reg_domain': 254}"
+f4a756035ee8dfc1f084dcb78af6cb9e,repaired (8/8 checks),"{'qname': 178, 'reg_domain': 178}"
+facaf83df3caf7c2c59556b877a02a0a,repaired (8/8 checks),"{'qname': 179, 'reg_domain': 178}"
+7f6a28a214434a61dd3177e4905c3dde,repaired (8/8 checks),"{'qname': 448, 'reg_domain': 448}"
+bf5b883dd8a2e4c132f45aa2af29bfca,repaired (8/8 checks),"{'qname': 458, 'reg_domain': 458}"
+0c259c89781e92fb7c4aef7cf0e31b34,repaired (8/8 checks),"{'qname': 408, 'reg_domain': 408}"
+e2bbebe942be2852b3ea0eaa78995839,repaired (8/8 checks),"{'qname': 96, 'reg_domain': 96}"
+dd8086854ab404b12f25de998e1f918b,repaired (8/8 checks),"{'qname': 63, 'reg_domain': 63}"
+7fb8e0a87438149686a2fe281be2892f,repaired (8/8 checks),"{'qname': 26, 'reg_domain': 26}"
+b9b220307282d64a1244c60bfd5d90e7,repaired (8/8 checks),"{'qname': 26, 'reg_domain': 26}"
+2fd78a5b1bc5a4c9d08a22a3bae69fbc,repaired (8/8 checks),"{'qname': 17, 'reg_domain': 17}"
+6796bf1b5dbe67290b75a34e4f3b989e,repaired (8/8 checks),"{'qname': 104, 'reg_domain': 104}"
+786c1177b75bbbafaeec190823d9793a,repaired (8/8 checks),"{'qname': 47, 'reg_domain': 47}"
+f9f2251b90a238de91a6cec6ee296d3a,repaired (8/8 checks),"{'qname': 59, 'reg_domain': 59}"
+6ddcffd34792d5a77c0807d39bc99c76,repaired (8/8 checks),"{'qname': 222, 'reg_domain': 222}"
+de9c04bca178d7f04ddc2a9e8b978ec8,repaired (8/8 checks),"{'qname': 165, 'reg_domain': 165}"
+9de3ab9ece0beab980f51a805354508c,repaired (8/8 checks),"{'qname': 116, 'reg_domain': 116}"
+b071754493aed79d5904ce2aeed5398c,repaired (8/8 checks),"{'qname': 55, 'reg_domain': 55}"
+279a4282020b05f29ae80d858b5a0bd7,repaired (8/8 checks),"{'qname': 383, 'reg_domain': 383}"
+6d55fe23fcc451d170f5704589f97e44,repaired (8/8 checks),"{'qname': 409, 'reg_domain': 409}"
+7e276255100e16449002acc55e5c2c0e,repaired (8/8 checks),"{'qname': 142, 'reg_domain': 142}"
+5867c4c1c7ad6eadb570a2d010d0278d,repaired (8/8 checks),"{'qname': 162, 'reg_domain': 162}"
+f13f1cd62fbb96ac43776de1b9178d96,repaired (8/8 checks),"{'qname': 62, 'reg_domain': 62}"
+fc152c6579cd7b713afcff7cc25bd2b2,repaired (8/8 checks),"{'qname': 173, 'reg_domain': 173}"
+a89b82ae68c8a617bf80b5871946fd4b,repaired (8/8 checks),"{'qname': 119, 'reg_domain': 119}"
+fb0a7bace9b541ebbb2c00cd559b788d,repaired (8/8 checks),"{'qname': 131, 'reg_domain': 131}"
+674d73f263376d2b2669b6e83ee2f8ae,repaired (8/8 checks),"{'qname': 106, 'reg_domain': 106}"
+630cb05c10be838d4cdcec096c123523,repaired (8/8 checks),"{'qname': 169, 'reg_domain': 169}"
+50197face3e11e3d6240f09b61f68d54,repaired (8/8 checks),"{'qname': 261, 'reg_domain': 261}"
+9ec06d765b28267465197f2beb1f77c9,repaired (8/8 checks),"{'qname': 164, 'reg_domain': 164}"
+21f4e9636767f9e59a1319c94408760a,repaired (8/8 checks),"{'qname': 210, 'reg_domain': 210}"
+9be3976bc203e7f64f116912d356d66e,repaired (8/8 checks),"{'qname': 212, 'reg_domain': 212}"
+72d699ca2e8795794164f284276bec09,repaired (8/8 checks),"{'qname': 254, 'reg_domain': 254}"
+b5266d7c66ee61cdabf539a9191c4c76,repaired (8/8 checks),"{'qname': 234, 'reg_domain': 234}"
+2aa267cdef56babed1386bf2c7f9688e,repaired (8/8 checks),"{'qname': 121, 'reg_domain': 120}"
+cfef121f894ae04954a8240d392f8236,repaired (8/8 checks),"{'qname': 176, 'reg_domain': 176}"
+de4bc9cc651b03be2bfee2c259261681,repaired (8/8 checks),"{'qname': 332, 'reg_domain': 332}"
+4312248ff6397e13525a2335d12948cb,repaired (8/8 checks),"{'qname': 476, 'reg_domain': 476}"
+56552adb4a71ce801e9f67dfe36c0013,repaired (8/8 checks),"{'qname': 292, 'reg_domain': 292}"
+b61031c97c7dfe0c3bbb25c353c0ec8a,repaired (8/8 checks),"{'qname': 117, 'reg_domain': 117}"
+577cdd469432353787d9488f25b7ad71,clean,{}
+11cc95aeba7bca14ab44d9718fccf71f,clean,{}
+d422f04051ca478c2870889a40a06514,clean,{}
+d9663242e940bd03d375e2ccdd2f39ea,clean,{}
+5165fbf162f0033eedc91f31ca6ccc36,clean,{}
+b2e5f53e1716e4ba5d565ba9eb45053a,clean,{}
+84deca75036b5bdb1bb115ae1913a15b,clean,{}
+609063ebbc996b7b70d8a54f24ba2dd1,clean,{}
+0e82bd22106b3a9b0578f05ee90d005b,clean,{}
+9f5a9f58f2e0c2c99b659264d1f2029c,clean,{}
+82156b9f4c66c93bf2ce902c5ef16761,clean,{}
+65109842636e00ebaa88f01d291e931c,clean,{}
+1cec8e3c6d92991eccf77e665d3ca1ed,clean,{}
+9c1667fe348233577c1fa9e9737cddec,clean,{}
+00879a3767df270837d5545cfb4aa493,clean,{}
+e163e7d9f4145b9833c43092a2ec0df6,clean,{}
+787b0eaf8de71f65fcb973a0bf2d5f11,clean,{}
+d2d6e73e3461358eaaea957d188b090b,clean,{}
+36d86e11d4bd9ee8ed02fdf7b9e89735,clean,{}
+995107759c080e5e099a450d14ff4d29,clean,{}
+7d5a73967b7c8985d885bd4f699fb97d,clean,{}
+be0eab404f44a0fc89eae15c39888caa,clean,{}
+2f30cb79c75102e7eedd07b1b19c106f,clean,{}
+b4bd14ec3c593f61ab43a86483c752f8,clean,{}
+e776985422ef0bbed4825fdea0f8b7b2,clean,{}
+cb89098a0f1c95a131540000c5fef052,clean,{}
+5c340fd529f7b1d7cbbf67d8c6b7b174,clean,{}
+2f9c82bdee934beb1965bba3780afdd8,clean,{}
+97f4c860d6f76af0461690a3bafdbbd0,clean,{}
+a8c4bee8e01c67cb5c074fd023419131,clean,{}

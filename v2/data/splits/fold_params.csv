@@ -1,0 +1,61 @@
+scheme,fold,seed,test_classes,top1m_domain_pairs_crossing,valid_metrics,campus_host_cap,campus_train_queries,top1m_train_queries,attack_train_queries,attack_val_queries,benign_to_attack
+LOLO,lab_chen,0,[1],3104,attack recall only (+ separately reported benign controls),190.0,1993605,706247,336156,84042,8.03
+LOLO,lab_daumel,0,[1],3104,attack recall only (+ separately reported benign controls),190.0,1993605,706247,688316,172091,3.92
+LOLO,lab_gao,0,"[0, 1]",0,"recall, FPR, precision, PR-AUC",190.0,1993605,0,650878,162731,3.06
+LOLO,lab_singh,0,[0],3104,false-positive rate / alarms per host per day only,,0,706247,837675,209432,0.84
+LOTO,cobaltstrike,0,[1],3104,attack recall only (+ separately reported benign controls),190.0,1993605,706247,717670,179427,3.76
+LOTO,dns2tcp,0,[1],3104,attack recall only (+ separately reported benign controls),190.0,1993605,706247,760395,190110,3.55
+LOTO,dnscat2,0,[1],3104,attack recall only (+ separately reported benign controls),190.0,1993605,706247,697675,174432,3.87
+LOTO,dnsexfiltrator,0,[1],3104,attack recall only (+ separately reported benign controls),190.0,1993605,706247,688316,172091,3.92
+LOTO,dnspot,0,[1],3104,attack recall only (+ separately reported benign controls),190.0,1993605,706247,816326,204094,3.31
+LOTO,iodine,0,[1],3104,attack recall only (+ separately reported benign controls),190.0,1993605,706247,733480,183379,3.68
+LOTO,ozymandns,0,[1],3104,attack recall only (+ separately reported benign controls),190.0,1993605,706247,777636,194422,3.47
+LOTO,tcp_over_dns,0,[1],3104,attack recall only (+ separately reported benign controls),190.0,1993605,706247,672227,168069,4.02
+LOLO,lab_chen,1,[1],3009,attack recall only (+ separately reported benign controls),191.0,1997142,720000,336156,84042,8.08
+LOLO,lab_daumel,1,[1],3009,attack recall only (+ separately reported benign controls),191.0,1997142,720000,688316,172091,3.95
+LOLO,lab_gao,1,"[0, 1]",0,"recall, FPR, precision, PR-AUC",191.0,1997142,0,650878,162731,3.07
+LOLO,lab_singh,1,[0],3009,false-positive rate / alarms per host per day only,,0,720000,837675,209432,0.86
+LOTO,cobaltstrike,1,[1],3009,attack recall only (+ separately reported benign controls),191.0,1997142,720000,717670,179427,3.79
+LOTO,dns2tcp,1,[1],3009,attack recall only (+ separately reported benign controls),191.0,1997142,720000,760395,190110,3.57
+LOTO,dnscat2,1,[1],3009,attack recall only (+ separately reported benign controls),191.0,1997142,720000,697675,174432,3.89
+LOTO,dnsexfiltrator,1,[1],3009,attack recall only (+ separately reported benign controls),191.0,1997142,720000,688316,172091,3.95
+LOTO,dnspot,1,[1],3009,attack recall only (+ separately reported benign controls),191.0,1997142,720000,816326,204094,3.33
+LOTO,iodine,1,[1],3009,attack recall only (+ separately reported benign controls),191.0,1997142,720000,733480,183379,3.7
+LOTO,ozymandns,1,[1],3009,attack recall only (+ separately reported benign controls),191.0,1997142,720000,777636,194422,3.49
+LOTO,tcp_over_dns,1,[1],3009,attack recall only (+ separately reported benign controls),191.0,1997142,720000,672227,168069,4.04
+LOLO,lab_chen,2,[1],2959,attack recall only (+ separately reported benign controls),191.0,1997821,720000,336156,84042,8.08
+LOLO,lab_daumel,2,[1],2959,attack recall only (+ separately reported benign controls),191.0,1997821,720000,688316,172091,3.95
+LOLO,lab_gao,2,"[0, 1]",0,"recall, FPR, precision, PR-AUC",191.0,1997821,0,650878,162731,3.07
+LOLO,lab_singh,2,[0],2959,false-positive rate / alarms per host per day only,,0,720000,837675,209432,0.86
+LOTO,cobaltstrike,2,[1],2959,attack recall only (+ separately reported benign controls),191.0,1997821,720000,717670,179427,3.79
+LOTO,dns2tcp,2,[1],2959,attack recall only (+ separately reported benign controls),191.0,1997821,720000,760395,190110,3.57
+LOTO,dnscat2,2,[1],2959,attack recall only (+ separately reported benign controls),191.0,1997821,720000,697675,174432,3.9
+LOTO,dnsexfiltrator,2,[1],2959,attack recall only (+ separately reported benign controls),191.0,1997821,720000,688316,172091,3.95
+LOTO,dnspot,2,[1],2959,attack recall only (+ separately reported benign controls),191.0,1997821,720000,816326,204094,3.33
+LOTO,iodine,2,[1],2959,attack recall only (+ separately reported benign controls),191.0,1997821,720000,733480,183379,3.71
+LOTO,ozymandns,2,[1],2959,attack recall only (+ separately reported benign controls),191.0,1997821,720000,777636,194422,3.49
+LOTO,tcp_over_dns,2,[1],2959,attack recall only (+ separately reported benign controls),191.0,1997821,720000,672227,168069,4.04
+LOLO,lab_chen,3,[1],3096,attack recall only (+ separately reported benign controls),190.0,1992829,706247,336156,84042,8.03
+LOLO,lab_daumel,3,[1],3096,attack recall only (+ separately reported benign controls),190.0,1992829,706247,688316,172091,3.92
+LOLO,lab_gao,3,"[0, 1]",0,"recall, FPR, precision, PR-AUC",190.0,1992829,0,650878,162731,3.06
+LOLO,lab_singh,3,[0],3096,false-positive rate / alarms per host per day only,,0,706247,837675,209432,0.84
+LOTO,cobaltstrike,3,[1],3096,attack recall only (+ separately reported benign controls),190.0,1992829,706247,717670,179427,3.76
+LOTO,dns2tcp,3,[1],3096,attack recall only (+ separately reported benign controls),190.0,1992829,706247,760395,190110,3.55
+LOTO,dnscat2,3,[1],3096,attack recall only (+ separately reported benign controls),190.0,1992829,706247,697675,174432,3.87
+LOTO,dnsexfiltrator,3,[1],3096,attack recall only (+ separately reported benign controls),190.0,1992829,706247,688316,172091,3.92
+LOTO,dnspot,3,[1],3096,attack recall only (+ separately reported benign controls),190.0,1992829,706247,816326,204094,3.31
+LOTO,iodine,3,[1],3096,attack recall only (+ separately reported benign controls),190.0,1992829,706247,733480,183379,3.68
+LOTO,ozymandns,3,[1],3096,attack recall only (+ separately reported benign controls),190.0,1992829,706247,777636,194422,3.47
+LOTO,tcp_over_dns,3,[1],3096,attack recall only (+ separately reported benign controls),190.0,1992829,706247,672227,168069,4.02
+LOLO,lab_chen,4,[1],3105,attack recall only (+ separately reported benign controls),191.0,1997721,706247,336156,84042,8.04
+LOLO,lab_daumel,4,[1],3105,attack recall only (+ separately reported benign controls),191.0,1997721,706247,688316,172091,3.93
+LOLO,lab_gao,4,"[0, 1]",0,"recall, FPR, precision, PR-AUC",191.0,1997721,0,650878,162731,3.07
+LOLO,lab_singh,4,[0],3105,false-positive rate / alarms per host per day only,,0,706247,837675,209432,0.84
+LOTO,cobaltstrike,4,[1],3105,attack recall only (+ separately reported benign controls),191.0,1997721,706247,717670,179427,3.77
+LOTO,dns2tcp,4,[1],3105,attack recall only (+ separately reported benign controls),191.0,1997721,706247,760395,190110,3.56
+LOTO,dnscat2,4,[1],3105,attack recall only (+ separately reported benign controls),191.0,1997721,706247,697675,174432,3.88
+LOTO,dnsexfiltrator,4,[1],3105,attack recall only (+ separately reported benign controls),191.0,1997721,706247,688316,172091,3.93
+LOTO,dnspot,4,[1],3105,attack recall only (+ separately reported benign controls),191.0,1997721,706247,816326,204094,3.31
+LOTO,iodine,4,[1],3105,attack recall only (+ separately reported benign controls),191.0,1997721,706247,733480,183379,3.69
+LOTO,ozymandns,4,[1],3105,attack recall only (+ separately reported benign controls),191.0,1997721,706247,777636,194422,3.48
+LOTO,tcp_over_dns,4,[1],3105,attack recall only (+ separately reported benign controls),191.0,1997721,706247,672227,168069,4.02
