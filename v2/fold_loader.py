@@ -131,9 +131,10 @@ def _cap(scheme, fold, seed):
     return p
 
 
-def iter_fold(scheme, fold, seed, part, cols=None, sample=True):
+def iter_fold(scheme, fold, seed, part, cols=None, sample=True, skip_campus=False):
     """Yield (manifest_row, rows_of_this_partition) per capture. Training campus rows are capped per host
-    (sample=True); test and val are never sampled."""
+    (sample=True); test and val are never sampled. skip_campus=True leaves out lab_singh captures
+    (train_eval takes campus rows from campus_cache, which is built with the same route() + sampler)."""
     assert part in PARTS
     cols = cols or META + FEATURES_26
     f = fold_rows(scheme, fold, seed)
@@ -141,18 +142,21 @@ def iter_fold(scheme, fold, seed, part, cols=None, sample=True):
     sampler = CampusSampler(seed, p.campus_host_cap) if (part == "train" and sample
                                                         and not pd.isna(p.campus_host_cap)) else None
     for row in f.itertuples():
+        if skip_campus and row.lab == "lab_singh":
+            continue
         if row.role == "test" and part != "test":
             continue
         if row.role in PARTS and row.role != part and row.rule == "whole":
             continue
-        df = pd.read_csv(os.path.join(FEAT, row.capture_id + ".csv.gz"), usecols=lambda c: c in cols,
+        need = set(cols) | {"src", "ts"}                   # routing always needs src and ts
+        df = pd.read_csv(os.path.join(FEAT, row.capture_id + ".csv.gz"), usecols=lambda c: c in need,
                          dtype={"src": str, "ts": str}, low_memory=False)
         parts = route(row, df)
         sel = parts == part
         if sampler is not None and row.role == "by_host":
             sel = sampler.mask(df["src"].astype(str).values, sel)       # subset of the train rows
         if sel.any():
-            yield row, df[sel]
+            yield row, df.loc[sel, [c for c in cols if c in df.columns]]
 
 
 def load_partition(scheme, fold, seed, part, cols=None, sample=True):

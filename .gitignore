@@ -6,3 +6,5 @@ v2/data/splits/host_counts.csv
 v2/data/splits/attack_pairs.csv
 v2/data/splits/cache_fingerprint.txt
 *.orig
+v2/data/cache/
+v2/*.log

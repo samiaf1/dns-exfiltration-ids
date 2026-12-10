@@ -1,0 +1,38 @@
+[
+  {
+    "section": "B",
+    "check": "byte-identical pcaps: each capture used once; every extra identical copy marked duplicate_of (excluded)",
+    "status": "PASS",
+    "evidence": "captures listed twice: 0; md5 groups without exactly one kept file: 0; identical copies correctly excluded: 1 (malicious/dnscat2/dnscat_cname_up.pcapng)",
+    "severity": "-",
+    "coverage": "all 154 captures, all 155 inventory rows for them",
+    "where": "inventory.csv duplicate_of"
+  },
+  {
+    "section": "B",
+    "check": "content duplicates: two captures with the same multiset of query names (renamed copies)",
+    "status": "PASS",
+    "evidence": "98 attack/top-1M captures compared",
+    "severity": "-",
+    "coverage": "all 98 attack + top-1M captures",
+    "where": ""
+  },
+  {
+    "section": "B",
+    "check": "identical observations (ts, src, qname) in two different captures",
+    "status": "PASS",
+    "evidence": "0 shared observation-pairs in 0 capture pairs (all owners per observation); crossing train/test in any fold/seed: 0",
+    "severity": "-",
+    "coverage": "all 98 attack + top-1M captures, all folds x seeds; campus not included here (host split keeps every host in one partition)",
+    "where": ""
+  },
+  {
+    "section": "B",
+    "check": "campus hourly files overlapping in time (same packet could sit in two files)",
+    "status": "PASS",
+    "evidence": "0 overlapping file pairs (all pairs, nested included) of 56 files; host split keeps a host in ONE partition anyway",
+    "severity": "-",
+    "coverage": "all 56 campus files",
+    "where": "inventory.csv first_ts/last_ts"
+  }
+]

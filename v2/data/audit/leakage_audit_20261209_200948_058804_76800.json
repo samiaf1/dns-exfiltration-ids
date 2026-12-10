@@ -1,0 +1,296 @@
+{
+  "mode": {
+    "quick": false,
+    "cache_check": true
+  },
+  "results": [
+    {
+      "section": "0",
+      "check": "capture_id == inventory md5 (both 32-hex), same file path, feature file present",
+      "status": "PASS",
+      "evidence": "bad format 0, not in inventory 0, no feature file 0, path mismatch 0",
+      "severity": "-",
+      "coverage": "all 154 captures",
+      "where": "capture_provenance.csv / inventory.csv"
+    },
+    {
+      "section": "0",
+      "check": "original pcap reachable for every capture (needed by the causality checks)",
+      "status": "PASS",
+      "evidence": "missing pcaps: 0",
+      "severity": "-",
+      "coverage": "all 154 captures",
+      "where": "inventory.csv path"
+    },
+    {
+      "section": "A",
+      "check": "held-out labs/tools/captures never in train or val (all folds, all seeds)",
+      "status": "PASS",
+      "evidence": "60 fold-seeds checked",
+      "severity": "-",
+      "coverage": "all 60 fold x seed manifests, every capture",
+      "where": "splits.py:213"
+    },
+    {
+      "section": "A",
+      "check": "provenance consistent (each tool one group + one lab; dnsexfiltrator variants share a group)",
+      "status": "PASS",
+      "evidence": "tools=11, dnsexfiltrator groups=['dnsexfiltrator']",
+      "severity": "-",
+      "coverage": "all 11 tools",
+      "where": "data/provenance_groups.csv"
+    },
+    {
+      "section": "A",
+      "check": "no attack source host shared by two tool groups within a lab",
+      "status": "PASS",
+      "evidence": "16 attack (lab, host) keys",
+      "severity": "-",
+      "coverage": "every attack capture's source hosts",
+      "where": "splits.py:189"
+    },
+    {
+      "section": "B",
+      "check": "byte-identical pcaps (md5) among used captures",
+      "status": "FAIL",
+      "evidence": "1 duplicates in use; 1 duplicate file(s) excluded at build: malicious/dnscat2/dnscat_cname_up.pcapng",
+      "severity": "critical",
+      "coverage": "all 154 captures",
+      "where": "inventory.csv duplicate_of"
+    },
+    {
+      "section": "B",
+      "check": "content duplicates: two captures with the same multiset of query names (renamed copies)",
+      "status": "PASS",
+      "evidence": "98 attack/top-1M captures compared",
+      "severity": "-",
+      "coverage": "all 98 attack + top-1M captures",
+      "where": ""
+    },
+    {
+      "section": "B",
+      "check": "identical observations (ts, src, qname) in two different captures",
+      "status": "PASS",
+      "evidence": "0 shared observation-pairs in 0 capture pairs (all owners per observation); crossing train/test in any fold/seed: 0",
+      "severity": "-",
+      "coverage": "all 98 attack + top-1M captures, all folds x seeds; campus not included here (host split keeps every host in one partition)",
+      "where": ""
+    },
+    {
+      "section": "B",
+      "check": "campus hourly files overlapping in time (same packet could sit in two files)",
+      "status": "PASS",
+      "evidence": "0 overlapping file pairs (all pairs, nested included) of 56 files; host split keeps a host in ONE partition anyway",
+      "severity": "-",
+      "coverage": "all 56 campus files",
+      "where": "inventory.csv first_ts/last_ts"
+    },
+    {
+      "section": "C",
+      "check": "top-1M: registered domains in both train and test files",
+      "status": "WARN",
+      "evidence": "seed 0: 2,926 shared domains / 2,926 (src, domain) pairs of 190,321 test domains; seed 1: 2,814 shared domains / 2,814 (src, domain) pairs of 192,026 test domains; seed 2: 2,784 shared domains / 2,784 (src, domain) pairs of 177,915 test domains; seed 3: 2,884 shared domains / 2,884 (src, domain) pairs of 190,225 test domains; seed 4: 2,870 shared domains / 2,870 (src, domain) pairs of 190,078 test domains; examples: ['0024ad98dd.com', '003store.com', '0calc.com']",
+      "severity": "medium",
+      "coverage": "all 5 seeds, all 68 top-1M files",
+      "where": "splits.py top_cross"
+    },
+    {
+      "section": "C",
+      "check": "clean subset definition",
+      "status": "INFO",
+      "evidence": "intended: drop every top-1M TEST row whose registered domain occurs ANYWHERE in top-1M training (any source host). Verified on the rows actually selected in the executed fold of section F",
+      "severity": "-",
+      "coverage": "definition; execution check in section F",
+      "where": "train_eval.py:91"
+    },
+    {
+      "section": "D",
+      "check": "future packets cannot change earlier features (packets <= median ts vs all packets, same reader, exact timestamps)",
+      "status": "PASS",
+      "evidence": "row mismatches: none | packet-count mismatches: none",
+      "severity": "-",
+      "coverage": "ALL 98 attack + top-1M captures (exhaustive) + 1 campus file (smallest; representative of 56); tested 99",
+      "where": "features.py:188"
+    },
+    {
+      "section": "D",
+      "check": "stored feature files == current extractor (row order, ts, src, qname and all 26 features)",
+      "status": "PASS",
+      "evidence": "mismatch: none (qname compared raw or with the documented control-character escaping)",
+      "severity": "-",
+      "coverage": "ALL 98 attack + top-1M captures (exhaustive) + 1 campus file (smallest; representative of 56); tested 99",
+      "where": "features.py:209"
+    },
+    {
+      "section": "D",
+      "check": "state starts fresh per (src, domain) and per capture file",
+      "status": "PASS",
+      "evidence": "first query of every key has win_queries == 1 and hist_unique_ratio == 1; bad: none",
+      "severity": "-",
+      "coverage": "ALL 98 attack + top-1M captures (exhaustive) + 1 campus file (smallest; representative of 56); tested 99",
+      "where": "features.py:234"
+    },
+    {
+      "section": "D",
+      "check": "attack train/val temporal cutoff respected (executed with fold_loader.route)",
+      "status": "PASS",
+      "evidence": "1500 (capture, fold, seed) routings: counts == manifest and train max ts < cutoff <= val min ts",
+      "severity": "-",
+      "coverage": "all 30 training-side attack captures x every fold and seed",
+      "where": "fold_loader.py:73"
+    },
+    {
+      "section": "D",
+      "check": "known limitation: campus state resets at each hourly file boundary",
+      "status": "INFO",
+      "evidence": "features are causal but restart every file; affects realism of the first minute per file, not leakage",
+      "severity": "low",
+      "coverage": "",
+      "where": "features.py:?"
+    },
+    {
+      "section": "E",
+      "check": "no label / id / tool / lab / address / name / answer-side column among the 26 model features",
+      "status": "PASS",
+      "evidence": "26 features: name_len, sub_len, n_labels, max_label, mean_label, std_label, frac_long_labels, sub_entropy, digit_ratio, hex_ratio, pure_hex, b32_ratio, upper_ratio, nonascii_ratio, vowel_consonant_ratio, max_alpha_run, max_consonant_run, max_digit_run, max_same_run, win_queries, win_unique_subs, win_unique_ratio, hist_mean_entropy, hist_mean_sub_len, hist_max_sub_len, hist_unique_ratio",
+      "severity": "-",
+      "coverage": "the full model feature list",
+      "where": "fold_loader.py:29"
+    },
+    {
+      "section": "E",
+      "check": "feature extractor never reads labels or folder names",
+      "status": "PASS",
+      "evidence": "extract_pcap(path) takes only the pcap; no label/tool token in code",
+      "severity": "-",
+      "coverage": "whole features.py source",
+      "where": "features.py:209"
+    },
+    {
+      "section": "E",
+      "check": "model input is exactly the 26 features (train, val, test, campus cache)",
+      "status": "PASS",
+      "evidence": "train_eval builds X from F = FEATURES_26 only; campus cache stores exactly FEATURES_26 (asserted at load)",
+      "severity": "-",
+      "coverage": "train_eval.py source",
+      "where": "train_eval.py:133"
+    },
+    {
+      "section": "E",
+      "check": "shuffled-label control (LOTO/iodine, 600k train sample, held-out iodine + campus test sample)",
+      "status": "PASS",
+      "evidence": "test AUC with real labels 0.9999 | with SHUFFLED labels 0.4798 (must be ~0.5)",
+      "severity": "-",
+      "coverage": "one fold executed (LOTO/iodine, seed 0), 600k training sample",
+      "where": ""
+    },
+    {
+      "section": "F",
+      "check": "benign undersampling only in the training partition",
+      "status": "PASS",
+      "evidence": "code inspection",
+      "severity": "-",
+      "coverage": "source code",
+      "where": "fold_loader.py:142"
+    },
+    {
+      "section": "F",
+      "check": "class weights computed from training labels only",
+      "status": "PASS",
+      "evidence": "code inspection",
+      "severity": "-",
+      "coverage": "source code",
+      "where": "train_eval.py:130"
+    },
+    {
+      "section": "F",
+      "check": "hyperparameters fixed in code (no tuning loop over test results)",
+      "status": "PASS",
+      "evidence": "code inspection",
+      "severity": "-",
+      "coverage": "source code",
+      "where": "train_eval.py:131"
+    },
+    {
+      "section": "F",
+      "check": "no scaler / feature selection fitted on data (tree model on raw features)",
+      "status": "PASS",
+      "evidence": "code inspection",
+      "severity": "-",
+      "coverage": "source code",
+      "where": "train_eval.py"
+    },
+    {
+      "section": "F",
+      "check": "campus validation/test rows are complete (never sampled): row counts == host map totals (executed)",
+      "status": "PASS",
+      "evidence": "Campus.partition() asserted every partition's row count for every seed",
+      "severity": "-",
+      "coverage": "all 5 seeds",
+      "where": "campus_cache.py:79"
+    },
+    {
+      "section": "F",
+      "check": "thresholds use exactly the validation benign scores and run before any test data (executed)",
+      "status": "PASS",
+      "evidence": "call order: load:train -> load:val -> predict_campus -> thresholds -> load:test -> predict_campus | campus rows predicted for the threshold == validation indices (3,635,630): True | threshold inputs identical to the model's validation-benign scores (top1m 90,000, campus 3,635,630): True",
+      "severity": "-",
+      "coverage": "one fold executed end to end (LOTO/dnspot, seed 0); every fold runs this same function",
+      "where": "train_eval.py:142"
+    },
+    {
+      "section": "C",
+      "check": "top-1M clean subset actually used is domain-disjoint from top-1M training (executed)",
+      "status": "PASS",
+      "evidence": "top-1M test rows 210,000, clean 199,919; row identities selected by train_eval (positions in the test array) == independently rebuilt all/clean subsets: True; scores passed to the FPR blocks == exactly those rows' scores in order: True; clean domains also in training: 0; every dropped row's domain is in training: True",
+      "severity": "-",
+      "coverage": "one fold executed (LOTO/dnspot, seed 0)",
+      "where": "train_eval.py:91"
+    },
+    {
+      "section": "F",
+      "check": "human model selection after seeing test results",
+      "status": "INFO",
+      "evidence": "cannot be checked by code: protocol = every run is kept (run_id), the config is fixed before the run, and any later change is reported as a new run, never as a replacement",
+      "severity": "medium",
+      "coverage": "",
+      "where": ""
+    },
+    {
+      "section": "G",
+      "check": "split caches built from the current feature files",
+      "status": "PASS",
+      "evidence": "fingerprint now e21d664421d3 vs saved e21d664421d3",
+      "severity": "-",
+      "coverage": "all feature files + provenance",
+      "where": "splits.py:26"
+    },
+    {
+      "section": "G",
+      "check": "campus cache current and feature list identical",
+      "status": "PASS",
+      "evidence": "Campus() load asserts both",
+      "severity": "-",
+      "coverage": "whole cache",
+      "where": "campus_cache.py:73"
+    },
+    {
+      "section": "G",
+      "check": "campus cache == verified loader (values, order, partitions)",
+      "status": "PASS",
+      "evidence": "executed now: train / val / test rows identical in value and order",
+      "severity": "-",
+      "coverage": "LOLO/lab_chen seed 0 (one fold-seed; not exhaustive)",
+      "where": "campus_cache.py:99"
+    },
+    {
+      "section": "G",
+      "check": "results reused only from an identical run (code + data + split fingerprint)",
+      "status": "PASS",
+      "evidence": "run_id = sha256(data fingerprint + train_eval/fold_loader/campus_cache/splits code + folds.csv)",
+      "severity": "-",
+      "coverage": "code check of the reuse rule",
+      "where": "train_eval.py:38"
+    }
+  ]
+}

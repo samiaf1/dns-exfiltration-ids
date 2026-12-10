@@ -1,0 +1,59 @@
+{
+  "seed": 0,
+  "fold_used_for_benign_split": "LOTO/iodine",
+  "all_test_rows": {
+    "rows": 7399019,
+    "balanced_accuracy": 0.9686,
+    "roc_auc": 0.9865,
+    "confusion [[top1M->top1M, top1M->campus], [campus->top1M, campus->campus]]": [
+      [
+        204662,
+        5338
+      ],
+      [
+        269155,
+        6919864
+      ]
+    ]
+  },
+  "clean_subset (top-1M test domains never in training)": {
+    "rows": 7388938,
+    "balanced_accuracy": 0.9775,
+    "roc_auc": 0.9883,
+    "confusion [[top1M->top1M, top1M->campus], [campus->top1M, campus->campus]]": [
+      [
+        198418,
+        1501
+      ],
+      [
+        269155,
+        6919864
+      ]
+    ]
+  },
+  "top1m_test_rows_dropped_as_seen_domain": 10081,
+  "top_features_by_gain_share": {
+    "hist_mean_sub_len": 0.849,
+    "hist_unique_ratio": 0.061,
+    "name_len": 0.022,
+    "hex_ratio": 0.011,
+    "hist_max_sub_len": 0.01,
+    "sub_len": 0.007,
+    "hist_mean_entropy": 0.006,
+    "sub_entropy": 0.006,
+    "max_alpha_run": 0.006,
+    "max_label": 0.003
+  },
+  "single_feature_auc_top10": {
+    "hist_mean_sub_len": 0.953,
+    "hist_max_sub_len": 0.9501,
+    "sub_len": 0.94,
+    "max_label": 0.938,
+    "mean_label": 0.9359,
+    "max_alpha_run": 0.9333,
+    "n_labels": 0.9321,
+    "hist_mean_entropy": 0.9201,
+    "b32_ratio": 0.9125,
+    "max_same_run": 0.905
+  }
+}
