@@ -21,7 +21,7 @@ common tool (dnscat2 in direct mode) still evades the detector almost completely
 
 | Test | Recall | False-positive rate | Note |
 |---|---|---|---|
-| Held-out labs / tools (60 models) | 99.6-99.9% | campus 0.063%, top-1M 0.0005% | FPR excludes the Singh and Gao folds, reported separately |
+| Held-out labs / tools (55 models with tunnel tests) | 99.6-99.9% pooled per seed; weakest tool iodine 98.9% +/- 1.4 (lowest seed 97.4%) | campus 0.063%, top-1M 0.0005% | FPR excludes the Singh and Gao folds, reported separately |
 | External tunnels, Condition C (113,947 queries) | 99.78-99.82% | - | dmachard, DET, dns_shell |
 | Tianjin campus-lab DNS, Condition C | - | 0.039% +/- 0.027, seed 0: 0.082% (original model 36.8%) | benign only |
 | ALEXA list, Condition C | - | 0.57% +/- 0.72, seed 0: 1.84% (original model 91.1%) | **above target**; pooled with Tianjin, seed 0 is 0.221% |
@@ -29,7 +29,8 @@ common tool (dnscat2 in direct mode) still evades the detector almost completely
 | UFU-Do53-EXF, Condition C, locally calibrated | **0.0015%** (53 of 3,447,029) | 0.046% (original model 81.8%) | **pre-registered criterion not met** |
 
 DNSSEC does not stop this kind of exfiltration. In our lab, 369 of 369 dnscat2 tunnel answers passed through a
-validating resolver, because DNSSEC authenticates answers and does not inspect the query name.
+validating resolver, because DNSSEC authenticates answers and does not inspect the query name. The lab tunnel domain
+was exempt from validation (`domain-insecure`), so this does not show a tunnel passing validation itself.
 
 ### Known blind spot
 dnscat2 in direct mode sends names such as `dnscat.<hex>` with no real domain. Our parser treats the whole name
