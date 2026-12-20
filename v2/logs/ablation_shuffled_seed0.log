@@ -1,0 +1,69 @@
+harness check: all-26 rerun of LOTO/dnspot seed 0 reproduces every saved baseline metric (168s)
+harness check: all-26 rerun of LOLO/lab_gao seed 0 reproduces every saved baseline metric (182s)
+harness check: all-26 rerun of LOLO/lab_singh seed 0 reproduces every saved baseline metric (418s)
+
+=== shuffled LOLO/lab_chen seed 0 (26 features, SHUFFLED labels) ===
+  recall {'fixed_0.5': 0.2022, 'pooled_1pct': 0.0321, 'worst_1pct': 0.0321, 'worst_0.1pct': 0.0008}  (121s)
+
+=== shuffled LOLO/lab_daumel seed 0 (26 features, SHUFFLED labels) ===
+  recall {'fixed_0.5': 0.4785, 'pooled_1pct': 0.0073, 'worst_1pct': 0.0073, 'worst_0.1pct': 0.0}  (128s)
+
+=== shuffled LOLO/lab_gao seed 0 (26 features, SHUFFLED labels) ===
+  recall {'fixed_0.5': 0.0225, 'pooled_1pct': 0.0008, 'worst_1pct': 0.0008, 'worst_0.1pct': 0.0005}  (112s)
+
+=== shuffled LOLO/lab_singh seed 0 (26 features, SHUFFLED labels) ===
+  recall {}  (213s)
+
+=== shuffled LOTO/cobaltstrike seed 0 (26 features, SHUFFLED labels) ===
+  recall {'fixed_0.5': 0.6252, 'pooled_1pct': 0.1471, 'worst_1pct': 0.1466, 'worst_0.1pct': 0.0465}  (116s)
+
+=== shuffled LOTO/dns2tcp seed 0 (26 features, SHUFFLED labels) ===
+  recall {'fixed_0.5': 0.3333, 'pooled_1pct': 0.0824, 'worst_1pct': 0.0813, 'worst_0.1pct': 0.0011}  (124s)
+
+=== shuffled LOTO/dnscat2 seed 0 (26 features, SHUFFLED labels) ===
+  recall {'fixed_0.5': 0.5678, 'pooled_1pct': 0.0059, 'worst_1pct': 0.0059, 'worst_0.1pct': 0.0001}  (121s)
+
+=== shuffled LOTO/dnsexfiltrator seed 0 (26 features, SHUFFLED labels) ===
+  recall {'fixed_0.5': 0.4785, 'pooled_1pct': 0.0073, 'worst_1pct': 0.0073, 'worst_0.1pct': 0.0}  (153s)
+
+=== shuffled LOTO/dnspot seed 0 (26 features, SHUFFLED labels) ===
+  recall {'fixed_0.5': 0.5946, 'pooled_1pct': 0.3157, 'worst_1pct': 0.3157, 'worst_0.1pct': 0.1689}  (131s)
+
+=== shuffled LOTO/iodine seed 0 (26 features, SHUFFLED labels) ===
+  recall {'fixed_0.5': 0.2693, 'pooled_1pct': 0.0801, 'worst_1pct': 0.0793, 'worst_0.1pct': 0.0057}  (128s)
+
+=== shuffled LOTO/ozymandns seed 0 (26 features, SHUFFLED labels) ===
+  recall {'fixed_0.5': 0.3029, 'pooled_1pct': 0.0199, 'worst_1pct': 0.0199, 'worst_0.1pct': 0.0034}  (123s)
+
+=== shuffled LOTO/tcp_over_dns seed 0 (26 features, SHUFFLED labels) ===
+  recall {'fixed_0.5': 0.0251, 'pooled_1pct': 0.002, 'worst_1pct': 0.002, 'worst_0.1pct': 0.0001}  (116s)
+
+=== worst_0.1pct: variant vs baseline (seed 0) ===
+ variant scheme           fold  recall  baseline_recall  campus_fpr  baseline_campus_fpr  campus_hosts_alarmed  baseline_campus_hosts_alarmed
+shuffled   LOLO       lab_chen  0.0008           0.9986    0.000055             0.000824                    30                            358
+shuffled   LOLO     lab_daumel  0.0000           0.9995    0.002045             0.000570                   645                            540
+shuffled   LOLO        lab_gao  0.0005           0.9988    0.001736             0.000563                   758                            527
+shuffled   LOLO      lab_singh     NaN              NaN    0.072928             0.130424                 15149                          15324
+shuffled   LOTO   cobaltstrike  0.0465           0.9991    0.000541             0.000847                   566                            812
+shuffled   LOTO        dns2tcp  0.0011           0.9999    0.000407             0.000570                   519                            534
+shuffled   LOTO        dnscat2  0.0001           0.9996    0.000180             0.000573                   239                            534
+shuffled   LOTO dnsexfiltrator  0.0000           0.9995    0.002045             0.000570                   645                            540
+shuffled   LOTO         dnspot  0.1689           0.9998    0.001060             0.000570                   853                            541
+shuffled   LOTO         iodine  0.0057           0.9996    0.001128             0.000573                   785                            537
+shuffled   LOTO      ozymandns  0.0034           0.9985    0.001239             0.000520                   999                            496
+shuffled   LOTO   tcp_over_dns  0.0001           0.9991    0.000746             0.000571                   591                            541
+
+=== fixed_0.5: variant vs baseline (seed 0) ===
+ variant scheme           fold  recall  baseline_recall  campus_fpr  baseline_campus_fpr  campus_hosts_alarmed  baseline_campus_hosts_alarmed
+shuffled   LOLO       lab_chen  0.2022           0.6171    0.469914             0.000002                  3408                              2
+shuffled   LOLO     lab_daumel  0.4785           0.9995    0.458458             0.000009                  3394                             27
+shuffled   LOLO        lab_gao  0.0225           0.9987    0.562411             0.000007                  3415                             20
+shuffled   LOLO      lab_singh     NaN              NaN    0.492110             0.019393                 16821                          10041
+shuffled   LOTO   cobaltstrike  0.6252           0.9948    0.557077             0.000006                  3439                             20
+shuffled   LOTO        dns2tcp  0.3333           0.9998    0.563397             0.000008                  3431                             23
+shuffled   LOTO        dnscat2  0.5678           0.9995    0.491571             0.000009                  3383                             23
+shuffled   LOTO dnsexfiltrator  0.4785           0.9995    0.458458             0.000009                  3394                             27
+shuffled   LOTO         dnspot  0.5946           0.9998    0.411482             0.000008                  3347                             22
+shuffled   LOTO         iodine  0.2693           0.8102    0.511348             0.000007                  3371                             24
+shuffled   LOTO      ozymandns  0.3029           0.9984    0.370757             0.000002                  3346                              8
+shuffled   LOTO   tcp_over_dns  0.0251           0.9990    0.475016             0.000006                  3381                             21

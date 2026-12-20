@@ -1,0 +1,27 @@
+attack queries by tool x lab (all files)
+lab                      113.54.129.0/24  192.168.0.0/24  192.168.117.0/24  198.41.0.0/24      All
+tool                                                                                              
+cobaltstrike                           0               0                 0         150010   150010
+dns2tcp                                0               0                 0          96602    96602
+dnscat2                                0               0                 0         200000   200000
+dnsexfiltrator                         0          111717                 0              0   111717
+dnsexfiltrator_modified                0           74983                 0              0    74983
+dnspot                                 0               0             26687              0    26687
+iodine                                 0               0                 0         130248   130248
+ozymandns                              0               0                 0          75049    75049
+tcp_over_dns                      206811               0                 0              0   206811
+All                               206811          186700             26687         651909  1072107
+
+excluding files marked duplicate
+lab                      113.54.129.0/24  192.168.0.0/24  192.168.117.0/24  198.41.0.0/24      All
+tool                                                                                              
+cobaltstrike                           0               0                 0         150010   150010
+dns2tcp                                0               0                 0          96602    96602
+dnscat2                                0               0                 0         175000   175000
+dnsexfiltrator                         0          111717                 0              0   111717
+dnsexfiltrator_modified                0           74983                 0              0    74983
+dnspot                                 0               0             26687              0    26687
+iodine                                 0               0                 0         130248   130248
+ozymandns                              0               0                 0          75049    75049
+tcp_over_dns                      206811               0                 0              0   206811
+All                               206811          186700             26687         626909  1047107

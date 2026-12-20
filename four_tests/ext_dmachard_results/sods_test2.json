@@ -1,0 +1,321 @@
+{
+  "pcap": "four_tests/ext/ext_dmachard/sods.pcap",
+  "seed": 0,
+  "tool_rule": null,
+  "queries": 493,
+  "skipped": {},
+  "results": [
+    {
+      "model": "LOLO_lab_chen",
+      "queries": 493,
+      "thresholds": {
+        "worst_0.1pct": 1.345586020311487e-06,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 464,
+        "alert_rate": 0.9412,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "hsc.fr": 464
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 108,
+        "alert_rate": 0.2191,
+        "seconds_to_first_alert": 0.2,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "hsc.fr": 108
+        }
+      }
+    },
+    {
+      "model": "LOLO_lab_daumel",
+      "queries": 493,
+      "thresholds": {
+        "worst_0.1pct": 0.0022449349231482064,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 492,
+        "alert_rate": 0.998,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "hsc.fr": 492
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 492,
+        "alert_rate": 0.998,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "hsc.fr": 492
+        }
+      }
+    },
+    {
+      "model": "LOLO_lab_gao",
+      "queries": 493,
+      "thresholds": {
+        "worst_0.1pct": 0.0022398340436484156,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 492,
+        "alert_rate": 0.998,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "hsc.fr": 492
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 492,
+        "alert_rate": 0.998,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "hsc.fr": 492
+        }
+      }
+    },
+    {
+      "model": "LOLO_lab_singh",
+      "queries": 493,
+      "thresholds": {
+        "worst_0.1pct": 5.761260421639106e-06,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 493,
+        "alert_rate": 1.0,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "hsc.fr": 493
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 492,
+        "alert_rate": 0.998,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "hsc.fr": 492
+        }
+      }
+    },
+    {
+      "model": "LOTO_cobaltstrike",
+      "queries": 493,
+      "thresholds": {
+        "worst_0.1pct": 4.361296205122473e-06,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 492,
+        "alert_rate": 0.998,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "hsc.fr": 492
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 490,
+        "alert_rate": 0.9939,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "hsc.fr": 490
+        }
+      }
+    },
+    {
+      "model": "LOTO_dns2tcp",
+      "queries": 493,
+      "thresholds": {
+        "worst_0.1pct": 0.002032406669644192,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 492,
+        "alert_rate": 0.998,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "hsc.fr": 492
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 492,
+        "alert_rate": 0.998,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "hsc.fr": 492
+        }
+      }
+    },
+    {
+      "model": "LOTO_dnscat2",
+      "queries": 493,
+      "thresholds": {
+        "worst_0.1pct": 0.0022141848197537606,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 492,
+        "alert_rate": 0.998,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "hsc.fr": 492
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 492,
+        "alert_rate": 0.998,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "hsc.fr": 492
+        }
+      }
+    },
+    {
+      "model": "LOTO_dnsexfiltrator",
+      "queries": 493,
+      "thresholds": {
+        "worst_0.1pct": 0.0022449349231482064,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 492,
+        "alert_rate": 0.998,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "hsc.fr": 492
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 492,
+        "alert_rate": 0.998,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "hsc.fr": 492
+        }
+      }
+    },
+    {
+      "model": "LOTO_dnspot",
+      "queries": 493,
+      "thresholds": {
+        "worst_0.1pct": 0.0018925809764959065,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 492,
+        "alert_rate": 0.998,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "hsc.fr": 492
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 492,
+        "alert_rate": 0.998,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "hsc.fr": 492
+        }
+      }
+    },
+    {
+      "model": "LOTO_iodine",
+      "queries": 493,
+      "thresholds": {
+        "worst_0.1pct": 0.00210710786870828,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 492,
+        "alert_rate": 0.998,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "hsc.fr": 492
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 491,
+        "alert_rate": 0.9959,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "hsc.fr": 491
+        }
+      }
+    },
+    {
+      "model": "LOTO_ozymandns",
+      "queries": 493,
+      "thresholds": {
+        "worst_0.1pct": 0.001987141505263235,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 491,
+        "alert_rate": 0.9959,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "hsc.fr": 491
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 488,
+        "alert_rate": 0.9899,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "hsc.fr": 488
+        }
+      }
+    },
+    {
+      "model": "LOTO_tcp_over_dns",
+      "queries": 493,
+      "thresholds": {
+        "worst_0.1pct": 0.0022984207257496438,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 492,
+        "alert_rate": 0.998,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "hsc.fr": 492
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 492,
+        "alert_rate": 0.998,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "hsc.fr": 492
+        }
+      }
+    }
+  ]
+}

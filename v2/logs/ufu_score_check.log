@@ -1,0 +1,22 @@
+models verified (sha256) | saved thresholds:
+  seed 0: M_A 0.1%=5.76e-06 1%=2.12e-07 | M_C 0.1%=0.00184 1%=7.16e-07 | M_U 0.1%=0.00221 1%=7.49e-07
+  seed 1: M_A 0.1%=7.14e-06 1%=2.36e-07 | M_C 0.1%=0.0018 1%=6.88e-07 | M_U 0.1%=0.00216 1%=6.17e-07
+  seed 2: M_A 0.1%=1.96e-06 1%=2.1e-07 | M_C 0.1%=0.00187 1%=7.54e-07 | M_U 0.1%=0.00224 1%=7.87e-07
+  seed 3: M_A 0.1%=1.15e-05 1%=2.41e-07 | M_C 0.1%=0.00178 1%=8.7e-07 | M_U 0.1%=0.00214 1%=6.69e-07
+  seed 4: M_A 0.1%=9.7e-06 1%=2.3e-07 | M_C 0.1%=0.00186 1%=7.3e-07 | M_U 0.1%=0.00223 1%=9.08e-07
+self-test M_A seed 0: all 12 external captures reproduce saved worst_0.1pct alert counts exactly
+self-test M_U seed 0: all 12 external captures reproduce saved worst_0.1pct alert counts exactly
+M_C seed 0 worst_0.1pct alerts (manual comparison with singh_plus_campus/frac1/seed0/external_per_capture.csv):
+  ALEXA 1264 | daily_dns_00001_20210801210619 43 | daily_dns_00002_20210802150257 538 | daily_dns_00003_20210803112034 73 | det_a_up 37823 | dns2tcp 22 | dnscat2 12 | dnsextrator 14 | dnsshell_txt_down 12447 | dnsshell_txt_up 62521 | iodine 5 | sods 492
+verified File01_Do53_Benign: 2,200,352 rows
+verified File02_Do53_Benign: 2,201,218 rows
+verified File03_Do53_Benign: 2,201,176 rows
+verified File04_Do53_Benign: 2,201,218 rows
+verified File05_Do53_Benign: 2,201,382 rows
+verified File06_Do53_Benign: 7,234,676 rows
+verified File07_Do53_Exfiltration: 4,489 rows | tunnel 4,361
+verified File08_Do53_Exfiltration: 3,366,076 rows | tunnel 3,359,489
+verified File09_Do53_Exfiltration: 25,481 rows | tunnel 25,109
+verified File10_Do53_Exfiltration: 58,337 rows | tunnel 58,070
+name overlap with File02 (unique % / query-weighted %): {'File03': (12.713, 20.354), 'File04': (12.712, 20.54), 'File05': (12.713, 20.338), 'File06': (0.004, 9.182)}
+CHECK PASSED: inputs verified and scoring code reproduced saved results; no UFU data scored

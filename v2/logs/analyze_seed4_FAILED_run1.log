@@ -1,0 +1,7 @@
+
+=== LOLO/lab_chen seed 4 ===
+  REPRODUCED (all saved metrics match)  model sha256 884b235a13454017
+  (153s)
+
+=== LOLO/lab_daumel seed 4 ===
+REPRODUCTION FAIL LOLO_lab_daumel seed 4: 1 differences, first: /thresholds/pooled_1pct: rerun 7.161401289564649e-07 != saved 7.161401289564638e-07

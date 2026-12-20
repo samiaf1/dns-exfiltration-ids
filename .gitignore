@@ -8,3 +8,23 @@ v2/data/splits/cache_fingerprint.txt
 *.orig
 v2/data/cache/
 v2/*.log
+*.pid
+v2/data/analysis/**/*.parquet
+four_tests/ext/**/*.pcap
+four_tests/ext/**/*.pcapng
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+four_tests/ext/ext_dmachard/
+# --- release rules 2026-12-23 ---
+v2/data/splits/campus_hosts_seed*.csv
+*.npy
+*.npz
+*.parquet
+.DS_Store
+four_tests/ext/tianjin_official/
+four_tests/ext/ext_ufu/
+four_tests/ext/**/*.pcap
+four_tests/ext/**/*.pcapng
+four_tests/ext/ext_ctu_normal/README_*.md
+v2/data/ufu_eval/intervention/*.pcap

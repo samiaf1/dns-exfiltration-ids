@@ -1,0 +1,35 @@
+{
+  "pcap": "four_tests/dnssec_tunnel.pcap",
+  "seed": 0,
+  "tool_rule": "dnscat2",
+  "queries": 743,
+  "skipped": {},
+  "results": [
+    {
+      "model": "LOTO_dnscat2",
+      "queries": 743,
+      "thresholds": {
+        "worst_0.1pct": 0.0022141848197537606,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 711,
+        "alert_rate": 0.9569,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 2,
+        "top_alerted_domains": {
+          "tunnel.lab": 711
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 703,
+        "alert_rate": 0.9462,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 2,
+        "top_alerted_domains": {
+          "tunnel.lab": 703
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "scheme": "LOLO",
+  "fold": "lab_chen",
+  "seed": 1,
+  "valid_metrics": "attack recall only (+ separately reported benign controls)",
+  "threshold_note": "calibrated on validation benign of every training-side source",
+  "train_rows": {
+    "benign": 2717142,
+    "attack": 336156
+  },
+  "threshold_basis_val_benign_rows": {
+    "top1m": 76247,
+    "campus": 3648930
+  },
+  "thresholds": {
+    "fixed_0.5": 0.5,
+    "pooled_1pct": 1.7761566368831723e-07,
+    "worst_1pct": 1.7841944751684673e-07,
+    "worst_0.1pct": 4.532653839161074e-06
+  },
+  "val_attack_recall": {
+    "fixed_0.5": 1.0,
+    "pooled_1pct": 1.0,
+    "worst_1pct": 1.0,
+    "worst_0.1pct": 1.0
+  },
+  "heldout_attack": {
+    "rows": 626909,
+    "recall": {
+      "fixed_0.5": 0.0137,
+      "pooled_1pct": 0.6316,
+      "worst_1pct": 0.6316,
+      "worst_0.1pct": 0.2346
+    },
+    "per_tool_recall": {
+      "cobaltstrike": {
+        "fixed_0.5": 0.0,
+        "pooled_1pct": 0.4084,
+        "worst_1pct": 0.4083,
+        "worst_0.1pct": 0.0
+      },
+      "dns2tcp": {
+        "fixed_0.5": 0.0,
+        "pooled_1pct": 1.0,
+        "worst_1pct": 1.0,
+        "worst_0.1pct": 0.3384
+      },
+      "dnscat2": {
+        "fixed_0.5": 0.0,
+        "pooled_1pct": 0.5629,
+        "worst_1pct": 0.5629,
+        "worst_0.1pct": 0.0
+      },
+      "iodine": {
+        "fixed_0.5": 0.0085,
+        "pooled_1pct": 0.641,
+        "worst_1pct": 0.641,
+        "worst_0.1pct": 0.6404
+      },
+      "ozymandns": {
+        "fixed_0.5": 0.0996,
+        "pooled_1pct": 0.7476,
+        "worst_1pct": 0.7476,
+        "worst_0.1pct": 0.4129
+      }
+    }
+  },
+  "campus_benign_heldout_hosts": {
+    "rows": 7261145,
+    "fixed_0.5": {
+      "fpr": 1.7e-05,
+      "alarms": 122,
+      "ties_at_threshold": 0,
+      "hosts": 3462,
+      "hosts_alarmed": 17,
+      "alarms_per_alarmed_host_median": 3.0,
+      "alarms_per_alarmed_host_p95": 39.19999999999999
+    },
+    "pooled_1pct": {
+      "fpr": 0.019229,
+      "alarms": 139626,
+      "ties_at_threshold": 1110,
+      "hosts": 3462,
+      "hosts_alarmed": 2050,
+      "alarms_per_alarmed_host_median": 8.0,
+      "alarms_per_alarmed_host_p95": 102.09999999999991
+    },
+    "worst_1pct": {
+      "fpr": 0.019202,
+      "alarms": 139432,
+      "ties_at_threshold": 1,
+      "hosts": 3462,
+      "hosts_alarmed": 2049,
+      "alarms_per_alarmed_host_median": 8.0,
+      "alarms_per_alarmed_host_p95": 101.0
+    },
+    "worst_0.1pct": {
+      "fpr": 0.001753,
+      "alarms": 12729,
+      "ties_at_threshold": 0,
+      "hosts": 3462,
+      "hosts_alarmed": 368,
+      "alarms_per_alarmed_host_median": 3.0,
+      "alarms_per_alarmed_host_p95": 32.64999999999998
+    }
+  },
+  "top1m_benign_all": {
+    "rows": 210000,
+    "fixed_0.5": {
+      "fpr": 0.0,
+      "alarms": 0,
+      "ties_at_threshold": 0
+    },
+    "pooled_1pct": {
+      "fpr": 8.1e-05,
+      "alarms": 17,
+      "ties_at_threshold": 0
+    },
+    "worst_1pct": {
+      "fpr": 8.1e-05,
+      "alarms": 17,
+      "ties_at_threshold": 0
+    },
+    "worst_0.1pct": {
+      "fpr": 0.0,
+      "alarms": 0,
+      "ties_at_threshold": 0
+    }
+  },
+  "top1m_benign_clean (domain never in top-1M training)": {
+    "rows": 200608,
+    "fixed_0.5": {
+      "fpr": 0.0,
+      "alarms": 0,
+      "ties_at_threshold": 0
+    },
+    "pooled_1pct": {
+      "fpr": 1e-05,
+      "alarms": 2,
+      "ties_at_threshold": 0
+    },
+    "worst_1pct": {
+      "fpr": 1e-05,
+      "alarms": 2,
+      "ties_at_threshold": 0
+    },
+    "worst_0.1pct": {
+      "fpr": 0.0,
+      "alarms": 0,
+      "ties_at_threshold": 0
+    }
+  },
+  "top_features_by_gain_share": {
+    "sub_len": 0.98,
+    "b32_ratio": 0.008,
+    "digit_ratio": 0.004,
+    "std_label": 0.004,
+    "max_alpha_run": 0.002,
+    "upper_ratio": 0.001,
+    "hex_ratio": 0.0,
+    "max_same_run": 0.0
+  },
+  "variant": "lexical",
+  "features": [
+    "name_len",
+    "sub_len",
+    "n_labels",
+    "max_label",
+    "mean_label",
+    "std_label",
+    "frac_long_labels",
+    "sub_entropy",
+    "digit_ratio",
+    "hex_ratio",
+    "pure_hex",
+    "b32_ratio",
+    "upper_ratio",
+    "nonascii_ratio",
+    "vowel_consonant_ratio",
+    "max_alpha_run",
+    "max_consonant_run",
+    "max_digit_run",
+    "max_same_run"
+  ],
+  "shuffled_training_labels": false,
+  "run_id": "e4de80accadf2d87",
+  "ablation_id": "9a2682505d9bd1c9",
+  "seconds": 133
+}

@@ -1,0 +1,18 @@
+Feature-removal diagnostic for weakness A - written 2026-12-13 BEFORE any model in this test was trained.
+Fold: LOLO/lab_chen only, seeds 0-4. Training: ablation.run_variant_fold imported UNCHANGED (same splits, cap, weights, settings, threshold rule).
+Conditions:
+  Baseline = the 5 saved original Chen models (sha256 vs analysis JSON; thresholds must equal analysis AND eval JSON).
+  V1 no_hmsl = without hist_mean_sub_len (25 features). Must reproduce the saved results_ablation/no_hmsl Chen record exactly:
+     thresholds, held-out recall incl. per-tool, campus and top-1M alarm counts per rule; otherwise STOP.
+  V2 no_len8 = without hist_mean_sub_len, hist_max_sub_len, sub_len, max_label, mean_label, max_alpha_run, n_labels, name_len (18 features).
+V2 is a length-type DIAGNOSTIC group (source_id single-feature AUC top 10 length features + name_len). It is not a proven complete
+  fingerprint set, and some of these features may carry genuine tunnel signal; that is why V1 and V2 are compared.
+External data: the 12 cached feature matrices (exactly these 12 names, asserted), re-verified against the seed-0 feature hashes.
+Baseline external reproduction: seed 0 must reproduce saved score_pcap LOLO_lab_chen worst_0.1pct alert counts for all 12 captures;
+  saved external results do not exist for seeds 1-4 (score_pcap ran seed 0 only), so for those seeds: model sha256 + thresholds + feature hashes.
+Primary outcome: V2 vs Baseline at worst_0.1pct: pooled external tunnel recall (Tianjin-dominated) and DET recall.
+Success = ALL in ALL 5 seeds: (1) DET recall >= 50% and pooled external recall >= 90%; (2) Chen internal held-out recall >= 99%;
+  (3) campus test-host FPR and Tianjin daily FPR each <= 2x the Baseline's for that seed.
+Interpretation: PASS = promising only (next: all 12 folds x 5 seeds before any adoption).
+  FAIL = this specific removal did not fix the observed Chen/DET failure; it is INCONCLUSIVE about the broader fingerprint
+  hypothesis, because correlated features that remain may still carry it.

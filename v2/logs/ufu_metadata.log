@@ -1,0 +1,67 @@
+
+### File01_Do53_Benign.pcapng  [benign]  datalink 1 = Ethernet
+  packets 4,400,700 | DNS accepted 4,400,692 | queries 2,200,352 | responses 2,200,340 | question errors 0 | skipped {}
+  time 2025-05-30 13:41:39.093320960+00:00 -> 2025-05-30 19:32:07.669841920+00:00 (5.84 h)
+  src hosts 2 {'10.0.30.186': 2200346, '10.0.30.230': 6} | DNS servers 3 {'8.8.8.8': 2199970, '10.0.0.2': 376, '10.0.30.186': 6} | qtypes {1: 1000357, 28: 999990, 12: 200000, 255: 4, 16: 1} | 109s
+
+### File02_Do53_Benign.pcapng  [benign]  datalink 1 = Ethernet
+  packets 4,406,787 | DNS accepted 4,404,534 | queries 2,201,218 | responses 2,203,316 | question errors 0 | skipped {'non-DNS payload on port 53': 43}
+  time 2025-06-05 20:29:36.810437888+00:00 -> 2025-06-06 19:27:53.834690048+00:00 (22.97 h)
+  src hosts 26 {'10.0.30.186': 2201159, '10.0.30.230': 25, '204.76.203.80': 3} | DNS servers 3 {'8.8.8.8': 2199722, '10.0.0.2': 1437, '10.0.30.186': 59} | qtypes {1: 1001315, 28: 999871, 12: 199979, 16: 23, 255: 22} | 107s
+
+### File03_Do53_Benign.pcapng  [benign]  datalink 1 = Ethernet
+  packets 4,406,928 | DNS accepted 4,402,286 | queries 2,201,176 | responses 2,201,110 | question errors 0 | skipped {'non-DNS payload on port 53': 4}
+  time 2025-06-08 22:06:42.835945984+00:00 -> 2025-06-09 20:56:35.931868928+00:00 (22.83 h)
+  src hosts 27 {'10.0.30.186': 2201122, '10.0.30.230': 27, '204.76.203.80': 3} | DNS servers 3 {'8.8.8.8': 2199726, '10.0.0.2': 1396, '10.0.30.186': 54} | qtypes {1: 1001289, 28: 999875, 12: 199976, 16: 20, 255: 12} | 108s
+
+### File04_Do53_Benign.pcapng  [benign]  datalink 1 = Ethernet
+  packets 4,407,246 | DNS accepted 4,402,356 | queries 2,201,218 | responses 2,201,138 | question errors 0 | skipped {'non-DNS payload on port 53': 4}
+  time 2025-06-13 12:31:24.768075008+00:00 -> 2025-06-14 12:01:06.999206912+00:00 (23.5 h)
+  src hosts 25 {'10.0.30.186': 2201155, '10.0.30.230': 32, '204.76.203.229': 3} | DNS servers 3 {'8.8.8.8': 2199723, '10.0.0.2': 1432, '10.0.30.186': 63} | qtypes {1: 1001322, 28: 999875, 12: 199978, 16: 28, 255: 15} | 109s
+
+### File05_Do53_Benign.pcapng  [benign]  datalink 1 = Ethernet
+  packets 4,407,466 | DNS accepted 4,402,691 | queries 2,201,382 | responses 2,201,309 | question errors 0 | skipped {'non-DNS payload on port 53': 2}
+  time 2025-06-16 10:49:59.451406080+00:00 -> 2025-06-17 10:47:43.877319168+00:00 (23.96 h)
+  src hosts 26 {'10.0.30.186': 2201313, '10.0.30.230': 33, '193.142.146.136': 11} | DNS servers 3 {'8.8.8.8': 2199866, '10.0.0.2': 1447, '10.0.30.186': 69} | qtypes {1: 1001397, 28: 999938, 12: 199989, 255: 38, 16: 16} | 111s
+
+### File06_Do53_Benign.pcapng  [benign]  datalink 1 = Ethernet
+  packets 14,600,677 | DNS accepted 14,470,109 | queries 7,234,676 | responses 7,235,433 | question errors 0 | skipped {'non-DNS payload on port 53': 76}
+  time 2025-07-01 13:50:17.085320960+00:00 -> 2025-07-06 11:07:47.470643968+00:00 (117.29 h)
+  src hosts 98 {'10.0.30.186': 7234314, '10.0.30.230': 185, '122.228.23.224': 15} | DNS servers 3 {'8.8.8.8': 7227072, '10.0.0.2': 7242, '10.0.30.186': 362} | qtypes {1: 3292348, 28: 3285030, 12: 657009, 16: 220, 255: 67} | 379s
+
+### File07_Do53_Exfiltration.pcapng  [exfil]  datalink 1 = Ethernet
+  packets 93,178 | DNS accepted 8,927 | queries 4,489 | responses 4,438 | question errors 0 | skipped {}
+  time 2025-08-20 20:16:55.696513792+00:00 -> 2025-08-21 02:46:42.114989056+00:00 (6.5 h)
+  src hosts 1 {'192.168.175.129': 4489} | DNS servers 2 {'192.168.175.130': 4361, '192.168.175.2': 128} | qtypes {15: 1504, 5: 1459, 16: 1398, 1: 109, 28: 12} | 2s
+
+### File08_Do53_Exfiltration.pcapng  [exfil]  datalink 1 = Ethernet
+  packets 6,731,868 | DNS accepted 6,730,844 | queries 3,366,076 | responses 3,364,768 | question errors 0 | skipped {'non-DNS payload on port 53': 80}
+  time 2025-08-28 20:03:59.402668800+00:00 -> 2025-10-06 19:34:03.815098368+00:00 (935.5 h)
+  src hosts 521 {'10.0.30.164': 3364768, '122.228.23.224': 80, '87.120.191.127': 71} | DNS servers 3 {'10.0.20.88': 3359489, '10.0.0.2': 5279, '10.0.30.164': 1308} | qtypes {16: 1121195, 5: 1120055, 15: 1118683, 1: 2803, 28: 2495} | 165s
+
+### File09_Do53_Exfiltration.pcapng  [exfil]  datalink 1 = Ethernet
+  packets 119,350 | DNS accepted 50,824 | queries 25,481 | responses 25,343 | question errors 0 | skipped {}
+  time 2025-08-21 20:53:21.502996992+00:00 -> 2025-08-22 09:11:40.959922944+00:00 (12.31 h)
+  src hosts 1 {'192.168.175.129': 25481} | DNS servers 2 {'192.168.175.130': 25109, '192.168.175.2': 372} | qtypes {16: 8435, 15: 8359, 5: 8315, 1: 348, 28: 17} | 3s
+
+### File10_Do53_Exfiltration.pcapng  [exfil]  datalink 1 = Ethernet
+  packets 177,983 | DNS accepted 116,654 | queries 58,337 | responses 58,317 | question errors 0 | skipped {}
+  time 2025-08-21 02:56:42.045912064+00:00 -> 2025-08-21 20:45:23.872370944+00:00 (17.81 h)
+  src hosts 2 {'192.168.175.129': 58335, '192.168.175.130': 2} | DNS servers 3 {'192.168.175.130': 58070, '192.168.175.2': 265, '8.8.8.8': 2} | qtypes {15: 19484, 16: 19297, 5: 19289, 1: 231, 28: 13} | 4s
+
+===== in time order =====
+                           file  label  queries                           start_utc                             end_utc  hours  n_src  n_dst
+      File01_Do53_Benign.pcapng benign  2200352 2025-05-30 13:41:39.093320960+00:00 2025-05-30 19:32:07.669841920+00:00   5.84      2      3
+      File02_Do53_Benign.pcapng benign  2201218 2025-06-05 20:29:36.810437888+00:00 2025-06-06 19:27:53.834690048+00:00  22.97     26      3
+      File03_Do53_Benign.pcapng benign  2201176 2025-06-08 22:06:42.835945984+00:00 2025-06-09 20:56:35.931868928+00:00  22.83     27      3
+      File04_Do53_Benign.pcapng benign  2201218 2025-06-13 12:31:24.768075008+00:00 2025-06-14 12:01:06.999206912+00:00  23.50     25      3
+      File05_Do53_Benign.pcapng benign  2201382 2025-06-16 10:49:59.451406080+00:00 2025-06-17 10:47:43.877319168+00:00  23.96     26      3
+      File06_Do53_Benign.pcapng benign  7234676 2025-07-01 13:50:17.085320960+00:00 2025-07-06 11:07:47.470643968+00:00 117.29     98      3
+File07_Do53_Exfiltration.pcapng  exfil     4489 2025-08-20 20:16:55.696513792+00:00 2025-08-21 02:46:42.114989056+00:00   6.50      1      2
+File10_Do53_Exfiltration.pcapng  exfil    58337 2025-08-21 02:56:42.045912064+00:00 2025-08-21 20:45:23.872370944+00:00  17.81      2      3
+File09_Do53_Exfiltration.pcapng  exfil    25481 2025-08-21 20:53:21.502996992+00:00 2025-08-22 09:11:40.959922944+00:00  12.31      1      2
+File08_Do53_Exfiltration.pcapng  exfil  3366076 2025-08-28 20:03:59.402668800+00:00 2025-10-06 19:34:03.815098368+00:00 935.50    521      3
+
+benign files overlapping in time: none
+earliest benign file: File01_Do53_Benign.pcapng
+UNSUPPORTED link types: none

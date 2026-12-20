@@ -1,0 +1,8 @@
+rewritten DNS packets: 8721 | packets that could not be parsed/rewritten (left unchanged): 0
+re-extracted rows 4,489 | suffixed tunnel queries 4,361 (original File07 tunnel: 4,361)
+mean of key features, suffixed tunnel: {'sub_len': 40.0, 'sub_entropy': 3.887, 'hex_ratio': 0.925, 'win_queries': 58.492, 'hist_mean_sub_len': 40.0}
+M_C seed 0: median score 1.0000 | recall at saved 0.1% threshold 99.15%  (original UFU: ~0%)
+M_C seed 1: median score 1.0000 | recall at saved 0.1% threshold 98.85%  (original UFU: ~0%)
+M_C seed 2: median score 1.0000 | recall at saved 0.1% threshold 98.67%  (original UFU: ~0%)
+M_C seed 3: median score 1.0000 | recall at saved 0.1% threshold 99.08%  (original UFU: ~0%)
+M_C seed 4: median score 1.0000 | recall at saved 0.1% threshold 98.95%  (original UFU: ~0%)

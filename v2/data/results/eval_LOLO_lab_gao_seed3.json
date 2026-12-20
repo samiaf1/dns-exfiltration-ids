@@ -1,0 +1,124 @@
+{
+  "scheme": "LOLO",
+  "fold": "lab_gao",
+  "seed": 3,
+  "valid_metrics": "recall, FPR, precision, PR-AUC",
+  "threshold_note": "calibrated on validation benign of every training-side source",
+  "train_rows": {
+    "benign": 1992829,
+    "attack": 650878
+  },
+  "threshold_basis_val_benign_rows": {
+    "campus": 3682837
+  },
+  "thresholds": {
+    "fixed_0.5": 0.5,
+    "pooled_1pct": 5.076564545174166e-07,
+    "worst_1pct": 5.076564545174166e-07,
+    "worst_0.1pct": 0.0021597119858799345
+  },
+  "val_attack_recall": {
+    "fixed_0.5": 0.9999,
+    "pooled_1pct": 1.0,
+    "worst_1pct": 1.0,
+    "worst_0.1pct": 1.0
+  },
+  "heldout_attack": {
+    "rows": 233498,
+    "recall": {
+      "fixed_0.5": 0.999,
+      "pooled_1pct": 1.0,
+      "worst_1pct": 1.0,
+      "worst_0.1pct": 0.9992
+    },
+    "per_tool_recall": {
+      "dnspot": {
+        "fixed_0.5": 0.9996,
+        "pooled_1pct": 0.9998,
+        "worst_1pct": 0.9998,
+        "worst_0.1pct": 0.9998
+      },
+      "tcp_over_dns": {
+        "fixed_0.5": 0.999,
+        "pooled_1pct": 1.0,
+        "worst_1pct": 1.0,
+        "worst_0.1pct": 0.9991
+      }
+    }
+  },
+  "campus_benign_heldout_hosts": {
+    "rows": 7069464,
+    "fixed_0.5": {
+      "fpr": 1.8e-05,
+      "alarms": 126,
+      "ties_at_threshold": 0,
+      "hosts": 3462,
+      "hosts_alarmed": 33,
+      "alarms_per_alarmed_host_median": 2.0,
+      "alarms_per_alarmed_host_p95": 11.199999999999996
+    },
+    "pooled_1pct": {
+      "fpr": 0.010203,
+      "alarms": 72130,
+      "ties_at_threshold": 0,
+      "hosts": 3462,
+      "hosts_alarmed": 2621,
+      "alarms_per_alarmed_host_median": 11.0,
+      "alarms_per_alarmed_host_p95": 106.0
+    },
+    "worst_1pct": {
+      "fpr": 0.010203,
+      "alarms": 72130,
+      "ties_at_threshold": 0,
+      "hosts": 3462,
+      "hosts_alarmed": 2621,
+      "alarms_per_alarmed_host_median": 11.0,
+      "alarms_per_alarmed_host_p95": 106.0
+    },
+    "worst_0.1pct": {
+      "fpr": 0.000515,
+      "alarms": 3644,
+      "ties_at_threshold": 4885,
+      "hosts": 3462,
+      "hosts_alarmed": 509,
+      "alarms_per_alarmed_host_median": 4.0,
+      "alarms_per_alarmed_host_p95": 23.0
+    }
+  },
+  "heldout_lab_benign (Gao top-1M)": {
+    "rows": 1006247,
+    "fixed_0.5": {
+      "fpr": 0.0,
+      "alarms": 0,
+      "ties_at_threshold": 0
+    },
+    "pooled_1pct": {
+      "fpr": 0.005189,
+      "alarms": 5221,
+      "ties_at_threshold": 0
+    },
+    "worst_1pct": {
+      "fpr": 0.005189,
+      "alarms": 5221,
+      "ties_at_threshold": 0
+    },
+    "worst_0.1pct": {
+      "fpr": 4e-06,
+      "alarms": 4,
+      "ties_at_threshold": 548
+    }
+  },
+  "heldout_lab_pr_auc (Gao attacks vs Gao benign)": 1.0,
+  "top_features_by_gain_share": {
+    "win_unique_subs": 0.993,
+    "win_unique_ratio": 0.002,
+    "hist_max_sub_len": 0.002,
+    "name_len": 0.0,
+    "mean_label": 0.0,
+    "sub_len": 0.0,
+    "hex_ratio": 0.0,
+    "max_label": 0.0
+  },
+  "seconds": 172,
+  "run_id": "e4de80accadf2d87"
+}

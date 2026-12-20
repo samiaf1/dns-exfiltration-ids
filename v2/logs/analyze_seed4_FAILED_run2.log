@@ -1,0 +1,47 @@
+
+=== LOLO/lab_chen seed 4 ===
+  REPRODUCED (all saved metrics match)  model sha256 884b235a13454017
+  (167s)
+
+=== LOLO/lab_daumel seed 4 ===
+  REPRODUCED (all saved metrics match)  model sha256 8f6c8ee368cc922b
+  (176s)
+
+=== LOLO/lab_gao seed 4 ===
+  REPRODUCED (all saved metrics match)  model sha256 dab6cdc866d8f391
+  (173s)
+
+=== LOLO/lab_singh seed 4 ===
+  REPRODUCED (all saved metrics match)  model sha256 a9b3da659f957450
+  (394s)
+
+=== LOTO/cobaltstrike seed 4 ===
+  REPRODUCED (all saved metrics match)  model sha256 e8b13c6ff9a94d36
+  (165s)
+
+=== LOTO/dns2tcp seed 4 ===
+  REPRODUCED (all saved metrics match)  model sha256 6d5fe23b3d265427
+  (166s)
+
+=== LOTO/dnscat2 seed 4 ===
+  REPRODUCED (all saved metrics match)  model sha256 f16c3b918502a70d
+  (169s)
+
+=== LOTO/dnsexfiltrator seed 4 ===
+  REPRODUCED (all saved metrics match)  model sha256 1195cced65d1be95
+  (167s)
+
+=== LOTO/dnspot seed 4 ===
+  REPRODUCED (all saved metrics match)  model sha256 7a5d28240a6516fd
+  (180s)
+
+=== LOTO/iodine seed 4 ===
+  REPRODUCED (all saved metrics match)  model sha256 e858db5e66db0f2e
+  (166s)
+
+=== LOTO/ozymandns seed 4 ===
+  REPRODUCED (all saved metrics match)  model sha256 498a93fcf444daf5
+  (173s)
+
+=== LOTO/tcp_over_dns seed 4 ===
+REPRODUCTION FAIL LOTO_tcp_over_dns seed 4: 1 differences, first: /thresholds/worst_1pct: rerun 9.461641800536662e-07 != saved 9.461641800536645e-07

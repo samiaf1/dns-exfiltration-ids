@@ -1,0 +1,127 @@
+reading File01_Do53_Benign.pcapng ...
+### File01_Do53_Benign.pcapng: queries 2,200,352 | unique reg domains 25
+  top reg domains   {'amazonaws.com': 800139, 'ec2.internal': 400070, 'compute.internal': 400054, 'in-addr.arpa': 200000, 'amazon.com': 72520}
+  top first labels  {'8': 200000, 'account': 101290, 'calendar': 101270, 'api': 101060, 'photos': 101010}
+  top last labels   {'com': 1200217, 'internal': 800124, 'arpa': 200000, 'goog': 6, 'org': 2}
+  labels per name   {7: 763492, 6: 599984, 5: 363662, 3: 363615, 8: 72988, 4: 36606} | DNS servers {'8.8.8.8': 2199970, '10.0.0.2': 376, '10.0.30.186': 6}
+  unique names 1,123 (calibration file)
+  116s
+
+reading File02_Do53_Benign.pcapng ...
+### File02_Do53_Benign.pcapng: queries 2,201,218 | unique reg domains 20,320
+  top reg domains   {'amazonaws.com': 800503, 'ec2.internal': 400239, 'compute.internal': 400217, 'in-addr.arpa': 199979, 'gov.in': 914}
+  top first labels  {'8': 199979, 'google': 2864, 'nic': 1790, 'blogspot': 1300, 'wpad': 1125}
+  top last labels   {'com': 989674, 'internal': 800456, 'arpa': 199979, 'net': 25268, 'org': 18092}
+  labels per name   {6: 963911, 5: 400158, 4: 364851, 2: 364045, 7: 71504, 3: 35918} | DNS servers {'8.8.8.8': 2199722, '10.0.0.2': 1437, '10.0.30.186': 59}
+  unique names 104,389 | in File01: 0.018% of unique names, 9.151% of queries
+  114s
+
+reading File03_Do53_Benign.pcapng ...
+### File03_Do53_Benign.pcapng: queries 2,201,176 | unique reg domains 1,265
+  top reg domains   {'amazonaws.com': 800500, 'ec2.internal': 400227, 'compute.internal': 400221, 'in-addr.arpa': 199976, 'gov.in': 620}
+  top first labels  {'8': 199976, 'amazon': 4620, 'neuvoo': 3360, 'audible': 3320, 'mi': 3260}
+  top last labels   {'com': 981042, 'internal': 800448, 'arpa': 199976, 'ru': 25665, 'net': 24339}
+  labels per name   {6: 966086, 5: 400284, 4: 366869, 2: 366196, 7: 67302, 3: 33868} | DNS servers {'8.8.8.8': 2199726, '10.0.0.2': 1396, '10.0.30.186': 54}
+  unique names 6,269 | in File01: 0.303% of unique names, 9.149% of queries
+  122s
+
+reading File04_Do53_Benign.pcapng ...
+### File04_Do53_Benign.pcapng: queries 2,201,218 | unique reg domains 1,264
+  top reg domains   {'amazonaws.com': 800508, 'ec2.internal': 400238, 'compute.internal': 400224, 'in-addr.arpa': 199978, 'gov.in': 686}
+  top first labels  {'8': 199978, 'amazon': 4270, 'audible': 3300, 'nic': 3300, 'mi': 3290}
+  top last labels   {'com': 980718, 'internal': 800462, 'arpa': 199978, 'ru': 25619, 'net': 24263}
+  labels per name   {6: 966246, 5: 400282, 4: 367065, 2: 366380, 7: 66954, 3: 33693} | DNS servers {'8.8.8.8': 2199723, '10.0.0.2': 1432, '10.0.30.186': 63}
+  unique names 6,262 | in File01: 0.287% of unique names, 9.151% of queries
+  118s
+
+reading File05_Do53_Benign.pcapng ...
+### File05_Do53_Benign.pcapng: queries 2,201,382 | unique reg domains 1,265
+  top reg domains   {'amazonaws.com': 800581, 'ec2.internal': 400267, 'compute.internal': 400261, 'in-addr.arpa': 199989, 'net.tr': 676}
+  top first labels  {'8': 199989, 'amazon': 5040, 'nic': 3310, 'adobe': 3290, 'mi': 3280}
+  top last labels   {'com': 980021, 'internal': 800528, 'arpa': 199989, 'ru': 25963, 'net': 24160}
+  labels per name   {6: 966283, 5: 400276, 4: 367088, 2: 366373, 7: 66974, 3: 33693} | DNS servers {'8.8.8.8': 2199866, '10.0.0.2': 1447, '10.0.30.186': 69}
+  unique names 6,269 | in File01: 0.335% of unique names, 9.152% of queries
+  122s
+
+reading File06_Do53_Benign.pcapng ...
+### File06_Do53_Benign.pcapng: queries 7,234,676 | unique reg domains 186,505
+  top reg domains   {'amazonaws.com': 2631098, 'ec2.internal': 1315428, 'compute.internal': 1315410, 'in-addr.arpa': 657009, 'gov.br': 1704}
+  top first labels  {'8': 657039, 'wpad': 5733, 'amazon': 4410, 'nic': 4134, 'google': 1981}
+  top last labels   {'com': 3213314, 'internal': 2630838, 'arpa': 657015, 'net': 70152, 'ru': 61108}
+  labels per name   {6: 3150075, 5: 1314887, 4: 1183598, 2: 1179323, 7: 267644, 3: 134547} | DNS servers {'8.8.8.8': 7227072, '10.0.0.2': 7242, '10.0.30.186': 362}
+  unique names 963,111 | in File01: 0.002% of unique names, 9.181% of queries
+  357s
+
+reading File07_Do53_Exfiltration.pcapng ...
+### File07_Do53_Exfiltration.pcapng: queries 4,489 | unique reg domains 4,366
+  top reg domains   {'ubuntu.com': 97, 'snapcraft.io': 16, 'in-addr.arpa': 7, 'io.localdomain': 6, 'snapcraftcontent.com': 2}
+  top first labels  {'dnscat': 4361, 'connectivity-check': 97, 'api': 20, '129': 7, 'canonical-bos01': 2}
+  top last labels   {'com': 99, 'io': 16, 'arpa': 7, 'localdomain': 6, '4bae01f2af3385d336c4cf011be498758c': 1}
+  labels per name   {2: 4361, 3: 113, 4: 8, 6: 7} | DNS servers {'192.168.175.130': 4361, '192.168.175.2': 128}
+  [ubuntu.com] 97 (2.16%) servers {'192.168.175.2': 97} qtypes {1: 97}
+      examples ['connectivity-check.ubuntu.com', 'connectivity-check.ubuntu.com', 'connectivity-check.ubuntu.com']
+  [snapcraft.io] 16 (0.36%) servers {'192.168.175.2': 16} qtypes {28: 8, 1: 8}
+      examples ['api.snapcraft.io', 'api.snapcraft.io', 'api.snapcraft.io']
+  [in-addr.arpa] 7 (0.16%) servers {'192.168.175.2': 7} qtypes {12: 7}
+      examples ['129.175.168.192.in-addr.arpa', '129.175.168.192.in-addr.arpa', '129.175.168.192.in-addr.arpa']
+  [io.localdomain] 6 (0.13%) servers {'192.168.175.2': 6} qtypes {28: 3, 1: 3}
+      examples ['api.snapcraft.io.localdomain', 'api.snapcraft.io.localdomain', 'api.snapcraft.io.localdomain']
+  [snapcraftcontent.com] 2 (0.04%) servers {'192.168.175.2': 2} qtypes {28: 1, 1: 1}
+      examples ['canonical-bos01.cdn.snapcraftcontent.com', 'canonical-bos01.cdn.snapcraftcontent.com']
+  2s
+
+reading File08_Do53_Exfiltration.pcapng ...
+### File08_Do53_Exfiltration.pcapng: queries 3,366,076 | unique reg domains 3,359,589
+  top reg domains   {'amazonaws.com': 4086, 'ubuntu.com': 771, 'snapcraft.io': 396, 'version.bind': 344, 'gsu.edu': 145}
+  top first labels  {'dnscat': 3359489, 'ssm': 4086, 'api': 390, 'version': 344, 'motd': 196}
+  top last labels   {'com': 5215, 'io': 402, 'bind': 344, 'edu': 153, 'org': 149}
+  labels per name   {2: 3360398, 4: 4168, 3: 966, 5: 329, 7: 103, 1: 100} | DNS servers {'10.0.20.88': 3359489, '10.0.0.2': 5279, '10.0.30.164': 1308}
+  [amazonaws.com] 4,086 (0.12%) servers {'10.0.0.2': 4086} qtypes {28: 2043, 1: 2043}
+      examples ['ssm.sa-east-1.amazonaws.com', 'ssm.sa-east-1.amazonaws.com', 'ssm.sa-east-1.amazonaws.com']
+  [ubuntu.com] 771 (0.02%) servers {'10.0.0.2': 771} qtypes {33: 300, 1: 236, 28: 235}
+      examples ['changelogs.ubuntu.com', 'changelogs.ubuntu.com', 'motd.ubuntu.com']
+  [snapcraft.io] 396 (0.01%) servers {'10.0.0.2': 396} qtypes {1: 198, 28: 198}
+      examples ['api.snapcraft.io', 'api.snapcraft.io', 'api.snapcraft.io']
+  [version.bind] 344 (0.01%) servers {'10.0.30.164': 344} qtypes {16: 339, 255: 5}
+      examples ['version.bind', 'version.bind', 'version.bind']
+  [gsu.edu] 145 (0.00%) servers {'10.0.30.164': 145} qtypes {255: 145}
+      examples ['gsu.edu', 'gsu.edu', 'gsu.edu']
+  182s
+
+reading File09_Do53_Exfiltration.pcapng ...
+### File09_Do53_Exfiltration.pcapng: queries 25,481 | unique reg domains 25,115
+  top reg domains   {'ubuntu.com': 331, 'snapcraft.io': 22, 'io.localdomain': 8, 'in-addr.arpa': 7, 'snapcraftcontent.com': 2}
+  top first labels  {'dnscat': 25109, 'connectivity-check': 331, 'dashboard': 20, 'api': 10, '129': 7}
+  top last labels   {'com': 333, 'io': 22, 'localdomain': 8, 'arpa': 7, 'org': 2}
+  labels per name   {2: 25109, 3: 355, 4: 10, 6: 7} | DNS servers {'192.168.175.130': 25109, '192.168.175.2': 372}
+  [ubuntu.com] 331 (1.30%) servers {'192.168.175.2': 331} qtypes {1: 331}
+      examples ['connectivity-check.ubuntu.com', 'connectivity-check.ubuntu.com', 'connectivity-check.ubuntu.com']
+  [snapcraft.io] 22 (0.09%) servers {'192.168.175.2': 22} qtypes {28: 11, 1: 11}
+      examples ['api.snapcraft.io', 'api.snapcraft.io', 'dashboard.snapcraft.io']
+  [io.localdomain] 8 (0.03%) servers {'192.168.175.2': 8} qtypes {28: 4, 1: 4}
+      examples ['dashboard.snapcraft.io.localdomain', 'dashboard.snapcraft.io.localdomain', 'dashboard.snapcraft.io.localdomain']
+  [in-addr.arpa] 7 (0.03%) servers {'192.168.175.2': 7} qtypes {12: 7}
+      examples ['129.175.168.192.in-addr.arpa', '129.175.168.192.in-addr.arpa', '129.175.168.192.in-addr.arpa']
+  [snapcraftcontent.com] 2 (0.01%) servers {'192.168.175.2': 2} qtypes {28: 1, 1: 1}
+      examples ['canonical-lgw01.cdn.snapcraftcontent.com', 'canonical-lgw01.cdn.snapcraftcontent.com']
+  4s
+
+reading File10_Do53_Exfiltration.pcapng ...
+### File10_Do53_Exfiltration.pcapng: queries 58,337 | unique reg domains 58,077
+  top reg domains   {'ubuntu.com': 241, 'in-addr.arpa': 10, 'snapcraft.io': 8, 'ntp.org': 2, 'fwupd.org': 2}
+  top first labels  {'dnscat': 58070, 'connectivity-check': 215, '129': 10, 'changelogs': 8, '_http': 7}
+  top last labels   {'com': 243, 'arpa': 10, 'io': 8, 'org': 4, 'localdomain': 2}
+  labels per name   {2: 58067, 3: 237, 6: 14, 5: 11, 4: 8} | DNS servers {'192.168.175.130': 58070, '192.168.175.2': 265, '8.8.8.8': 2}
+  [ubuntu.com] 241 (0.41%) servers {'192.168.175.2': 241} qtypes {1: 223, 33: 13, 28: 5}
+      examples ['connectivity-check.ubuntu.com', 'connectivity-check.ubuntu.com', 'connectivity-check.ubuntu.com']
+  [in-addr.arpa] 10 (0.02%) servers {'192.168.175.2': 10} qtypes {12: 10}
+      examples ['129.175.168.192.in-addr.arpa', '129.175.168.192.in-addr.arpa', '129.175.168.192.in-addr.arpa']
+  [snapcraft.io] 8 (0.01%) servers {'192.168.175.2': 8} qtypes {28: 4, 1: 4}
+      examples ['api.snapcraft.io', 'api.snapcraft.io', 'dashboard.snapcraft.io']
+  [ntp.org] 2 (0.00%) servers {'8.8.8.8': 2} qtypes {1: 1, 28: 1}
+      examples ['2.debian.pool.ntp.org', '2.debian.pool.ntp.org']
+  [fwupd.org] 2 (0.00%) servers {'192.168.175.2': 2} qtypes {1: 1, 28: 1}
+      examples ['cdn.fwupd.org', 'cdn.fwupd.org']
+  4s
+
+saved data/ufu_eval/domains_discovery.csv

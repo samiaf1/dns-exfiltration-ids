@@ -1,0 +1,63 @@
+models verified (sha256) | saved thresholds:
+  seed 0: M_A 0.1%=5.76e-06 1%=2.12e-07 | M_C 0.1%=0.00184 1%=7.16e-07 | M_U 0.1%=0.00221 1%=7.49e-07
+  seed 1: M_A 0.1%=7.14e-06 1%=2.36e-07 | M_C 0.1%=0.0018 1%=6.88e-07 | M_U 0.1%=0.00216 1%=6.17e-07
+  seed 2: M_A 0.1%=1.96e-06 1%=2.1e-07 | M_C 0.1%=0.00187 1%=7.54e-07 | M_U 0.1%=0.00224 1%=7.87e-07
+  seed 3: M_A 0.1%=1.15e-05 1%=2.41e-07 | M_C 0.1%=0.00178 1%=8.7e-07 | M_U 0.1%=0.00214 1%=6.69e-07
+  seed 4: M_A 0.1%=9.7e-06 1%=2.3e-07 | M_C 0.1%=0.00186 1%=7.3e-07 | M_U 0.1%=0.00223 1%=9.08e-07
+verified File01_Do53_Benign: 2,200,352 rows
+verified File02_Do53_Benign: 2,201,218 rows
+verified File03_Do53_Benign: 2,201,176 rows
+verified File04_Do53_Benign: 2,201,218 rows
+verified File05_Do53_Benign: 2,201,382 rows
+verified File06_Do53_Benign: 7,234,676 rows
+verified File07_Do53_Exfiltration: 4,489 rows | tunnel 4,361
+verified File08_Do53_Exfiltration: 3,366,076 rows | tunnel 3,359,489
+verified File09_Do53_Exfiltration: 25,481 rows | tunnel 25,109
+verified File10_Do53_Exfiltration: 58,337 rows | tunnel 58,070
+name overlap with File02 (unique % / query-weighted %): {'File03': (12.713, 20.354), 'File04': (12.712, 20.54), 'File05': (12.713, 20.338), 'File06': (0.004, 9.182)}
+seed 0 M_A scored in 61s
+seed 0 M_C scored in 63s
+seed 0 M_U scored in 65s
+seed 1 M_A scored in 58s
+seed 1 M_C scored in 62s
+seed 1 M_U scored in 66s
+seed 2 M_A scored in 61s
+seed 2 M_C scored in 70s
+seed 2 M_U scored in 67s
+seed 3 M_A scored in 66s
+seed 3 M_C scored in 69s
+seed 3 M_U scored in 70s
+seed 4 M_A scored in 66s
+seed 4 M_C scored in 68s
+seed 4 M_U scored in 71s
+
+=== mean +/- std [min-max] over 5 seeds ===
+M_A T_saved    0.1% | FPR% 81.8255+/-0.0038 [81.8208-81.8299] | StrictOK 0/5 | recall% 0.00+/-0.00 [0.00-0.00]
+M_A T_saved    1%   | FPR% 81.8860+/-0.0060 [81.8763-81.8918] | StrictOK 0/5 | recall% 0.00+/-0.00 [0.00-0.00]
+M_A T_ufu      0.1% | FPR% 0.0977+/-0.0572 [0.0448-0.1940] | StrictOK 4/5 | recall% 0.00+/-0.00 [0.00-0.00]
+M_A T_ufu      1%   | FPR% 0.8985+/-0.5704 [0.3311-1.7986] | StrictOK 4/5 | recall% 0.00+/-0.00 [0.00-0.00]
+M_A T_ufu_sens 0.1% | FPR% 0.0977+/-0.0572 [0.0448-0.1940] | StrictOK 4/5 | recall% 0.00+/-0.00 [0.00-0.00]
+M_A T_ufu_sens 1%   | FPR% 0.8985+/-0.5704 [0.3311-1.7986] | StrictOK 4/5 | recall% 0.00+/-0.00 [0.00-0.00]
+M_C T_saved    0.1% | FPR% 0.0092+/-0.0127 [0.0000-0.0261] | StrictOK 5/5 | recall% 0.00+/-0.00 [0.00-0.00]
+M_C T_saved    1%   | FPR% 57.8226+/-6.1317 [50.7301-63.7719] | StrictOK 0/5 | recall% 0.00+/-0.00 [0.00-0.00]
+M_C T_ufu      0.1% | FPR% 0.0464+/-0.0290 [0.0079-0.0787] | StrictOK 5/5 | recall% 0.00+/-0.00 [0.00-0.00]
+M_C T_ufu      1%   | FPR% 0.3967+/-0.5963 [0.0262-1.4332] | StrictOK 4/5 | recall% 0.00+/-0.00 [0.00-0.00]
+M_C T_ufu_sens 0.1% | FPR% 0.0464+/-0.0290 [0.0079-0.0787] | StrictOK 5/5 | recall% 0.00+/-0.00 [0.00-0.00]
+M_C T_ufu_sens 1%   | FPR% 0.3967+/-0.5963 [0.0262-1.4332] | StrictOK 4/5 | recall% 0.00+/-0.00 [0.00-0.00]
+M_U T_saved    0.1% | FPR% 0.0206+/-0.0283 [0.0000-0.0566] | StrictOK 5/5 | recall% 0.00+/-0.00 [0.00-0.00]
+M_U T_saved    1%   | FPR% 63.2718+/-10.9850 [53.1284-80.7342] | StrictOK 0/5 | recall% 0.00+/-0.00 [0.00-0.00]
+M_U T_ufu      0.1% | FPR% 0.0760+/-0.0515 [0.0001-0.1291] | StrictOK 3/5 | recall% 0.00+/-0.00 [0.00-0.00]
+M_U T_ufu      1%   | FPR% 0.0760+/-0.0515 [0.0001-0.1291] | StrictOK 5/5 | recall% 0.00+/-0.00 [0.00-0.00]
+M_U T_ufu_sens 0.1% | FPR% 0.0760+/-0.0515 [0.0001-0.1291] | StrictOK 3/5 | recall% 0.00+/-0.00 [0.00-0.00]
+M_U T_ufu_sens 1%   | FPR% 0.0760+/-0.0515 [0.0001-0.1291] | StrictOK 5/5 | recall% 0.00+/-0.00 [0.00-0.00]
+
+PRIMARY (M_C, T_ufu, alpha 0.1%):
+ seed      tau  FPR_pct        p  StrictOK  recall_pct  File08_recall_pct
+    0 0.000020 0.026188 0.261879      True    0.001538           0.001518
+    1 0.000055 0.007862 0.078622      True    0.001538           0.001518
+    2 0.000006 0.065983 0.659828      True    0.001538           0.001518
+    3 0.000016 0.078708 0.787082      True    0.001538           0.001518
+    4 0.000015 0.053503 0.535031      True    0.001538           0.001518
+
+PRIMARY VERDICT (frozen criterion): FAIL
+saved /Users/kamal/dns-exfiltration-ids/v2/data/ufu_eval/results/results.csv and summary.json

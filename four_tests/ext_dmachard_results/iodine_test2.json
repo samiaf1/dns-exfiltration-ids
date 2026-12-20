@@ -1,0 +1,319 @@
+{
+  "pcap": "four_tests/ext/ext_dmachard/iodine.pcap",
+  "seed": 0,
+  "tool_rule": null,
+  "queries": 12,
+  "skipped": {},
+  "results": [
+    {
+      "model": "LOLO_lab_chen",
+      "queries": 12,
+      "thresholds": {
+        "worst_0.1pct": 1.345586020311487e-06,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 4,
+        "alert_rate": 0.3333,
+        "seconds_to_first_alert": 0.1,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "biillpi.com": 4
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 0,
+        "alert_rate": 0.0,
+        "seconds_to_first_alert": null,
+        "keys_alerted": 0,
+        "top_alerted_domains": {}
+      }
+    },
+    {
+      "model": "LOLO_lab_daumel",
+      "queries": 12,
+      "thresholds": {
+        "worst_0.1pct": 0.0022449349231482064,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 5,
+        "alert_rate": 0.4167,
+        "seconds_to_first_alert": 0.1,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "biillpi.com": 5
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 1,
+        "alert_rate": 0.0833,
+        "seconds_to_first_alert": 0.1,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "biillpi.com": 1
+        }
+      }
+    },
+    {
+      "model": "LOLO_lab_gao",
+      "queries": 12,
+      "thresholds": {
+        "worst_0.1pct": 0.0022398340436484156,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 2,
+        "alert_rate": 0.1667,
+        "seconds_to_first_alert": 0.1,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "biillpi.com": 2
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 2,
+        "alert_rate": 0.1667,
+        "seconds_to_first_alert": 0.1,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "biillpi.com": 2
+        }
+      }
+    },
+    {
+      "model": "LOLO_lab_singh",
+      "queries": 12,
+      "thresholds": {
+        "worst_0.1pct": 5.761260421639106e-06,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 11,
+        "alert_rate": 0.9167,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "biillpi.com": 11
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 5,
+        "alert_rate": 0.4167,
+        "seconds_to_first_alert": 0.1,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "biillpi.com": 5
+        }
+      }
+    },
+    {
+      "model": "LOTO_cobaltstrike",
+      "queries": 12,
+      "thresholds": {
+        "worst_0.1pct": 4.361296205122473e-06,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 6,
+        "alert_rate": 0.5,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "biillpi.com": 6
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 2,
+        "alert_rate": 0.1667,
+        "seconds_to_first_alert": 0.1,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "biillpi.com": 2
+        }
+      }
+    },
+    {
+      "model": "LOTO_dns2tcp",
+      "queries": 12,
+      "thresholds": {
+        "worst_0.1pct": 0.002032406669644192,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 5,
+        "alert_rate": 0.4167,
+        "seconds_to_first_alert": 0.1,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "biillpi.com": 5
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 1,
+        "alert_rate": 0.0833,
+        "seconds_to_first_alert": 0.1,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "biillpi.com": 1
+        }
+      }
+    },
+    {
+      "model": "LOTO_dnscat2",
+      "queries": 12,
+      "thresholds": {
+        "worst_0.1pct": 0.0022141848197537606,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 5,
+        "alert_rate": 0.4167,
+        "seconds_to_first_alert": 0.1,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "biillpi.com": 5
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 4,
+        "alert_rate": 0.3333,
+        "seconds_to_first_alert": 0.1,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "biillpi.com": 4
+        }
+      }
+    },
+    {
+      "model": "LOTO_dnsexfiltrator",
+      "queries": 12,
+      "thresholds": {
+        "worst_0.1pct": 0.0022449349231482064,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 5,
+        "alert_rate": 0.4167,
+        "seconds_to_first_alert": 0.1,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "biillpi.com": 5
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 1,
+        "alert_rate": 0.0833,
+        "seconds_to_first_alert": 0.1,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "biillpi.com": 1
+        }
+      }
+    },
+    {
+      "model": "LOTO_dnspot",
+      "queries": 12,
+      "thresholds": {
+        "worst_0.1pct": 0.0018925809764959065,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 4,
+        "alert_rate": 0.3333,
+        "seconds_to_first_alert": 0.1,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "biillpi.com": 4
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 1,
+        "alert_rate": 0.0833,
+        "seconds_to_first_alert": 0.1,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "biillpi.com": 1
+        }
+      }
+    },
+    {
+      "model": "LOTO_iodine",
+      "queries": 12,
+      "thresholds": {
+        "worst_0.1pct": 0.00210710786870828,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 2,
+        "alert_rate": 0.1667,
+        "seconds_to_first_alert": 0.1,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "biillpi.com": 2
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 1,
+        "alert_rate": 0.0833,
+        "seconds_to_first_alert": 0.1,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "biillpi.com": 1
+        }
+      }
+    },
+    {
+      "model": "LOTO_ozymandns",
+      "queries": 12,
+      "thresholds": {
+        "worst_0.1pct": 0.001987141505263235,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 2,
+        "alert_rate": 0.1667,
+        "seconds_to_first_alert": 0.1,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "biillpi.com": 2
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 1,
+        "alert_rate": 0.0833,
+        "seconds_to_first_alert": 0.1,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "biillpi.com": 1
+        }
+      }
+    },
+    {
+      "model": "LOTO_tcp_over_dns",
+      "queries": 12,
+      "thresholds": {
+        "worst_0.1pct": 0.0022984207257496438,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 4,
+        "alert_rate": 0.3333,
+        "seconds_to_first_alert": 0.1,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "biillpi.com": 4
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 2,
+        "alert_rate": 0.1667,
+        "seconds_to_first_alert": 0.1,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "biillpi.com": 2
+        }
+      }
+    }
+  ]
+}

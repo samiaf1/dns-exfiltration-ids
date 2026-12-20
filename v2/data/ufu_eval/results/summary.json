@@ -1,0 +1,62 @@
+{
+  "protocol_sha256": "1ad1e00ac7713a8c5b264de25b4caca97fb8af6aa6871678c0fe36ad036fcfd8",
+  "bootstrap_B": 1000,
+  "rng_seed": 20261221,
+  "primary_verdict": "FAIL",
+  "uncertainty_note": "CP = independent-trials assumption; cluster bootstrap = 1-hour blocks; seed spread = model variation. Reported separately.",
+  "primary_rows": [
+    {
+      "seed": 0,
+      "tau": 1.974763612405091e-05,
+      "FPR_pct": 0.02618790020733533,
+      "p": 0.2618790020733533,
+      "StrictOK": true,
+      "recall_pct": 0.0015375559648613342
+    },
+    {
+      "seed": 1,
+      "tau": 5.451131376455336e-05,
+      "FPR_pct": 0.00786215105562385,
+      "p": 0.0786215105562385,
+      "StrictOK": true,
+      "recall_pct": 0.0015375559648613342
+    },
+    {
+      "seed": 2,
+      "tau": 5.808022289132885e-06,
+      "FPR_pct": 0.06598281368465202,
+      "p": 0.6598281368465201,
+      "StrictOK": true,
+      "recall_pct": 0.0015375559648613342
+    },
+    {
+      "seed": 3,
+      "tau": 1.5845609324279473e-05,
+      "FPR_pct": 0.07870822545758731,
+      "p": 0.7870822545758731,
+      "StrictOK": true,
+      "recall_pct": 0.0015375559648613342
+    },
+    {
+      "seed": 4,
+      "tau": 1.5268740148697482e-05,
+      "FPR_pct": 0.05350309413220496,
+      "p": 0.5350309413220496,
+      "StrictOK": true,
+      "recall_pct": 0.0015375559648613342
+    }
+  ],
+  "name_overlap_unique_pct": {
+    "File03": 12.713351411708407,
+    "File04": 12.711593740019165,
+    "File05": 12.713351411708407,
+    "File06": 0.0035302265263297793
+  },
+  "name_overlap_query_pct": {
+    "File03": 20.354392379346308,
+    "File04": 20.53976480294092,
+    "File05": 20.33795134147549,
+    "File06": 9.182387711626616
+  },
+  "seconds": 982
+}

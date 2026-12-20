@@ -1,0 +1,40 @@
+seed 4 thresholds: {'orig_1pct': '2.30426e-07', 'orig_0.1pct': '9.69954e-06', 'cal_time_1pct': '0.996615', 'cal_time_0.1pct': '0.999999', 'cal_hosts_1pct': '0.999776', 'cal_hosts_0.1pct': '1'}
+model sha256 OK: a9b3da659f957450 ...
+seed != 0: per-capture check = same query count AND same feature-matrix sha256 as seed 0
+pre-check OK: all 12 captures ready
+  tunnel dmachard      dns2tcp.pcap                             queries       22  OK(count+featurehash+modelsha): identical feature matrix to seed 0  feat 875d605b3d65
+  tunnel dmachard      dnscat2.pcap                             queries       12  OK(count+featurehash+modelsha): identical feature matrix to seed 0  feat 1d25e639fbfb
+  tunnel dmachard      dnsextrator.pcap                         queries       14  OK(count+featurehash+modelsha): identical feature matrix to seed 0  feat ce107759349a
+  tunnel dmachard      iodine.pcap                              queries       12  OK(count+featurehash+modelsha): identical feature matrix to seed 0  feat f38e6ba5445c
+  tunnel dmachard      sods.pcap                                queries      493  OK(count+featurehash+modelsha): identical feature matrix to seed 0  feat daa764369ccb
+  tunnel tianjin       det_a_up.pcap                            queries   38,365  OK(count+featurehash+modelsha): identical feature matrix to seed 0  feat 456941747758
+  tunnel tianjin       dnsshell_txt_down.pcap                   queries   12,500  OK(count+featurehash+modelsha): identical feature matrix to seed 0  feat b4bbf6afe660
+  tunnel tianjin       dnsshell_txt_up.pcap                     queries   62,529  OK(count+featurehash+modelsha): identical feature matrix to seed 0  feat 32b7c256a04e
+  benign tianjin_daily daily_dns_00001_20210801210619.pcap      queries  274,501  OK(count+featurehash+modelsha): identical feature matrix to seed 0  feat c7bdf10fe174
+  benign tianjin_daily daily_dns_00002_20210802150257.pcap      queries  300,165  OK(count+featurehash+modelsha): identical feature matrix to seed 0  feat 278c94970267
+  benign tianjin_daily daily_dns_00003_20210803112034.pcap      queries  223,688  OK(count+featurehash+modelsha): identical feature matrix to seed 0  feat dcc35695ed28
+  benign tianjin_ALEXA ALEXA.pcap                               queries   68,710  OK(count+featurehash+modelsha): identical feature matrix to seed 0  feat c5167f14c40f
+
+=== per capture: % of queries alerted (tunnel = recall, benign = FPR) ===
+  kind        source                             capture  queries  orig_1pct  orig_0.1pct  cal_time_1pct  cal_time_0.1pct  cal_hosts_1pct  cal_hosts_0.1pct
+tunnel      dmachard                        dns2tcp.pcap       22    100.000      100.000         95.455           45.455          90.909            40.909
+tunnel      dmachard                        dnscat2.pcap       12    100.000      100.000        100.000           16.667          91.667             0.000
+tunnel      dmachard                    dnsextrator.pcap       14    100.000      100.000        100.000           78.571          92.857            64.286
+tunnel      dmachard                         iodine.pcap       12     91.667       66.667         41.667            0.000          41.667             0.000
+tunnel      dmachard                           sods.pcap      493    100.000      100.000         99.594           98.580          99.391            94.929
+tunnel       tianjin                       det_a_up.pcap    38365    100.000       99.781         97.081            1.011          93.231             0.000
+tunnel       tianjin              dnsshell_txt_down.pcap    12500    100.000      100.000         99.672           99.656          99.672            99.656
+tunnel       tianjin                dnsshell_txt_up.pcap    62529    100.000      100.000         99.998           99.986          99.998            99.938
+benign tianjin_daily daily_dns_00001_20210801210619.pcap   274501     41.751       26.622          2.417            0.338           2.136             0.000
+benign tianjin_daily daily_dns_00002_20210802150257.pcap   300165     42.580       27.738          2.757            0.635           2.362             0.001
+benign tianjin_daily daily_dns_00003_20210803112034.pcap   223688     50.101       37.441          2.556            0.355           2.355             0.000
+benign tianjin_ALEXA                          ALEXA.pcap    68710     98.037       88.846         75.676           69.074          75.116             0.865
+
+=== pooled (% of queries alerted) ===
+  TUNNEL dmachard (env-independent for this model)        n=     553 | orig_1pct 99.819% | orig_0.1pct 99.277% | cal_time_1pct 98.192% | cal_time_0.1pct 92.043% | cal_hosts_1pct 97.468% | cal_hosts_0.1pct 87.884%
+  TUNNEL tianjin (Chen lab network: seen by this model)   n= 113,394 | orig_1pct 100.000% | orig_0.1pct 99.926% | cal_time_1pct 98.975% | cal_time_0.1pct 66.463% | cal_hosts_1pct 97.673% | cal_hosts_0.1pct 66.094%
+  TUNNEL all external (dominated by tianjin)              n= 113,947 | orig_1pct 99.999% | orig_0.1pct 99.923% | cal_time_1pct 98.971% | cal_time_0.1pct 66.587% | cal_hosts_1pct 97.672% | cal_hosts_0.1pct 66.200%
+  BENIGN tianjin daily (not used for calibration) -> FPR  n= 798,354 | orig_1pct 44.402% | orig_0.1pct 30.073% | cal_time_1pct 2.584% | cal_time_0.1pct 0.454% | cal_hosts_1pct 2.282% | cal_hosts_0.1pct 0.001%
+  BENIGN tianjin ALEXA (reported separately)              n=  68,710 | orig_1pct 98.037% | orig_0.1pct 88.846% | cal_time_1pct 75.676% | cal_time_0.1pct 69.074% | cal_hosts_1pct 75.116% | cal_hosts_0.1pct 0.865%
+
+seed 4: all 12 captures passed the fail-closed checks.

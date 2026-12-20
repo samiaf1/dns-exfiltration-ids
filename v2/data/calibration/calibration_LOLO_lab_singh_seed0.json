@@ -1,0 +1,80 @@
+{
+  "seed": 0,
+  "model": "data/analysis/seed0/model_LOLO_lab_singh.txt",
+  "original_thresholds": {
+    "fixed_0.5": 0.5,
+    "pooled_1pct": 2.1210149052624225e-07,
+    "worst_1pct": 2.1210149052624225e-07,
+    "worst_0.1pct": 5.761260421639106e-06
+  },
+  "splits": {
+    "time: first 20% of campus traffic -> later 80%": {
+      "worst_1pct/original": {
+        "threshold": 2.1210149052624225e-07,
+        "campus_test_fpr": 0.4670115570181164,
+        "campus_test_alarms": 13541051,
+        "hosts_alarmed": 16244,
+        "top1m_test_fpr": 0.011780952380952382,
+        "val_tunnel_recall_OPTIMISTIC": 1.0
+      },
+      "worst_1pct/calibrated": {
+        "threshold": 0.9916543980356209,
+        "campus_test_fpr": 0.011479798196309591,
+        "campus_test_alarms": 332858,
+        "hosts_alarmed": 7500,
+        "top1m_test_fpr": 4.7619047619047615e-06,
+        "val_tunnel_recall_OPTIMISTIC": 0.9999904503609763
+      },
+      "worst_0.1pct/original": {
+        "threshold": 5.761260421639106e-06,
+        "campus_test_fpr": 0.13114366978237604,
+        "campus_test_alarms": 3802525,
+        "hosts_alarmed": 14649,
+        "top1m_test_fpr": 0.001019047619047619,
+        "val_tunnel_recall_OPTIMISTIC": 1.0
+      },
+      "worst_0.1pct/calibrated": {
+        "threshold": 0.9999650997555757,
+        "campus_test_fpr": 0.0012004438403732162,
+        "campus_test_alarms": 34807,
+        "hosts_alarmed": 2290,
+        "top1m_test_fpr": 0.0,
+        "val_tunnel_recall_OPTIMISTIC": 0.9999618014439055
+      }
+    },
+    "hosts: 20% of hosts -> other 80% (disjoint)": {
+      "worst_1pct/original": {
+        "threshold": 2.1210149052624225e-07,
+        "campus_test_fpr": 0.4684650813925485,
+        "campus_test_alarms": 13523189,
+        "hosts_alarmed": 13348,
+        "top1m_test_fpr": 0.011780952380952382,
+        "val_tunnel_recall_OPTIMISTIC": 1.0
+      },
+      "worst_1pct/calibrated": {
+        "threshold": 0.9740550026533233,
+        "campus_test_fpr": 0.0136733911118489,
+        "campus_test_alarms": 394710,
+        "hosts_alarmed": 7234,
+        "top1m_test_fpr": 9.523809523809523e-06,
+        "val_tunnel_recall_OPTIMISTIC": 0.9999904503609763
+      },
+      "worst_0.1pct/original": {
+        "threshold": 5.761260421639106e-06,
+        "campus_test_fpr": 0.13296053876853778,
+        "campus_test_alarms": 3838174,
+        "hosts_alarmed": 12273,
+        "top1m_test_fpr": 0.001019047619047619,
+        "val_tunnel_recall_OPTIMISTIC": 1.0
+      },
+      "worst_0.1pct/calibrated": {
+        "threshold": 0.9999592463721624,
+        "campus_test_fpr": 0.0013655723889161248,
+        "campus_test_alarms": 39420,
+        "hosts_alarmed": 2372,
+        "top1m_test_fpr": 0.0,
+        "val_tunnel_recall_OPTIMISTIC": 0.9999665762634172
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+kind,source,capture,queries,feature_sha256,repro,orig_1pct,orig_0.1pct,cal_time_1pct,cal_time_0.1pct,cal_hosts_1pct,cal_hosts_0.1pct
+tunnel,dmachard,dns2tcp.pcap,22,875d605b3d651505b9e1173f3982c7c468fa102aabb1083e9bebbf38948c1055,OK(count+featurehash+modelsha),22,22,22,21,22,21
+tunnel,dmachard,dnscat2.pcap,12,1d25e639fbfb6cee6c9360ce73c090a97078919298d88b91a90c22b357b5049b,OK(count+featurehash+modelsha),12,12,11,6,11,6
+tunnel,dmachard,dnsextrator.pcap,14,ce107759349aceef1c93bf82eda305b8923ed881eb4028184577e1a2564d959e,OK(count+featurehash+modelsha),14,14,13,13,13,13
+tunnel,dmachard,iodine.pcap,12,f38e6ba5445cf96c9d126003456786dc00ca7b05b2643b78ed3e928fedacb967,OK(count+featurehash+modelsha),12,11,4,3,4,3
+tunnel,dmachard,sods.pcap,493,daa764369ccb1fcdb0755b4210fce5e946755f555377177519bb6ae2f0715917,OK(count+featurehash+modelsha),493,493,490,486,490,489
+tunnel,tianjin,det_a_up.pcap,38365,4569417477587c75421b63bc3cb466c331561f19f78900907474f9733ca7151b,OK(count+featurehash+modelsha),38365,38365,35954,64,35098,76
+tunnel,tianjin,dnsshell_txt_down.pcap,12500,b4bbf6afe66022ddfac6c686b2604419e889d8a61fe685eb5aa877f413069dc0,OK(count+featurehash+modelsha),12500,12500,12486,12485,12486,12485
+tunnel,tianjin,dnsshell_txt_up.pcap,62529,32b7c256a04e055aa100a25f7b6315040fbfc9388911ff76371856b7ba3764f5,OK(count+featurehash+modelsha),62529,62529,62528,62523,62528,62523
+benign,tianjin_daily,daily_dns_00001_20210801210619.pcap,274501,c7bdf10fe1740e672f46f9fde7479c59d6bf6a9f3a0b5caac23347d8a365232b,OK(count+featurehash+modelsha),193832,75827,4954,20,4651,20
+benign,tianjin_daily,daily_dns_00002_20210802150257.pcap,300165,278c949702678aa9adb7968bafbd9661d4e6df9a17b4052890a1daa4a3f863ce,OK(count+featurehash+modelsha),212860,84097,5381,51,5046,62
+benign,tianjin_daily,daily_dns_00003_20210803112034.pcap,223688,dcc35695ed28ffad185769c2a431e7096a2050f985d5c8439586654a12c4dc64,OK(count+featurehash+modelsha),177404,82263,3585,45,3433,49
+benign,tianjin_ALEXA,ALEXA.pcap,68710,c5167f14c40f986cdf1d4c10b24af41e3fb083314bfd455d48862876a539fa08,OK(count+featurehash+modelsha),68045,64432,3705,10,2490,11

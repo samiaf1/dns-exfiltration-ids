@@ -1,0 +1,40 @@
+protocol + addendum present and unchanged since freezing
+CTU files: sha256 and query counts match the protocol
+
+===== worst_0.1pct: alarms / queries | pooled FPR % | query-level binomial 95% CI (assumes independent queries) =====
+  seed 0 A_original                   CTU-4 1108/3029  CTU-6  105/860  pooled 1213/3889 =  31.191%  [29.736, 32.673]
+  seed 0 B_calibration_only           CTU-4    0/3029  CTU-6   38/860  pooled   38/3889 =   0.977%  [0.692, 1.339]
+  seed 0 C_training_plus_calibration  CTU-4    0/3029  CTU-6    0/860  pooled    0/3889 =   0.000%  [0.000, 0.095]
+  seed 1 A_original                   CTU-4  910/3029  CTU-6  100/860  pooled 1010/3889 =  25.971%  [24.598, 27.379]
+  seed 1 B_calibration_only           CTU-4    0/3029  CTU-6    0/860  pooled    0/3889 =   0.000%  [0.000, 0.095]
+  seed 1 C_training_plus_calibration  CTU-4    0/3029  CTU-6    0/860  pooled    0/3889 =   0.000%  [0.000, 0.095]
+  seed 2 A_original                   CTU-4  985/3029  CTU-6  117/860  pooled 1102/3889 =  28.336%  [26.924, 29.781]
+  seed 2 B_calibration_only           CTU-4    0/3029  CTU-6    2/860  pooled    2/3889 =   0.051%  [0.006, 0.186]
+  seed 2 C_training_plus_calibration  CTU-4    0/3029  CTU-6    0/860  pooled    0/3889 =   0.000%  [0.000, 0.095]
+  seed 3 A_original                   CTU-4  326/3029  CTU-6   51/860  pooled  377/3889 =   9.694%  [8.782, 10.667]
+  seed 3 B_calibration_only           CTU-4    0/3029  CTU-6    0/860  pooled    0/3889 =   0.000%  [0.000, 0.095]
+  seed 3 C_training_plus_calibration  CTU-4    0/3029  CTU-6    0/860  pooled    0/3889 =   0.000%  [0.000, 0.095]
+  seed 4 A_original                   CTU-4  670/3029  CTU-6   44/860  pooled  714/3889 =  18.359%  [17.154, 19.613]
+  seed 4 B_calibration_only           CTU-4    0/3029  CTU-6    0/860  pooled    0/3889 =   0.000%  [0.000, 0.095]
+  seed 4 C_training_plus_calibration  CTU-4   10/3029  CTU-6    0/860  pooled   10/3889 =   0.257%  [0.123, 0.472]
+
+===== worst_1pct: alarms / queries | pooled FPR % | query-level binomial 95% CI (assumes independent queries) =====
+  seed 0 A_original                   CTU-4 1837/3029  CTU-6  307/860  pooled 2144/3889 =  55.130%  [53.550, 56.702]
+  seed 0 B_calibration_only           CTU-4    0/3029  CTU-6   38/860  pooled   38/3889 =   0.977%  [0.692, 1.339]
+  seed 0 C_training_plus_calibration  CTU-4   44/3029  CTU-6    6/860  pooled   50/3889 =   1.286%  [0.956, 1.692]
+  seed 1 A_original                   CTU-4 1917/3029  CTU-6  278/860  pooled 2195/3889 =  56.441%  [54.866, 58.007]
+  seed 1 B_calibration_only           CTU-4    0/3029  CTU-6   51/860  pooled   51/3889 =   1.311%  [0.978, 1.721]
+  seed 1 C_training_plus_calibration  CTU-4   43/3029  CTU-6    8/860  pooled   51/3889 =   1.311%  [0.978, 1.721]
+  seed 2 A_original                   CTU-4 1786/3029  CTU-6  286/860  pooled 2072/3889 =  53.278%  [51.696, 54.856]
+  seed 2 B_calibration_only           CTU-4    9/3029  CTU-6    2/860  pooled   11/3889 =   0.283%  [0.141, 0.506]
+  seed 2 C_training_plus_calibration  CTU-4   45/3029  CTU-6    6/860  pooled   51/3889 =   1.311%  [0.978, 1.721]
+  seed 3 A_original                   CTU-4 1254/3029  CTU-6  283/860  pooled 1537/3889 =  39.522%  [37.981, 41.079]
+  seed 3 B_calibration_only           CTU-4   34/3029  CTU-6    0/860  pooled   34/3889 =   0.874%  [0.606, 1.220]
+  seed 3 C_training_plus_calibration  CTU-4   46/3029  CTU-6   12/860  pooled   58/3889 =   1.491%  [1.134, 1.924]
+  seed 4 A_original                   CTU-4 1248/3029  CTU-6  286/860  pooled 1534/3889 =  39.445%  [37.904, 41.001]
+  seed 4 B_calibration_only           CTU-4   56/3029  CTU-6    0/860  pooled   56/3889 =   1.440%  [1.090, 1.866]
+  seed 4 C_training_plus_calibration  CTU-4   44/3029  CTU-6    8/860  pooled   52/3889 =   1.337%  [1.000, 1.750]
+
+PRE-REGISTERED PRIMARY OUTCOME (C, worst_0.1pct, pooled, all 5 seeds <= 0.1%): FAIL
+Meaning (Addendum 1): only that frozen C models met the criterion on these 2 single-host CTU captures across 5 seeds;
+the interval assumes independent queries from 2 hosts; this is not evidence that B is solved for unseen networks in general.

@@ -1,0 +1,135 @@
+
+=== LOLO/lab_chen seed 0 ===
+  identity OK on 626909 rows; thresholds + native recall match saved run
+  native    rows   626909  mean win_queries 5357.72  recall@0.1% 0.9986  recall@1% 0.9995  capture-keys>=10 detected@0.1% 0.9259
+  cap_60    rows   626909  mean win_queries   59.85  recall@0.1% 0.9277  recall@1% 0.9987  capture-keys>=10 detected@0.1% 0.9259
+  cap_10    rows   626909  mean win_queries    10.0  recall@0.1% 0.5178  recall@1% 0.8015  capture-keys>=10 detected@0.1% 0.8148
+  cap_1     rows   626909  mean win_queries     1.0  recall@0.1% 0.5020  recall@1% 0.7454  capture-keys>=10 detected@0.1% 0.8148
+  cap_0.1   rows   626909  mean win_queries     1.0  recall@0.1% 0.5020  recall@1% 0.7454  capture-keys>=10 detected@0.1% 0.8148
+  thin_10   rows    62705  mean win_queries   536.2  recall@0.1% 0.9454  recall@1% 0.9960  capture-keys>=10 detected@0.1% 0.9615
+  thin_100  rows     6288  mean win_queries   54.05  recall@0.1% 0.6051  recall@1% 0.8502  capture-keys>=10 detected@0.1% 0.92
+  (243s)
+
+=== LOLO/lab_daumel seed 0 ===
+  identity OK on 186700 rows; thresholds + native recall match saved run
+  native    rows   186700  mean win_queries 2341.46  recall@0.1% 0.9995  recall@1% 0.9999  capture-keys>=10 detected@0.1% 1.0
+  cap_60    rows   186700  mean win_queries   59.95  recall@0.1% 0.9954  recall@1% 0.9970  capture-keys>=10 detected@0.1% 1.0
+  cap_10    rows   186700  mean win_queries    10.0  recall@0.1% 0.0055  recall@1% 0.6167  capture-keys>=10 detected@0.1% 1.0
+  cap_1     rows   186700  mean win_queries     1.0  recall@0.1% 0.0042  recall@1% 0.5890  capture-keys>=10 detected@0.1% 1.0
+  cap_0.1   rows   186700  mean win_queries     1.0  recall@0.1% 0.0042  recall@1% 0.5890  capture-keys>=10 detected@0.1% 1.0
+  thin_10   rows    18671  mean win_queries  234.59  recall@0.1% 0.9956  recall@1% 0.9989  capture-keys>=10 detected@0.1% 1.0
+  thin_100  rows     1868  mean win_queries   23.95  recall@0.1% 0.0268  recall@1% 0.9898  capture-keys>=10 detected@0.1% 1.0
+  (140s)
+
+=== LOLO/lab_gao seed 0 ===
+  identity OK on 233498 rows; thresholds + native recall match saved run
+  native    rows   233498  mean win_queries  520.79  recall@0.1% 0.9988  recall@1% 0.9998  capture-keys>=10 detected@0.1% 1.0
+  cap_60    rows   233498  mean win_queries   59.91  recall@0.1% 0.9987  recall@1% 0.9993  capture-keys>=10 detected@0.1% 1.0
+  cap_10    rows   233498  mean win_queries    10.0  recall@0.1% 0.8948  recall@1% 1.0000  capture-keys>=10 detected@0.1% 1.0
+  cap_1     rows   233498  mean win_queries     1.0  recall@0.1% 0.7690  recall@1% 0.9999  capture-keys>=10 detected@0.1% 1.0
+  cap_0.1   rows   233498  mean win_queries     1.0  recall@0.1% 0.7690  recall@1% 0.9999  capture-keys>=10 detected@0.1% 1.0
+  thin_10   rows    23352  mean win_queries   52.41  recall@0.1% 0.9984  recall@1% 1.0000  capture-keys>=10 detected@0.1% 1.0
+  thin_100  rows     2337  mean win_queries    5.57  recall@0.1% 0.8626  recall@1% 0.9996  capture-keys>=10 detected@0.1% 1.0
+  (166s)
+
+=== LOTO/cobaltstrike seed 0 ===
+  identity OK on 150010 rows; thresholds + native recall match saved run
+  native    rows   150010  mean win_queries  3147.9  recall@0.1% 0.9991  recall@1% 0.9997  capture-keys>=10 detected@0.1% 1.0
+  cap_60    rows   150010  mean win_queries   59.81  recall@0.1% 0.9991  recall@1% 0.9997  capture-keys>=10 detected@0.1% 1.0
+  cap_10    rows   150010  mean win_queries    9.99  recall@0.1% 0.6979  recall@1% 0.8335  capture-keys>=10 detected@0.1% 1.0
+  cap_1     rows   150010  mean win_queries     1.0  recall@0.1% 0.4753  recall@1% 0.8332  capture-keys>=10 detected@0.1% 1.0
+  cap_0.1   rows   150010  mean win_queries     1.0  recall@0.1% 0.4753  recall@1% 0.8332  capture-keys>=10 detected@0.1% 1.0
+  thin_10   rows    15008  mean win_queries  315.17  recall@0.1% 0.9917  recall@1% 0.9980  capture-keys>=10 detected@0.1% 1.0
+  thin_100  rows     1508  mean win_queries   31.88  recall@0.1% 0.7818  recall@1% 0.9808  capture-keys>=10 detected@0.1% 1.0
+  (151s)
+
+=== LOTO/dns2tcp seed 0 ===
+  identity OK on 96602 rows; thresholds + native recall match saved run
+  native    rows    96602  mean win_queries 9978.38  recall@0.1% 0.9999  recall@1% 1.0000  capture-keys>=10 detected@0.1% 1.0
+  cap_60    rows    96602  mean win_queries   59.92  recall@0.1% 0.9984  recall@1% 0.9996  capture-keys>=10 detected@0.1% 1.0
+  cap_10    rows    96602  mean win_queries    10.0  recall@0.1% 0.5296  recall@1% 0.6045  capture-keys>=10 detected@0.1% 1.0
+  cap_1     rows    96602  mean win_queries     1.0  recall@0.1% 0.5226  recall@1% 0.8840  capture-keys>=10 detected@0.1% 1.0
+  cap_0.1   rows    96602  mean win_queries     1.0  recall@0.1% 0.5226  recall@1% 0.8840  capture-keys>=10 detected@0.1% 1.0
+  thin_10   rows     9662  mean win_queries  998.36  recall@0.1% 0.9911  recall@1% 0.9965  capture-keys>=10 detected@0.1% 1.0
+  thin_100  rows      968  mean win_queries  100.49  recall@0.1% 0.8936  recall@1% 0.9504  capture-keys>=10 detected@0.1% 1.0
+  (126s)
+
+=== LOTO/dnscat2 seed 0 ===
+  identity OK on 175000 rows; thresholds + native recall match saved run
+  native    rows   175000  mean win_queries 5327.34  recall@0.1% 0.9996  recall@1% 1.0000  capture-keys>=10 detected@0.1% 1.0
+  cap_60    rows   175000  mean win_queries   59.93  recall@0.1% 0.9996  recall@1% 1.0000  capture-keys>=10 detected@0.1% 1.0
+  cap_10    rows   175000  mean win_queries    10.0  recall@0.1% 0.5883  recall@1% 1.0000  capture-keys>=10 detected@0.1% 1.0
+  cap_1     rows   175000  mean win_queries     1.0  recall@0.1% 0.5720  recall@1% 0.8645  capture-keys>=10 detected@0.1% 1.0
+  cap_0.1   rows   175000  mean win_queries     1.0  recall@0.1% 0.5720  recall@1% 0.8645  capture-keys>=10 detected@0.1% 1.0
+  thin_10   rows    17500  mean win_queries  533.21  recall@0.1% 0.9958  recall@1% 0.9999  capture-keys>=10 detected@0.1% 1.0
+  thin_100  rows     1750  mean win_queries   53.84  recall@0.1% 0.5949  recall@1% 0.9994  capture-keys>=10 detected@0.1% 1.0
+  (150s)
+
+=== LOTO/dnsexfiltrator seed 0 ===
+  identity OK on 186700 rows; thresholds + native recall match saved run
+  native    rows   186700  mean win_queries 2341.46  recall@0.1% 0.9995  recall@1% 0.9999  capture-keys>=10 detected@0.1% 1.0
+  cap_60    rows   186700  mean win_queries   59.95  recall@0.1% 0.9954  recall@1% 0.9970  capture-keys>=10 detected@0.1% 1.0
+  cap_10    rows   186700  mean win_queries    10.0  recall@0.1% 0.0055  recall@1% 0.6167  capture-keys>=10 detected@0.1% 1.0
+  cap_1     rows   186700  mean win_queries     1.0  recall@0.1% 0.0042  recall@1% 0.5890  capture-keys>=10 detected@0.1% 1.0
+  cap_0.1   rows   186700  mean win_queries     1.0  recall@0.1% 0.0042  recall@1% 0.5890  capture-keys>=10 detected@0.1% 1.0
+  thin_10   rows    18671  mean win_queries  234.59  recall@0.1% 0.9956  recall@1% 0.9989  capture-keys>=10 detected@0.1% 1.0
+  thin_100  rows     1868  mean win_queries   23.95  recall@0.1% 0.0268  recall@1% 0.9898  capture-keys>=10 detected@0.1% 1.0
+  (138s)
+
+=== LOTO/dnspot seed 0 ===
+  identity OK on 26687 rows; thresholds + native recall match saved run
+  native    rows    26687  mean win_queries  244.77  recall@0.1% 0.9998  recall@1% 0.9998  capture-keys>=10 detected@0.1% 1.0
+  cap_60    rows    26687  mean win_queries    59.3  recall@0.1% 0.9998  recall@1% 0.9998  capture-keys>=10 detected@0.1% 1.0
+  cap_10    rows    26687  mean win_queries    10.0  recall@0.1% 0.9998  recall@1% 0.9998  capture-keys>=10 detected@0.1% 1.0
+  cap_1     rows    26687  mean win_queries     1.0  recall@0.1% 0.9998  recall@1% 0.9998  capture-keys>=10 detected@0.1% 1.0
+  cap_0.1   rows    26687  mean win_queries     1.0  recall@0.1% 0.9998  recall@1% 0.9998  capture-keys>=10 detected@0.1% 1.0
+  thin_10   rows     2670  mean win_queries   24.83  recall@0.1% 0.9996  recall@1% 0.9996  capture-keys>=10 detected@0.1% 1.0
+  thin_100  rows      268  mean win_queries    2.94  recall@0.1% 0.9963  recall@1% 0.9963  capture-keys>=10 detected@0.1% 1.0
+  (118s)
+
+=== LOTO/iodine seed 0 ===
+  identity OK on 130248 rows; thresholds + native recall match saved run
+  native    rows   130248  mean win_queries 7153.05  recall@0.1% 0.9996  recall@1% 0.9998  capture-keys>=10 detected@0.1% 1.0
+  cap_60    rows   130248  mean win_queries   59.87  recall@0.1% 0.8436  recall@1% 0.9996  capture-keys>=10 detected@0.1% 1.0
+  cap_10    rows   130248  mean win_queries    10.0  recall@0.1% 0.9735  recall@1% 0.9736  capture-keys>=10 detected@0.1% 1.0
+  cap_1     rows   130248  mean win_queries     1.0  recall@0.1% 0.6911  recall@1% 0.9736  capture-keys>=10 detected@0.1% 1.0
+  cap_0.1   rows   130248  mean win_queries     1.0  recall@0.1% 0.6911  recall@1% 0.9736  capture-keys>=10 detected@0.1% 1.0
+  thin_10   rows    13029  mean win_queries  715.68  recall@0.1% 0.9907  recall@1% 0.9972  capture-keys>=10 detected@0.1% 1.0
+  thin_100  rows     1309  mean win_queries   71.85  recall@0.1% 0.8579  recall@1% 0.9549  capture-keys>=10 detected@0.1% 1.0
+  (137s)
+
+=== LOTO/ozymandns seed 0 ===
+  identity OK on 75049 rows; thresholds + native recall match saved run
+  native    rows    75049  mean win_queries  782.11  recall@0.1% 0.9985  recall@1% 0.9985  capture-keys>=10 detected@0.1% 0.5
+  cap_60    rows    75049  mean win_queries    59.6  recall@0.1% 0.9981  recall@1% 0.9985  capture-keys>=10 detected@0.1% 0.5
+  cap_10    rows    75049  mean win_queries    10.0  recall@0.1% 0.9977  recall@1% 0.9985  capture-keys>=10 detected@0.1% 0.5
+  cap_1     rows    75049  mean win_queries     1.0  recall@0.1% 0.8961  recall@1% 0.9985  capture-keys>=10 detected@0.1% 0.5
+  cap_0.1   rows    75049  mean win_queries     1.0  recall@0.1% 0.8961  recall@1% 0.9985  capture-keys>=10 detected@0.1% 0.5
+  thin_10   rows     7506  mean win_queries   78.65  recall@0.1% 0.9983  recall@1% 0.9984  capture-keys>=10 detected@0.1% 0.6667
+  thin_100  rows      753  mean win_queries    8.33  recall@0.1% 0.9907  recall@1% 0.9973  capture-keys>=10 detected@0.1% 1.0
+  (119s)
+
+=== LOTO/tcp_over_dns seed 0 ===
+  identity OK on 206811 rows; thresholds + native recall match saved run
+  native    rows   206811  mean win_queries   556.4  recall@0.1% 0.9991  recall@1% 0.9997  capture-keys>=10 detected@0.1% 1.0
+  cap_60    rows   206811  mean win_queries   59.98  recall@0.1% 0.9992  recall@1% 0.9996  capture-keys>=10 detected@0.1% 1.0
+  cap_10    rows   206811  mean win_queries    10.0  recall@0.1% 0.9977  recall@1% 1.0000  capture-keys>=10 detected@0.1% 1.0
+  cap_1     rows   206811  mean win_queries     1.0  recall@0.1% 0.5179  recall@1% 1.0000  capture-keys>=10 detected@0.1% 1.0
+  cap_0.1   rows   206811  mean win_queries     1.0  recall@0.1% 0.5179  recall@1% 1.0000  capture-keys>=10 detected@0.1% 1.0
+  thin_10   rows    20682  mean win_queries   55.98  recall@0.1% 0.9991  recall@1% 1.0000  capture-keys>=10 detected@0.1% 1.0
+  thin_100  rows     2069  mean win_queries    5.92  recall@0.1% 0.9377  recall@1% 1.0000  capture-keys>=10 detected@0.1% 1.0
+  (140s)
+
+mode                   native  cap_60  cap_10   cap_1  cap_0.1  thin_10  thin_100
+scheme fold                                                                      
+LOLO   lab_chen        0.9986  0.9277  0.5178  0.5020   0.5020   0.9454    0.6051
+       lab_daumel      0.9995  0.9954  0.0055  0.0042   0.0042   0.9956    0.0268
+       lab_gao         0.9988  0.9987  0.8948  0.7690   0.7690   0.9984    0.8626
+LOTO   cobaltstrike    0.9991  0.9991  0.6979  0.4753   0.4753   0.9917    0.7818
+       dns2tcp         0.9999  0.9984  0.5296  0.5226   0.5226   0.9911    0.8936
+       dnscat2         0.9996  0.9996  0.5883  0.5720   0.5720   0.9958    0.5949
+       dnsexfiltrator  0.9995  0.9954  0.0055  0.0042   0.0042   0.9956    0.0268
+       dnspot          0.9998  0.9998  0.9998  0.9998   0.9998   0.9996    0.9963
+       iodine          0.9996  0.8436  0.9735  0.6911   0.6911   0.9907    0.8579
+       ozymandns       0.9985  0.9981  0.9977  0.8961   0.8961   0.9983    0.9907
+       tcp_over_dns    0.9991  0.9992  0.9977  0.5179   0.5179   0.9991    0.9377

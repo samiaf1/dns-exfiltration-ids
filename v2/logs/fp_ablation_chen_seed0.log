@@ -1,0 +1,17 @@
+external cache: exactly the 12 expected captures, all feature hashes verified
+Baseline seed 0 reproduces saved score_pcap LOLO_lab_chen alerts for all 12 captures
+V1 no_hmsl reproduces the saved record: thresholds, held-out recall incl. per-tool, campus + top-1M alarms
+
+=== seed 0, worst_1pct ===
+           int.recall% campusFPR%  TJ FPR%  ext rec%    DET%  dmach%  shell%
+Baseline         99.95     0.5391   1.7361     66.32    0.17   93.13   99.95
+no_hmsl          99.95     0.5658   2.3267     66.29    0.02   97.11   99.95
+no_len8          99.90     0.6125   1.3760     66.48    0.61   95.84   99.95
+
+=== seed 0, worst_0.1pct ===
+           int.recall% campusFPR%  TJ FPR%  ext rec%    DET%  dmach%  shell%
+Baseline         99.86     0.0824   0.6803     66.24    0.00   90.60   99.93
+no_hmsl          99.85     0.0830   0.3629     66.24    0.00   90.42   99.93
+no_len8          99.84     0.1014   0.2733     66.21    0.03   90.60   99.88
+
+saved /Users/kamal/dns-exfiltration-ids/v2/data/fp_ablation/seed0/result.json

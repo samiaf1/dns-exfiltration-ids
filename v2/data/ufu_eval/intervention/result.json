@@ -1,0 +1,28 @@
+{
+  "changed_packets": 8721,
+  "failed": 0,
+  "rows": 4489,
+  "suffixed_tunnel": 4361,
+  "results": {
+    "0": {
+      "median_score": 0.9999962780227816,
+      "recall_pct_at_saved_0.1pct": 99.15157074065581
+    },
+    "1": {
+      "median_score": 0.9999904717741318,
+      "recall_pct_at_saved_0.1pct": 98.85347397385921
+    },
+    "2": {
+      "median_score": 0.9999997153743538,
+      "recall_pct_at_saved_0.1pct": 98.67002980967669
+    },
+    "3": {
+      "median_score": 0.9999984357800916,
+      "recall_pct_at_saved_0.1pct": 99.08277917908737
+    },
+    "4": {
+      "median_score": 0.9999980151217545,
+      "recall_pct_at_saved_0.1pct": 98.94519605595048
+    }
+  }
+}

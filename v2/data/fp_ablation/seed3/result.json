@@ -1,0 +1,432 @@
+{
+  "seed": 3,
+  "protocol_sha256": "1d13f23e8f6ecfea9595b454a75dc7074ebf7c78882aea4ec06c9687d49684f7",
+  "conditions": {
+    "Baseline": {
+      "features": [
+        "name_len",
+        "sub_len",
+        "n_labels",
+        "max_label",
+        "mean_label",
+        "std_label",
+        "frac_long_labels",
+        "sub_entropy",
+        "digit_ratio",
+        "hex_ratio",
+        "pure_hex",
+        "b32_ratio",
+        "upper_ratio",
+        "nonascii_ratio",
+        "vowel_consonant_ratio",
+        "max_alpha_run",
+        "max_consonant_run",
+        "max_digit_run",
+        "max_same_run",
+        "win_queries",
+        "win_unique_subs",
+        "win_unique_ratio",
+        "hist_mean_entropy",
+        "hist_mean_sub_len",
+        "hist_max_sub_len",
+        "hist_unique_ratio"
+      ],
+      "thresholds": {
+        "worst_1pct": 1.9500054276944687e-07,
+        "worst_0.1pct": 7.796237682026597e-07
+      },
+      "model_sha256": "932d64eb435561dfdfcdb03aa5514c743ea6c78fc9dcf0fd256bb831c81f0523",
+      "internal_recall": {
+        "worst_1pct": 0.9997,
+        "worst_0.1pct": 0.9987
+      },
+      "campus_test_FPR": {
+        "worst_1pct": 0.8305,
+        "worst_0.1pct": 0.0724
+      },
+      "external": {
+        "worst_1pct": {
+          "ext_tunnel_recall_all": 98.87667073288459,
+          "dmachard_recall": 98.73417721518987,
+          "DET_recall": 96.71575654893783,
+          "dns_shell_recall": 99.98267336629837,
+          "tianjin_daily_FPR": 3.0998779989829073,
+          "ALEXA_FPR": 54.15223402707029,
+          "per_capture_alerts": {
+            "ALEXA.pcap": 37208,
+            "daily_dns_00001_20210801210619.pcap": 8809,
+            "daily_dns_00002_20210802150257.pcap": 10086,
+            "daily_dns_00003_20210803112034.pcap": 5853,
+            "det_a_up.pcap": 37105,
+            "dns2tcp.pcap": 21,
+            "dnscat2.pcap": 12,
+            "dnsextrator.pcap": 14,
+            "dnsshell_txt_down.pcap": 12492,
+            "dnsshell_txt_up.pcap": 62524,
+            "iodine.pcap": 6,
+            "sods.pcap": 493
+          },
+          "per_capture_queries": {
+            "dns2tcp.pcap": 22,
+            "dnscat2.pcap": 12,
+            "dnsextrator.pcap": 14,
+            "iodine.pcap": 12,
+            "sods.pcap": 493,
+            "det_a_up.pcap": 38365,
+            "dnsshell_txt_down.pcap": 12500,
+            "dnsshell_txt_up.pcap": 62529,
+            "daily_dns_00001_20210801210619.pcap": 274501,
+            "daily_dns_00002_20210802150257.pcap": 300165,
+            "daily_dns_00003_20210803112034.pcap": 223688,
+            "ALEXA.pcap": 68710
+          }
+        },
+        "worst_0.1pct": {
+          "ext_tunnel_recall_all": 66.26062994199057,
+          "dmachard_recall": 93.12839059674502,
+          "DET_recall": 0.0,
+          "dns_shell_recall": 99.94402164496395,
+          "tianjin_daily_FPR": 0.8198117627017588,
+          "ALEXA_FPR": 3.3663222238393247,
+          "per_capture_alerts": {
+            "ALEXA.pcap": 2313,
+            "daily_dns_00001_20210801210619.pcap": 2126,
+            "daily_dns_00002_20210802150257.pcap": 2909,
+            "daily_dns_00003_20210803112034.pcap": 1510,
+            "det_a_up.pcap": 0,
+            "dns2tcp.pcap": 17,
+            "dnscat2.pcap": 4,
+            "dnsextrator.pcap": 14,
+            "dnsshell_txt_down.pcap": 12463,
+            "dnsshell_txt_up.pcap": 62524,
+            "iodine.pcap": 4,
+            "sods.pcap": 476
+          },
+          "per_capture_queries": {
+            "dns2tcp.pcap": 22,
+            "dnscat2.pcap": 12,
+            "dnsextrator.pcap": 14,
+            "iodine.pcap": 12,
+            "sods.pcap": 493,
+            "det_a_up.pcap": 38365,
+            "dnsshell_txt_down.pcap": 12500,
+            "dnsshell_txt_up.pcap": 62529,
+            "daily_dns_00001_20210801210619.pcap": 274501,
+            "daily_dns_00002_20210802150257.pcap": 300165,
+            "daily_dns_00003_20210803112034.pcap": 223688,
+            "ALEXA.pcap": 68710
+          }
+        }
+      }
+    },
+    "no_hmsl": {
+      "features": [
+        "name_len",
+        "sub_len",
+        "n_labels",
+        "max_label",
+        "mean_label",
+        "std_label",
+        "frac_long_labels",
+        "sub_entropy",
+        "digit_ratio",
+        "hex_ratio",
+        "pure_hex",
+        "b32_ratio",
+        "upper_ratio",
+        "nonascii_ratio",
+        "vowel_consonant_ratio",
+        "max_alpha_run",
+        "max_consonant_run",
+        "max_digit_run",
+        "max_same_run",
+        "win_queries",
+        "win_unique_subs",
+        "win_unique_ratio",
+        "hist_mean_entropy",
+        "hist_max_sub_len",
+        "hist_unique_ratio"
+      ],
+      "thresholds": {
+        "worst_1pct": 2.019670579665632e-07,
+        "worst_0.1pct": 7.802766923580393e-07
+      },
+      "model_sha256": "e577045c70dc01bf1f3d4db1934291f833f87a0f927e9c8119285c834d0a7795",
+      "internal_recall": {
+        "worst_1pct": 0.9997,
+        "worst_0.1pct": 0.9988
+      },
+      "per_tool_recall": {
+        "cobaltstrike": {
+          "fixed_0.5": 0.7678,
+          "pooled_1pct": 0.9998,
+          "worst_1pct": 0.9998,
+          "worst_0.1pct": 0.9971
+        },
+        "dns2tcp": {
+          "fixed_0.5": 0.5175,
+          "pooled_1pct": 1.0,
+          "worst_1pct": 1.0,
+          "worst_0.1pct": 0.9997
+        },
+        "dnscat2": {
+          "fixed_0.5": 0.5712,
+          "pooled_1pct": 1.0,
+          "worst_1pct": 1.0,
+          "worst_0.1pct": 0.9996
+        },
+        "iodine": {
+          "fixed_0.5": 0.614,
+          "pooled_1pct": 0.9998,
+          "worst_1pct": 0.9998,
+          "worst_0.1pct": 0.9994
+        },
+        "ozymandns": {
+          "fixed_0.5": 0.9964,
+          "pooled_1pct": 0.9985,
+          "worst_1pct": 0.9985,
+          "worst_0.1pct": 0.9978
+        }
+      },
+      "campus_test_FPR": {
+        "worst_1pct": 0.7849,
+        "worst_0.1pct": 0.0772
+      },
+      "top_features_by_gain_share": {
+        "win_unique_subs": 0.997,
+        "hist_max_sub_len": 0.001,
+        "mean_label": 0.001,
+        "max_alpha_run": 0.0,
+        "std_label": 0.0,
+        "name_len": 0.0,
+        "win_unique_ratio": 0.0,
+        "upper_ratio": 0.0
+      },
+      "external": {
+        "worst_1pct": {
+          "ext_tunnel_recall_all": 98.82050426952881,
+          "dmachard_recall": 98.91500904159132,
+          "DET_recall": 96.57500325817803,
+          "dns_shell_recall": 99.96801236855083,
+          "tianjin_daily_FPR": 3.209979532888919,
+          "ALEXA_FPR": 54.52918061417552,
+          "per_capture_alerts": {
+            "ALEXA.pcap": 37467,
+            "daily_dns_00001_20210801210619.pcap": 9040,
+            "daily_dns_00002_20210802150257.pcap": 10501,
+            "daily_dns_00003_20210803112034.pcap": 6086,
+            "det_a_up.pcap": 37051,
+            "dns2tcp.pcap": 22,
+            "dnscat2.pcap": 12,
+            "dnsextrator.pcap": 14,
+            "dnsshell_txt_down.pcap": 12481,
+            "dnsshell_txt_up.pcap": 62524,
+            "iodine.pcap": 6,
+            "sods.pcap": 493
+          },
+          "per_capture_queries": {
+            "dns2tcp.pcap": 22,
+            "dnscat2.pcap": 12,
+            "dnsextrator.pcap": 14,
+            "iodine.pcap": 12,
+            "sods.pcap": 493,
+            "det_a_up.pcap": 38365,
+            "dnsshell_txt_down.pcap": 12500,
+            "dnsshell_txt_up.pcap": 62529,
+            "daily_dns_00001_20210801210619.pcap": 274501,
+            "daily_dns_00002_20210802150257.pcap": 300165,
+            "daily_dns_00003_20210803112034.pcap": 223688,
+            "ALEXA.pcap": 68710
+          }
+        },
+        "worst_0.1pct": {
+          "ext_tunnel_recall_all": 66.26062994199057,
+          "dmachard_recall": 93.30922242314648,
+          "DET_recall": 0.0,
+          "dns_shell_recall": 99.9426888269869,
+          "tianjin_daily_FPR": 0.8533808310599058,
+          "ALEXA_FPR": 3.8698879347984283,
+          "per_capture_alerts": {
+            "ALEXA.pcap": 2659,
+            "daily_dns_00001_20210801210619.pcap": 2200,
+            "daily_dns_00002_20210802150257.pcap": 3085,
+            "daily_dns_00003_20210803112034.pcap": 1528,
+            "det_a_up.pcap": 0,
+            "dns2tcp.pcap": 21,
+            "dnscat2.pcap": 1,
+            "dnsextrator.pcap": 14,
+            "dnsshell_txt_down.pcap": 12462,
+            "dnsshell_txt_up.pcap": 62524,
+            "iodine.pcap": 4,
+            "sods.pcap": 476
+          },
+          "per_capture_queries": {
+            "dns2tcp.pcap": 22,
+            "dnscat2.pcap": 12,
+            "dnsextrator.pcap": 14,
+            "iodine.pcap": 12,
+            "sods.pcap": 493,
+            "det_a_up.pcap": 38365,
+            "dnsshell_txt_down.pcap": 12500,
+            "dnsshell_txt_up.pcap": 62529,
+            "daily_dns_00001_20210801210619.pcap": 274501,
+            "daily_dns_00002_20210802150257.pcap": 300165,
+            "daily_dns_00003_20210803112034.pcap": 223688,
+            "ALEXA.pcap": 68710
+          }
+        }
+      }
+    },
+    "no_len8": {
+      "features": [
+        "std_label",
+        "frac_long_labels",
+        "sub_entropy",
+        "digit_ratio",
+        "hex_ratio",
+        "pure_hex",
+        "b32_ratio",
+        "upper_ratio",
+        "nonascii_ratio",
+        "vowel_consonant_ratio",
+        "max_consonant_run",
+        "max_digit_run",
+        "max_same_run",
+        "win_queries",
+        "win_unique_subs",
+        "win_unique_ratio",
+        "hist_mean_entropy",
+        "hist_unique_ratio"
+      ],
+      "thresholds": {
+        "worst_1pct": 1.8105911915906317e-07,
+        "worst_0.1pct": 8.05799475168243e-07
+      },
+      "model_sha256": "cd8885dde2d0e9ffa13078c72630745b7bc8d1389c3df850875693cf2afad384",
+      "internal_recall": {
+        "worst_1pct": 0.9995,
+        "worst_0.1pct": 0.9982
+      },
+      "per_tool_recall": {
+        "cobaltstrike": {
+          "fixed_0.5": 0.7727,
+          "pooled_1pct": 0.9994,
+          "worst_1pct": 0.9994,
+          "worst_0.1pct": 0.9964
+        },
+        "dns2tcp": {
+          "fixed_0.5": 0.5171,
+          "pooled_1pct": 1.0,
+          "worst_1pct": 1.0,
+          "worst_0.1pct": 0.9993
+        },
+        "dnscat2": {
+          "fixed_0.5": 0.5712,
+          "pooled_1pct": 0.9996,
+          "worst_1pct": 0.9996,
+          "worst_0.1pct": 0.9986
+        },
+        "iodine": {
+          "fixed_0.5": 0.6145,
+          "pooled_1pct": 0.9995,
+          "worst_1pct": 0.9995,
+          "worst_0.1pct": 0.9992
+        },
+        "ozymandns": {
+          "fixed_0.5": 0.9971,
+          "pooled_1pct": 0.9985,
+          "worst_1pct": 0.9985,
+          "worst_0.1pct": 0.9976
+        }
+      },
+      "campus_test_FPR": {
+        "worst_1pct": 0.9853999999999999,
+        "worst_0.1pct": 0.0665
+      },
+      "top_features_by_gain_share": {
+        "win_unique_subs": 0.997,
+        "hist_mean_entropy": 0.001,
+        "win_unique_ratio": 0.001,
+        "std_label": 0.0,
+        "upper_ratio": 0.0,
+        "b32_ratio": 0.0,
+        "max_same_run": 0.0,
+        "sub_entropy": 0.0
+      },
+      "external": {
+        "worst_1pct": {
+          "ext_tunnel_recall_all": 66.48003018947405,
+          "dmachard_recall": 98.01084990958408,
+          "DET_recall": 0.5108823146096703,
+          "dns_shell_recall": 99.98000773034427,
+          "tianjin_daily_FPR": 3.1865563396688685,
+          "ALEXA_FPR": 52.955901615485374,
+          "per_capture_alerts": {
+            "ALEXA.pcap": 36386,
+            "daily_dns_00001_20210801210619.pcap": 8916,
+            "daily_dns_00002_20210802150257.pcap": 10497,
+            "daily_dns_00003_20210803112034.pcap": 6027,
+            "det_a_up.pcap": 196,
+            "dns2tcp.pcap": 22,
+            "dnscat2.pcap": 5,
+            "dnsextrator.pcap": 14,
+            "dnsshell_txt_down.pcap": 12490,
+            "dnsshell_txt_up.pcap": 62524,
+            "iodine.pcap": 9,
+            "sods.pcap": 492
+          },
+          "per_capture_queries": {
+            "dns2tcp.pcap": 22,
+            "dnscat2.pcap": 12,
+            "dnsextrator.pcap": 14,
+            "iodine.pcap": 12,
+            "sods.pcap": 493,
+            "det_a_up.pcap": 38365,
+            "dnsshell_txt_down.pcap": 12500,
+            "dnsshell_txt_up.pcap": 62529,
+            "daily_dns_00001_20210801210619.pcap": 274501,
+            "daily_dns_00002_20210802150257.pcap": 300165,
+            "daily_dns_00003_20210803112034.pcap": 223688,
+            "ALEXA.pcap": 68710
+          }
+        },
+        "worst_0.1pct": {
+          "ext_tunnel_recall_all": 66.23517951328249,
+          "dmachard_recall": 90.95840867992767,
+          "DET_recall": 0.04431122116512446,
+          "dns_shell_recall": 99.89870583374429,
+          "tianjin_daily_FPR": 0.22433657249791447,
+          "ALEXA_FPR": 2.936981516518702,
+          "per_capture_alerts": {
+            "ALEXA.pcap": 2018,
+            "daily_dns_00001_20210801210619.pcap": 534,
+            "daily_dns_00002_20210802150257.pcap": 861,
+            "daily_dns_00003_20210803112034.pcap": 396,
+            "det_a_up.pcap": 17,
+            "dns2tcp.pcap": 20,
+            "dnscat2.pcap": 0,
+            "dnsextrator.pcap": 14,
+            "dnsshell_txt_down.pcap": 12429,
+            "dnsshell_txt_up.pcap": 62524,
+            "iodine.pcap": 4,
+            "sods.pcap": 465
+          },
+          "per_capture_queries": {
+            "dns2tcp.pcap": 22,
+            "dnscat2.pcap": 12,
+            "dnsextrator.pcap": 14,
+            "iodine.pcap": 12,
+            "sods.pcap": 493,
+            "det_a_up.pcap": 38365,
+            "dnsshell_txt_down.pcap": 12500,
+            "dnsshell_txt_up.pcap": 62529,
+            "daily_dns_00001_20210801210619.pcap": 274501,
+            "daily_dns_00002_20210802150257.pcap": 300165,
+            "daily_dns_00003_20210803112034.pcap": 223688,
+            "ALEXA.pcap": 68710
+          }
+        }
+      }
+    }
+  }
+}

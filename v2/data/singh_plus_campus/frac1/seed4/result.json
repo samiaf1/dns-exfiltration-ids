@@ -1,0 +1,121 @@
+{
+  "seed": 4,
+  "frac": 1.0,
+  "cap": 191,
+  "train_rows": {
+    "benign": 2703968,
+    "attack": 837675,
+    "campus": 1997721
+  },
+  "new_model_sha256": "02e70e6cf3e5d69a63c48774f19e21ac129ce026d265a70da3f8e94cb2f064a4",
+  "thresholds": {
+    "A_original": {
+      "fixed_0.5": 0.5,
+      "pooled_1pct": 2.304257639018782e-07,
+      "worst_1pct": 2.304257639018782e-07,
+      "worst_0.1pct": 9.699535648633655e-06
+    },
+    "B_calibration_only": {
+      "fixed_0.5": 0.5,
+      "pooled_1pct": 0.9998663876051931,
+      "worst_1pct": 0.9998731374763296,
+      "worst_0.1pct": 0.9999997710121449
+    },
+    "C_training_plus_calibration": {
+      "fixed_0.5": 0.5,
+      "pooled_1pct": 7.065933777234768e-07,
+      "worst_1pct": 7.295083740448632e-07,
+      "worst_0.1pct": 0.001857764948440637
+    }
+  },
+  "validation_basis": {
+    "B": {
+      "top1m": 90000,
+      "campus": 3753153
+    },
+    "C": {
+      "top1m": 90000,
+      "campus": 3753153
+    }
+  },
+  "conditions": {
+    "A_original": {
+      "worst_1pct": {
+        "campus TEST hosts FPR": 38.6816274693768,
+        "campus TEST hosts alarmed": 3311,
+        "top-1M test FPR (diagnostic)": 1.0385714285714287,
+        "Tianjin daily FPR": 44.40235785127901,
+        "Tianjin ALEXA FPR": 98.03667588415078,
+        "ext tunnel recall (all, Tianjin-dominated)": 99.99912239901006,
+        "dmachard recall (n=553)": 99.81916817359856,
+        "DET recall": 100.0,
+        "dns_shell recall": 100.0,
+        "iodine (dmachard, n=12)": 91.66666666666667
+      },
+      "worst_0.1pct": {
+        "campus TEST hosts FPR": 9.627008846631401,
+        "campus TEST hosts alarmed": 2963,
+        "top-1M test FPR (diagnostic)": 0.09047619047619047,
+        "Tianjin daily FPR": 30.072749682471684,
+        "Tianjin ALEXA FPR": 88.84587396303304,
+        "ext tunnel recall (all, Tianjin-dominated)": 99.92277111288581,
+        "dmachard recall (n=553)": 99.27667269439421,
+        "DET recall": 99.78105043659586,
+        "dns_shell recall": 100.0,
+        "iodine (dmachard, n=12)": 66.66666666666667
+      }
+    },
+    "B_calibration_only": {
+      "worst_1pct": {
+        "campus TEST hosts FPR": 0.6153068714702553,
+        "campus TEST hosts alarmed": 952,
+        "top-1M test FPR (diagnostic)": 0.0,
+        "Tianjin daily FPR": 1.8672167985630435,
+        "Tianjin ALEXA FPR": 74.71983699607044,
+        "ext tunnel recall (all, Tianjin-dominated)": 97.39791306484594,
+        "dmachard recall (n=553)": 97.10669077757686,
+        "DET recall": 92.43060080802815,
+        "dns_shell recall": 99.94002319103281,
+        "iodine (dmachard, n=12)": 33.333333333333336
+      },
+      "worst_0.1pct": {
+        "campus TEST hosts FPR": 0.03404350166835845,
+        "campus TEST hosts alarmed": 46,
+        "top-1M test FPR (diagnostic)": 0.0,
+        "Tianjin daily FPR": 0.0005010308710171178,
+        "Tianjin ALEXA FPR": 0.06403725804104206,
+        "ext tunnel recall (all, Tianjin-dominated)": 66.1860338578462,
+        "dmachard recall (n=553)": 85.71428571428571,
+        "DET recall": 0.0,
+        "dns_shell recall": 99.88537765397379,
+        "iodine (dmachard, n=12)": 0.0
+      }
+    },
+    "C_training_plus_calibration": {
+      "worst_1pct": {
+        "campus TEST hosts FPR": 1.0802892095427863,
+        "campus TEST hosts alarmed": 2579,
+        "top-1M test FPR (diagnostic)": 0.1080952380952381,
+        "Tianjin daily FPR": 0.9990555568081327,
+        "Tianjin ALEXA FPR": 4.622325716780672,
+        "ext tunnel recall (all, Tianjin-dominated)": 99.97981517723152,
+        "dmachard recall (n=553)": 99.63833634719711,
+        "DET recall": 100.0,
+        "dns_shell recall": 99.97201082248198,
+        "iodine (dmachard, n=12)": 91.66666666666667
+      },
+      "worst_0.1pct": {
+        "campus TEST hosts FPR": 0.050774585370425486,
+        "campus TEST hosts alarmed": 494,
+        "top-1M test FPR (diagnostic)": 0.0009523809523809523,
+        "Tianjin daily FPR": 0.04221185088319217,
+        "Tianjin ALEXA FPR": 0.26924756221801777,
+        "ext tunnel recall (all, Tianjin-dominated)": 99.5059106426672,
+        "dmachard recall (n=553)": 98.55334538878843,
+        "DET recall": 98.6889091619966,
+        "dns_shell recall": 99.93069346519346,
+        "iodine (dmachard, n=12)": 41.666666666666664
+      }
+    }
+  }
+}

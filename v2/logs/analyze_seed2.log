@@ -1,0 +1,74 @@
+
+=== LOLO/lab_chen seed 2 ===
+  REPRODUCED (all saved metrics match)  model sha256 c14eec36d645af9f
+  (200s)
+
+=== LOLO/lab_daumel seed 2 ===
+  REPRODUCED (all saved metrics match)  model sha256 0869778fb8014497
+  (169s)
+
+=== LOLO/lab_gao seed 2 ===
+  REPRODUCED (all saved metrics match)  model sha256 8639562325e8237a
+  (192s)
+
+=== LOLO/lab_singh seed 2 ===
+  REPRODUCED (all saved metrics match)  model sha256 50692248c59320cb
+  (460s)
+
+=== LOTO/cobaltstrike seed 2 ===
+  REPRODUCED (all saved metrics match)  model sha256 c6870f93ee103d6c
+  (172s)
+
+=== LOTO/dns2tcp seed 2 ===
+  REPRODUCED (all saved metrics match)  model sha256 9e3aa45345f40d64
+  (167s)
+
+=== LOTO/dnscat2 seed 2 ===
+  REPRODUCED (all saved metrics match)  model sha256 fc4abe5d894287d8
+  (169s)
+
+=== LOTO/dnsexfiltrator seed 2 ===
+  REPRODUCED (all saved metrics match)  model sha256 0869778fb8014497
+  (164s)
+
+=== LOTO/dnspot seed 2 ===
+  REPRODUCED (all saved metrics match)  model sha256 9dafe64d41d73e4d
+  (174s)
+
+=== LOTO/iodine seed 2 ===
+  REPRODUCED (all saved metrics match)  model sha256 3a5525f0caffc580
+  (161s)
+
+=== LOTO/ozymandns seed 2 ===
+  REPRODUCED (all saved metrics match)  model sha256 f313e8c670158ea6
+  (170s)
+
+=== LOTO/tcp_over_dns seed 2 ===
+  REPRODUCED (all saved metrics match)  model sha256 7d4a5e2687f88f65
+  (168s)
+
+scheme           fold         rule  query_recall  macro_capture_recall  min_capture_recall captures_detected  unique_name_recall_any  unique_name_recall_all  campus_host_fpr_median  campus_host_fpr_p95  campus_host_fpr_max  alerts_per_active_hour_p95  peak_alarms_one_host_hour  network_alerts_per_hour
+  LOLO       lab_chen   worst_1pct      0.999619              0.999606            0.995527             25/25                0.999815                0.999808                0.002579             0.028102             1.000000                    4.863312                       2534                1592.3667
+  LOLO       lab_chen worst_0.1pct      0.998509              0.998280            0.987362             25/25                0.998730                0.998724                0.000000             0.001042             0.255319                    0.200000                        355                 101.1167
+  LOLO     lab_daumel   worst_1pct      0.999941              0.999927            0.999853               2/2                0.999981                0.999924                0.004381             0.031250             1.000000                    6.000000                        842                1328.1833
+  LOLO     lab_daumel worst_0.1pct      0.999539              0.999479            0.999173               2/2                0.999981                0.999468                0.000000             0.004518             1.000000                    0.714286                         27                  61.7167
+  LOLO        lab_gao   worst_1pct      0.999966              0.999916            0.999775               3/3                0.999983                0.999983                0.003186             0.029204             1.000000                    5.374107                        842                1162.2500
+  LOLO        lab_gao worst_0.1pct      0.998647              0.998686            0.996917               3/3                0.998693                0.998689                0.000000             0.004481             1.000000                    0.699615                          8                  61.1500
+  LOLO      lab_singh   worst_1pct           NaN                   NaN                 NaN               NaN                     NaN                     NaN                0.372409             0.607155             1.000000                  167.131746                      59929              255576.6500
+  LOLO      lab_singh worst_0.1pct           NaN                   NaN                 NaN               NaN                     NaN                     NaN                0.059322             0.267836             1.000000                   67.263582                      59906               81613.3000
+  LOTO   cobaltstrike   worst_1pct      0.999860              0.999860            0.999480               6/6                0.999886                0.999873                0.002861             0.029192             0.936170                    5.739016                       2122                1569.4667
+  LOTO   cobaltstrike worst_0.1pct      0.997967              0.997967            0.992321               6/6                0.998024                0.997998                0.000000             0.001590             0.425532                    0.333333                        151                  86.6000
+  LOTO        dns2tcp   worst_1pct      1.000000              1.000000            1.000000               4/4                1.000000                1.000000                0.004469             0.030174             1.000000                    5.831667                        842                1275.0833
+  LOTO        dns2tcp worst_0.1pct      0.999938              0.999937            0.999870               4/4                0.999938                0.999938                0.000000             0.004481             1.000000                    0.705588                         24                  61.7000
+  LOTO        dnscat2   worst_1pct      1.000000              1.000000            1.000000               7/7                1.000000                1.000000                0.003574             0.030189             1.000000                    5.415833                       1156                1287.8833
+  LOTO        dnscat2 worst_0.1pct      0.999737              0.999737            0.999200               7/7                0.999737                0.999737                0.000000             0.004518             1.000000                    0.714286                         11                  61.9000
+  LOTO dnsexfiltrator   worst_1pct      0.999941              0.999927            0.999853               2/2                0.999981                0.999924                0.004381             0.031250             1.000000                    6.000000                        842                1328.1833
+  LOTO dnsexfiltrator worst_0.1pct      0.999539              0.999479            0.999173               2/2                0.999981                0.999468                0.000000             0.004518             1.000000                    0.714286                         27                  61.7167
+  LOTO         dnspot   worst_1pct      0.999775              0.999775            0.999775               1/1                0.999925                0.999925                0.003838             0.031425             1.000000                    5.230342                        842                1141.4333
+  LOTO         dnspot worst_0.1pct      0.999775              0.999775            0.999775               1/1                0.999925                0.999925                0.000000             0.004493             1.000000                    0.714286                         11                  61.9167
+  LOTO         iodine   worst_1pct      0.999785              0.999586            0.998273               6/6                0.999893                0.999893                0.004465             0.031630             1.000000                    6.000000                        842                1363.9167
+  LOTO         iodine worst_0.1pct      0.999678              0.999442            0.997889               6/6                0.999785                0.999785                0.000000             0.004481             1.000000                    0.692067                         19                  61.0167
+  LOTO      ozymandns   worst_1pct      0.998508              0.997764            0.995527               2/2                0.999973                0.999973                0.003348             0.027132             1.000000                    4.000000                        516                1066.4833
+  LOTO      ozymandns worst_0.1pct      0.998454              0.997704            0.995447               2/2                0.999920                0.999920                0.000000             0.004365             1.000000                    0.687411                         12                  57.1667
+  LOTO   tcp_over_dns   worst_1pct      0.999932              0.999917            0.999863               2/2                0.999947                0.999942                0.003389             0.030147             1.000000                    5.500000                        842                1223.2167
+  LOTO   tcp_over_dns worst_0.1pct      0.998680              0.998338            0.997177               2/2                0.998747                0.998723                0.000000             0.004481             1.000000                    0.692308                          8                  61.0000

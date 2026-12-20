@@ -1,0 +1,40 @@
+UFU-Do53-EXF external evaluation - written 2026-12-21 BEFORE any UFU query was scored by any model.
+Data: Borges & Miani 2026 (SBSeg / arXiv:2611.36105), CC BY-NC 4.0; pcapng sha256 in UFU-Do53-EXF_pcapng.sha256.
+Known properties (from read-only discovery, logs/ufu_domains_discovery.log): benign traffic is scripted; ~91% of every
+  benign file is a repeated AWS/internal/PTR loop and ~9% varied names; File01 contains only the loop (1,123 names).
+  Tunnel tool is dnscat2 in direct mode (names "dnscat.<hex>", 2 labels, sent straight to the server).
+  UFU is therefore described as a SCRIPTED, LOW-DIVERSITY environment shift, not representative real-user traffic.
+
+1. SPLIT (whole files only; no file is split across roles)
+  Calibration (threshold only): File02 (earliest file containing the varied part).
+  Benign test: File03, File04, File05, File06.   Extra benign (loop only, reported separately): File01.
+  Tunnel test: File07, File08, File09, File10. File08 = same 10.0.x network as benign; File07/09/10 = separate VM lab.
+2. FEATURES: features.extract_pcap on each whole file, unchanged (state resets per file; background queries kept in
+  the stream exactly as captured). Labels are attached to rows AFTER extraction.
+3. TUNNEL LABEL RULE: a query in File07-10 is tunnel iff its first label is "dnscat" AND its destination is the
+  dnscat2 server of that capture (192.168.175.130 for File07/09/10; 10.0.20.88 for File08). All other queries in
+  File07-10 are benign background, reported separately. Secondary: the dataset's own file-level labels.
+4. MODELS (all already trained and frozen; none retrained on UFU)
+  M_A  original Singh-fold models (seeds 0-4)                          = "before"
+  M_C  Condition C models data/singh_plus_campus/frac1/seed{0-4}        = campus-aware
+  M_U  LOTO_dnscat2 frozen models (seeds 0-4)                           = never saw dnscat2 (unseen-tool check)
+5. THRESHOLDS, each model, each alpha in {0.1%, 1%}:
+  T_saved  = the model's own saved threshold (no UFU calibration; comparable to CTU).
+  T_ufu    = Ha & Kim 2026: scores s on all File02 queries, n = count, k = floor(alpha*n),
+             tau = s_(n-k) (k-th largest from the top); alarm iff score > tau.
+             Sensitivity: k' = floor(alpha*(n+1)) - 1 (exchangeability bound; not a 95% guarantee).
+6. METRICS per model x seed x threshold x alpha:
+  FPR on File03-06 pooled and per file; violation ratio p = FPR/alpha; StrictOK (p <= 1); BudgetOK_3, BudgetOK_10.
+  Tunnel recall pooled and per file (File08 highlighted). Background-query FPR in File07-10.
+  Precision and F1 at UFU prevalence (labelled dataset-specific). Mean +/- std [min-max] over seeds.
+  Uncertainty: cluster bootstrap with clusters = 1-hour blocks within files (primary); Clopper-Pearson exact
+  intervals reported alongside. INDEPENDENCE CAVEAT: UFU queries are scripted and heavily repeated, so they are not
+  independent observations; per-query binomial intervals are therefore optimistic and are never reported alone.
+  Diagnostics (no decision use): exact-name overlap File02 vs File03-06 (unique and query-weighted); FPR on the
+  subset of File03-06 queries whose exact name is absent from File02; FPR on File01.
+7. PRIMARY CRITERION: M_C with T_ufu at alpha = 0.1%: StrictOK (FPR on File03-06 pooled <= 0.1%) AND tunnel recall
+  >= 95%, in ALL 5 seeds. Everything else is secondary/descriptive. M_U recall is descriptive (no pass threshold).
+8. INTERPRETATION: PASS = local calibration of the campus-aware model met the strict target on this scripted shift.
+  FAIL = the strict target was not met; this is a missed pre-set standard, not by itself evidence of poor performance,
+  and is reported with the full numbers. Claims are limited to this dataset; no universal performance is claimed.
+  Results are reported whatever they are; no rule here changes after scoring.

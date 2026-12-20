@@ -1,0 +1,128 @@
+{
+  "scheme": "LOLO",
+  "fold": "lab_singh",
+  "seed": 1,
+  "valid_metrics": "false-positive rate / alarms per host per day only",
+  "threshold_note": "calibrated on top-1M validation only: campus is fully held out, so worst_1pct does NOT guarantee 1% campus false alarms here (out-of-source test)",
+  "train_rows": {
+    "benign": 720000,
+    "attack": 837675
+  },
+  "threshold_basis_val_benign_rows": {
+    "top1m": 76247
+  },
+  "thresholds": {
+    "fixed_0.5": 0.5,
+    "pooled_1pct": 2.35503490236117e-07,
+    "worst_1pct": 2.35503490236117e-07,
+    "worst_0.1pct": 7.142122003870659e-06
+  },
+  "val_attack_recall": {
+    "fixed_0.5": 1.0,
+    "pooled_1pct": 1.0,
+    "worst_1pct": 1.0,
+    "worst_0.1pct": 1.0
+  },
+  "heldout_attack": {
+    "rows": 0,
+    "recall": {},
+    "per_tool_recall": {}
+  },
+  "campus_benign_ALL (Singh held out)": {
+    "rows": 36243887,
+    "fixed_0.5": {
+      "fpr": 0.01736,
+      "alarms": 629195,
+      "ties_at_threshold": 0,
+      "hosts": 17308,
+      "hosts_alarmed": 10795,
+      "alarms_per_alarmed_host_median": 13.0,
+      "alarms_per_alarmed_host_p95": 182.0
+    },
+    "pooled_1pct": {
+      "fpr": 0.410765,
+      "alarms": 14887711,
+      "ties_at_threshold": 0,
+      "hosts": 17308,
+      "hosts_alarmed": 16665,
+      "alarms_per_alarmed_host_median": 412.0,
+      "alarms_per_alarmed_host_p95": 2926.599999999995
+    },
+    "worst_1pct": {
+      "fpr": 0.410765,
+      "alarms": 14887711,
+      "ties_at_threshold": 0,
+      "hosts": 17308,
+      "hosts_alarmed": 16665,
+      "alarms_per_alarmed_host_median": 412.0,
+      "alarms_per_alarmed_host_p95": 2926.599999999995
+    },
+    "worst_0.1pct": {
+      "fpr": 0.127353,
+      "alarms": 4615768,
+      "ties_at_threshold": 0,
+      "hosts": 17308,
+      "hosts_alarmed": 14952,
+      "alarms_per_alarmed_host_median": 60.0,
+      "alarms_per_alarmed_host_p95": 1023.3499999999967
+    }
+  },
+  "top1m_benign_all": {
+    "rows": 210000,
+    "fixed_0.5": {
+      "fpr": 1.4e-05,
+      "alarms": 3,
+      "ties_at_threshold": 0
+    },
+    "pooled_1pct": {
+      "fpr": 0.008343,
+      "alarms": 1752,
+      "ties_at_threshold": 0
+    },
+    "worst_1pct": {
+      "fpr": 0.008343,
+      "alarms": 1752,
+      "ties_at_threshold": 0
+    },
+    "worst_0.1pct": {
+      "fpr": 0.00079,
+      "alarms": 166,
+      "ties_at_threshold": 0
+    }
+  },
+  "top1m_benign_clean (domain never in top-1M training)": {
+    "rows": 200608,
+    "fixed_0.5": {
+      "fpr": 5e-06,
+      "alarms": 1,
+      "ties_at_threshold": 0
+    },
+    "pooled_1pct": {
+      "fpr": 0.002238,
+      "alarms": 449,
+      "ties_at_threshold": 0
+    },
+    "worst_1pct": {
+      "fpr": 0.002238,
+      "alarms": 449,
+      "ties_at_threshold": 0
+    },
+    "worst_0.1pct": {
+      "fpr": 0.000329,
+      "alarms": 66,
+      "ties_at_threshold": 0
+    }
+  },
+  "top_features_by_gain_share": {
+    "win_queries": 0.998,
+    "hist_max_sub_len": 0.001,
+    "max_digit_run": 0.0,
+    "name_len": 0.0,
+    "win_unique_subs": 0.0,
+    "hist_mean_sub_len": 0.0,
+    "n_labels": 0.0,
+    "max_consonant_run": 0.0
+  },
+  "seconds": 402,
+  "run_id": "e4de80accadf2d87"
+}

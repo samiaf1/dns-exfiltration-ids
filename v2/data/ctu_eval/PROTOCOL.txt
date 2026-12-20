@@ -1,0 +1,12 @@
+CTU third-network evaluation for weakness B - written BEFORE any CTU score was computed.
+Data (Stratosphere Laboratory Datasets; used as benign DNS by Al-mashhadi et al. 2021, PeerJ Comput Sci 7:e640):
+  CTU-Normal-4-only-DNS : 2015-03-24_capture1-only-dns.pcap  sha256 7fbefbe1a18867bc683f59890cbc0124e5f6166e5aa13035fcf1ccf2f06f7ae4  3,029 queries, 1 host
+  CTU-Normal-6-filtered : 2013-10-21_capture-1-only-dns.pcap  sha256 194469ec9915933961214993e3a157972191941423391a5a6d129869a409997e    860 queries, 1 host
+Independence checks done: no md5 match with the 155 training captures; no time overlap (training 2016-2024); different networks.
+Use: TEST ONLY. No training, threshold selection or feature tuning on CTU.
+Models/thresholds: frozen conditions A (original Singh), B (calibration only), C (training + calibration), seeds 0-4, sha256-checked.
+Primary outcome: pooled CTU query-level FPR of condition C at worst_0.1pct, per seed, with Clopper-Pearson 95% CI.
+Pass criterion: observed pooled FPR <= 0.1% in all 5 seeds.
+Limitations stated in advance: two single-host captures, 3,889 queries; 0 alarms gives a 95% upper bound of ~0.095%;
+  CTU-6 alone cannot resolve 0.1% (1 alarm = 0.116%). Result is supporting evidence, not a precise FPR estimate.
+Secondary: per-capture results, A and B comparison, worst_1pct.

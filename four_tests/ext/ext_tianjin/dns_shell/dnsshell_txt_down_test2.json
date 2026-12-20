@@ -1,0 +1,330 @@
+{
+  "pcap": "four_tests/ext/ext_tianjin/dns_shell/dnsshell_txt_down.pcap",
+  "seed": 0,
+  "tool_rule": null,
+  "queries": 12500,
+  "skipped": {},
+  "results": [
+    {
+      "model": "LOLO_lab_chen",
+      "queries": 12500,
+      "thresholds": {
+        "worst_0.1pct": 1.345586020311487e-06,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 12451,
+        "alert_rate": 0.9961,
+        "seconds_to_first_alert": 0.3,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "dnsshell-txt.com": 12451
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 0,
+        "alert_rate": 0.0,
+        "seconds_to_first_alert": null,
+        "keys_alerted": 0,
+        "top_alerted_domains": {}
+      }
+    },
+    {
+      "model": "LOLO_lab_daumel",
+      "queries": 12500,
+      "thresholds": {
+        "worst_0.1pct": 0.0022449349231482064,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 12447,
+        "alert_rate": 0.9958,
+        "seconds_to_first_alert": 3.5,
+        "keys_alerted": 2,
+        "top_alerted_domains": {
+          "dnsshell-txt.com": 12446,
+          "microsoft.com": 1
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 12446,
+        "alert_rate": 0.9957,
+        "seconds_to_first_alert": 3.5,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "dnsshell-txt.com": 12446
+        }
+      }
+    },
+    {
+      "model": "LOLO_lab_gao",
+      "queries": 12500,
+      "thresholds": {
+        "worst_0.1pct": 0.0022398340436484156,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 12454,
+        "alert_rate": 0.9963,
+        "seconds_to_first_alert": 3.1,
+        "keys_alerted": 2,
+        "top_alerted_domains": {
+          "dnsshell-txt.com": 12453,
+          "microsoft.com": 1
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 12444,
+        "alert_rate": 0.9955,
+        "seconds_to_first_alert": 3.6,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "dnsshell-txt.com": 12444
+        }
+      }
+    },
+    {
+      "model": "LOLO_lab_singh",
+      "queries": 12500,
+      "thresholds": {
+        "worst_0.1pct": 5.761260421639106e-06,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 12500,
+        "alert_rate": 1.0,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 2,
+        "top_alerted_domains": {
+          "dnsshell-txt.com": 12499,
+          "microsoft.com": 1
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 12485,
+        "alert_rate": 0.9988,
+        "seconds_to_first_alert": 0.1,
+        "keys_alerted": 2,
+        "top_alerted_domains": {
+          "dnsshell-txt.com": 12484,
+          "microsoft.com": 1
+        }
+      }
+    },
+    {
+      "model": "LOTO_cobaltstrike",
+      "queries": 12500,
+      "thresholds": {
+        "worst_0.1pct": 4.361296205122473e-06,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 12464,
+        "alert_rate": 0.9971,
+        "seconds_to_first_alert": 0.5,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "dnsshell-txt.com": 12464
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 12423,
+        "alert_rate": 0.9938,
+        "seconds_to_first_alert": 5.4,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "dnsshell-txt.com": 12423
+        }
+      }
+    },
+    {
+      "model": "LOTO_dns2tcp",
+      "queries": 12500,
+      "thresholds": {
+        "worst_0.1pct": 0.002032406669644192,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 12443,
+        "alert_rate": 0.9954,
+        "seconds_to_first_alert": 3.7,
+        "keys_alerted": 2,
+        "top_alerted_domains": {
+          "dnsshell-txt.com": 12442,
+          "microsoft.com": 1
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 12442,
+        "alert_rate": 0.9954,
+        "seconds_to_first_alert": 3.7,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "dnsshell-txt.com": 12442
+        }
+      }
+    },
+    {
+      "model": "LOTO_dnscat2",
+      "queries": 12500,
+      "thresholds": {
+        "worst_0.1pct": 0.0022141848197537606,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 12443,
+        "alert_rate": 0.9954,
+        "seconds_to_first_alert": 3.7,
+        "keys_alerted": 2,
+        "top_alerted_domains": {
+          "dnsshell-txt.com": 12442,
+          "microsoft.com": 1
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 12442,
+        "alert_rate": 0.9954,
+        "seconds_to_first_alert": 3.7,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "dnsshell-txt.com": 12442
+        }
+      }
+    },
+    {
+      "model": "LOTO_dnsexfiltrator",
+      "queries": 12500,
+      "thresholds": {
+        "worst_0.1pct": 0.0022449349231482064,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 12447,
+        "alert_rate": 0.9958,
+        "seconds_to_first_alert": 3.5,
+        "keys_alerted": 2,
+        "top_alerted_domains": {
+          "dnsshell-txt.com": 12446,
+          "microsoft.com": 1
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 12446,
+        "alert_rate": 0.9957,
+        "seconds_to_first_alert": 3.5,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "dnsshell-txt.com": 12446
+        }
+      }
+    },
+    {
+      "model": "LOTO_dnspot",
+      "queries": 12500,
+      "thresholds": {
+        "worst_0.1pct": 0.0018925809764959065,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 12449,
+        "alert_rate": 0.9959,
+        "seconds_to_first_alert": 3.4,
+        "keys_alerted": 2,
+        "top_alerted_domains": {
+          "dnsshell-txt.com": 12448,
+          "microsoft.com": 1
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 12431,
+        "alert_rate": 0.9945,
+        "seconds_to_first_alert": 5.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "dnsshell-txt.com": 12431
+        }
+      }
+    },
+    {
+      "model": "LOTO_iodine",
+      "queries": 12500,
+      "thresholds": {
+        "worst_0.1pct": 0.00210710786870828,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 12441,
+        "alert_rate": 0.9953,
+        "seconds_to_first_alert": 3.7,
+        "keys_alerted": 2,
+        "top_alerted_domains": {
+          "dnsshell-txt.com": 12440,
+          "microsoft.com": 1
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 11883,
+        "alert_rate": 0.9506,
+        "seconds_to_first_alert": 3.7,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "dnsshell-txt.com": 11883
+        }
+      }
+    },
+    {
+      "model": "LOTO_ozymandns",
+      "queries": 12500,
+      "thresholds": {
+        "worst_0.1pct": 0.001987141505263235,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 12450,
+        "alert_rate": 0.996,
+        "seconds_to_first_alert": 3.4,
+        "keys_alerted": 2,
+        "top_alerted_domains": {
+          "dnsshell-txt.com": 12449,
+          "microsoft.com": 1
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 12443,
+        "alert_rate": 0.9954,
+        "seconds_to_first_alert": 3.6,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "dnsshell-txt.com": 12443
+        }
+      }
+    },
+    {
+      "model": "LOTO_tcp_over_dns",
+      "queries": 12500,
+      "thresholds": {
+        "worst_0.1pct": 0.0022984207257496438,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 12451,
+        "alert_rate": 0.9961,
+        "seconds_to_first_alert": 3.3,
+        "keys_alerted": 2,
+        "top_alerted_domains": {
+          "dnsshell-txt.com": 12450,
+          "microsoft.com": 1
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 12444,
+        "alert_rate": 0.9955,
+        "seconds_to_first_alert": 3.6,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "dnsshell-txt.com": 12444
+        }
+      }
+    }
+  ]
+}

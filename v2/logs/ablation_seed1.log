@@ -1,0 +1,129 @@
+harness check: all-26 rerun of LOTO/dnspot seed 1 reproduces every saved baseline metric (199s)
+harness check: all-26 rerun of LOLO/lab_gao seed 1 reproduces every saved baseline metric (169s)
+harness check: all-26 rerun of LOLO/lab_singh seed 1 reproduces every saved baseline metric (396s)
+
+=== lexical LOLO/lab_chen seed 1 (19 features) ===
+  recall {'fixed_0.5': 0.0137, 'pooled_1pct': 0.6316, 'worst_1pct': 0.6316, 'worst_0.1pct': 0.2346}  (133s)
+
+=== lexical LOLO/lab_daumel seed 1 (19 features) ===
+  recall {'fixed_0.5': 0.484, 'pooled_1pct': 0.7556, 'worst_1pct': 0.7471, 'worst_0.1pct': 0.6351}  (139s)
+
+=== lexical LOLO/lab_gao seed 1 (19 features) ===
+  recall {'fixed_0.5': 0.117, 'pooled_1pct': 0.8296, 'worst_1pct': 0.8296, 'worst_0.1pct': 0.4127}  (134s)
+
+=== lexical LOLO/lab_singh seed 1 (19 features) ===
+  recall {}  (274s)
+
+=== lexical LOTO/cobaltstrike seed 1 (19 features) ===
+  recall {'fixed_0.5': 0.4118, 'pooled_1pct': 0.9952, 'worst_1pct': 0.9952, 'worst_0.1pct': 0.6149}  (130s)
+
+=== lexical LOTO/dns2tcp seed 1 (19 features) ===
+  recall {'fixed_0.5': 0.3334, 'pooled_1pct': 0.8672, 'worst_1pct': 0.8611, 'worst_0.1pct': 0.5655}  (129s)
+
+=== lexical LOTO/dnscat2 seed 1 (19 features) ===
+  recall {'fixed_0.5': 0.0883, 'pooled_1pct': 0.5787, 'worst_1pct': 0.5787, 'worst_0.1pct': 0.5582}  (130s)
+
+=== lexical LOTO/dnsexfiltrator seed 1 (19 features) ===
+  recall {'fixed_0.5': 0.484, 'pooled_1pct': 0.7556, 'worst_1pct': 0.7471, 'worst_0.1pct': 0.6351}  (138s)
+
+=== lexical LOTO/dnspot seed 1 (19 features) ===
+  recall {'fixed_0.5': 0.958, 'pooled_1pct': 0.9998, 'worst_1pct': 0.9998, 'worst_0.1pct': 0.9998}  (134s)
+
+=== lexical LOTO/iodine seed 1 (19 features) ===
+  recall {'fixed_0.5': 0.6406, 'pooled_1pct': 0.6408, 'worst_1pct': 0.6408, 'worst_0.1pct': 0.6407}  (133s)
+
+=== lexical LOTO/ozymandns seed 1 (19 features) ===
+  recall {'fixed_0.5': 0.9648, 'pooled_1pct': 0.9982, 'worst_1pct': 0.9982, 'worst_0.1pct': 0.992}  (130s)
+
+=== lexical LOTO/tcp_over_dns seed 1 (19 features) ===
+  recall {'fixed_0.5': 0.0091, 'pooled_1pct': 0.9622, 'worst_1pct': 0.9622, 'worst_0.1pct': 0.6347}  (137s)
+
+=== no_hmsl LOLO/lab_chen seed 1 (25 features) ===
+  recall {'fixed_0.5': 0.6169, 'pooled_1pct': 0.9996, 'worst_1pct': 0.9996, 'worst_0.1pct': 0.9987}  (167s)
+
+=== no_hmsl LOLO/lab_daumel seed 1 (25 features) ===
+  recall {'fixed_0.5': 0.9995, 'pooled_1pct': 0.9999, 'worst_1pct': 0.9999, 'worst_0.1pct': 0.9996}  (163s)
+
+=== no_hmsl LOLO/lab_gao seed 1 (25 features) ===
+  recall {'fixed_0.5': 0.9989, 'pooled_1pct': 1.0, 'worst_1pct': 1.0, 'worst_0.1pct': 0.9991}  (167s)
+
+=== no_hmsl LOLO/lab_singh seed 1 (25 features) ===
+  recall {}  (382s)
+
+=== no_hmsl LOTO/cobaltstrike seed 1 (25 features) ===
+  recall {'fixed_0.5': 0.9952, 'pooled_1pct': 0.9999, 'worst_1pct': 0.9999, 'worst_0.1pct': 0.9991}  (165s)
+
+=== no_hmsl LOTO/dns2tcp seed 1 (25 features) ===
+  recall {'fixed_0.5': 0.9999, 'pooled_1pct': 1.0, 'worst_1pct': 1.0, 'worst_0.1pct': 1.0}  (164s)
+
+=== no_hmsl LOTO/dnscat2 seed 1 (25 features) ===
+  recall {'fixed_0.5': 0.9995, 'pooled_1pct': 1.0, 'worst_1pct': 1.0, 'worst_0.1pct': 0.9997}  (168s)
+
+=== no_hmsl LOTO/dnsexfiltrator seed 1 (25 features) ===
+  recall {'fixed_0.5': 0.9995, 'pooled_1pct': 0.9999, 'worst_1pct': 0.9999, 'worst_0.1pct': 0.9996}  (164s)
+
+=== no_hmsl LOTO/dnspot seed 1 (25 features) ===
+  recall {'fixed_0.5': 0.9997, 'pooled_1pct': 0.9998, 'worst_1pct': 0.9998, 'worst_0.1pct': 0.9998}  (169s)
+
+=== no_hmsl LOTO/iodine seed 1 (25 features) ===
+  recall {'fixed_0.5': 0.81, 'pooled_1pct': 0.9998, 'worst_1pct': 0.9998, 'worst_0.1pct': 0.8102}  (162s)
+
+=== no_hmsl LOTO/ozymandns seed 1 (25 features) ===
+  recall {'fixed_0.5': 0.9981, 'pooled_1pct': 0.9985, 'worst_1pct': 0.9985, 'worst_0.1pct': 0.9984}  (166s)
+
+=== no_hmsl LOTO/tcp_over_dns seed 1 (25 features) ===
+  recall {'fixed_0.5': 0.9988, 'pooled_1pct': 1.0, 'worst_1pct': 1.0, 'worst_0.1pct': 0.9989}  (164s)
+
+=== worst_0.1pct: variant vs baseline (seed 1) ===
+variant scheme           fold  recall  baseline_recall  campus_fpr  baseline_campus_fpr  campus_hosts_alarmed  baseline_campus_hosts_alarmed
+lexical   LOLO       lab_chen  0.2346           0.9987    0.001753             0.001976                   368                            438
+lexical   LOLO     lab_daumel  0.6351           0.9996    0.001365             0.000518                   954                            484
+lexical   LOLO        lab_gao  0.4127           0.9990    0.001013             0.000508                   901                            475
+lexical   LOLO      lab_singh     NaN              NaN    0.043142             0.127353                 14904                          14952
+lexical   LOTO   cobaltstrike  0.6149           0.9992    0.001306             0.001951                   943                           1024
+lexical   LOTO        dns2tcp  0.5655           1.0000    0.001340             0.000518                   949                            486
+lexical   LOTO        dnscat2  0.5582           0.9998    0.001350             0.000513                   892                            482
+lexical   LOTO dnsexfiltrator  0.6351           0.9996    0.001365             0.000518                   954                            484
+lexical   LOTO         dnspot  0.9998           0.9998    0.000933             0.000514                   855                            482
+lexical   LOTO         iodine  0.6407           0.9735    0.000256             0.000509                   179                            477
+lexical   LOTO      ozymandns  0.9920           0.9982    0.001254             0.000474                   903                            450
+lexical   LOTO   tcp_over_dns  0.6347           0.9989    0.001284             0.000512                   851                            480
+no_hmsl   LOLO       lab_chen  0.9987           0.9987    0.001905             0.001976                   468                            438
+no_hmsl   LOLO     lab_daumel  0.9996           0.9996    0.000520             0.000518                   486                            484
+no_hmsl   LOLO        lab_gao  0.9991           0.9990    0.000508             0.000508                   475                            475
+no_hmsl   LOLO      lab_singh     NaN              NaN    0.133426             0.127353                 15178                          14952
+no_hmsl   LOTO   cobaltstrike  0.9991           0.9992    0.001407             0.001951                   979                           1024
+no_hmsl   LOTO        dns2tcp  1.0000           1.0000    0.000514             0.000518                   481                            486
+no_hmsl   LOTO        dnscat2  0.9997           0.9998    0.000513             0.000513                   487                            482
+no_hmsl   LOTO dnsexfiltrator  0.9996           0.9996    0.000520             0.000518                   486                            484
+no_hmsl   LOTO         dnspot  0.9998           0.9998    0.000518             0.000514                   483                            482
+no_hmsl   LOTO         iodine  0.8102           0.9735    0.000508             0.000509                   479                            477
+no_hmsl   LOTO      ozymandns  0.9984           0.9982    0.000481             0.000474                   456                            450
+no_hmsl   LOTO   tcp_over_dns  0.9989           0.9989    0.000515             0.000512                   485                            480
+
+=== fixed_0.5: variant vs baseline (seed 1) ===
+variant scheme           fold  recall  baseline_recall  campus_fpr  baseline_campus_fpr  campus_hosts_alarmed  baseline_campus_hosts_alarmed
+lexical   LOLO       lab_chen  0.0137           0.6157    0.000017             0.000002                    17                              7
+lexical   LOLO     lab_daumel  0.4840           0.9995    0.000276             0.000016                   354                             29
+lexical   LOLO        lab_gao  0.1170           0.9989    0.000269             0.000012                   366                             26
+lexical   LOLO      lab_singh     NaN              NaN    0.017225             0.017360                 10390                          10795
+lexical   LOTO   cobaltstrike  0.4118           0.9968    0.000282             0.000012                   356                             27
+lexical   LOTO        dns2tcp  0.3334           0.9998    0.000269             0.000013                   344                             30
+lexical   LOTO        dnscat2  0.0883           0.9997    0.000281             0.000013                   357                             24
+lexical   LOTO dnsexfiltrator  0.4840           0.9995    0.000276             0.000016                   354                             29
+lexical   LOTO         dnspot  0.9580           0.9997    0.000266             0.000014                   350                             27
+lexical   LOTO         iodine  0.6406           0.9732    0.000025             0.000013                    30                             29
+lexical   LOTO      ozymandns  0.9648           0.9981    0.000272             0.000009                   340                             10
+lexical   LOTO   tcp_over_dns  0.0091           0.9988    0.000282             0.000013                   350                             27
+no_hmsl   LOLO       lab_chen  0.6169           0.6157    0.000002             0.000002                    10                              7
+no_hmsl   LOLO     lab_daumel  0.9995           0.9995    0.000013             0.000016                    25                             29
+no_hmsl   LOLO        lab_gao  0.9989           0.9989    0.000011             0.000012                    28                             26
+no_hmsl   LOLO      lab_singh     NaN              NaN    0.019922             0.017360                 10753                          10795
+no_hmsl   LOTO   cobaltstrike  0.9952           0.9968    0.000010             0.000012                    26                             27
+no_hmsl   LOTO        dns2tcp  0.9999           0.9998    0.000014             0.000013                    26                             30
+no_hmsl   LOTO        dnscat2  0.9995           0.9997    0.000014             0.000013                    26                             24
+no_hmsl   LOTO dnsexfiltrator  0.9995           0.9995    0.000013             0.000016                    25                             29
+no_hmsl   LOTO         dnspot  0.9997           0.9997    0.000010             0.000014                    23                             27
+no_hmsl   LOTO         iodine  0.8100           0.9732    0.000010             0.000013                    26                             29
+no_hmsl   LOTO      ozymandns  0.9981           0.9981    0.000011             0.000009                    12                             10
+no_hmsl   LOTO   tcp_over_dns  0.9988           0.9988    0.000012             0.000013                    28                             27

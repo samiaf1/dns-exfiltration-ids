@@ -1,0 +1,75 @@
+run_id e4de80accadf2d87
+
+=== LOLO/lab_chen seed 3 ===
+  thresholds {'fixed_0.5': 0.5, 'pooled_1pct': 1.9119700536427942e-07, 'worst_1pct': 1.9500054276944687e-07, 'worst_0.1pct': 7.796237682026597e-07}
+  held-out attack recall {'fixed_0.5': 0.6682, 'pooled_1pct': 0.9997, 'worst_1pct': 0.9997, 'worst_0.1pct': 0.9987}
+  campus FPR fixed_0.5=1e-06 pooled_1pct=0.008432 worst_1pct=0.008305 worst_0.1pct=0.000724  (168s)
+
+=== LOLO/lab_daumel seed 3 ===
+  thresholds {'fixed_0.5': 0.5, 'pooled_1pct': 7.194942109421132e-07, 'worst_1pct': 7.650478095824548e-07, 'worst_0.1pct': 0.00217096530179877}
+  held-out attack recall {'fixed_0.5': 0.9994, 'pooled_1pct': 1.0, 'worst_1pct': 1.0, 'worst_0.1pct': 0.9995}
+  campus FPR fixed_0.5=2.7e-05 pooled_1pct=0.009226 worst_1pct=0.008897 worst_0.1pct=0.000536  (161s)
+
+=== LOLO/lab_gao seed 3 ===
+  thresholds {'fixed_0.5': 0.5, 'pooled_1pct': 5.076564545174166e-07, 'worst_1pct': 5.076564545174166e-07, 'worst_0.1pct': 0.0021597119858799345}
+  held-out attack recall {'fixed_0.5': 0.999, 'pooled_1pct': 1.0, 'worst_1pct': 1.0, 'worst_0.1pct': 0.9992}
+  campus FPR fixed_0.5=1.8e-05 pooled_1pct=0.010203 worst_1pct=0.010203 worst_0.1pct=0.000515  (172s)
+
+=== LOLO/lab_singh seed 3 ===
+  thresholds {'fixed_0.5': 0.5, 'pooled_1pct': 2.4102098792989586e-07, 'worst_1pct': 2.4102098792989586e-07, 'worst_0.1pct': 1.1530919668719415e-05}
+  held-out attack recall {}
+  campus FPR fixed_0.5=0.016713 pooled_1pct=0.396171 worst_1pct=0.396171 worst_0.1pct=0.072425  (397s)
+
+=== LOTO/cobaltstrike seed 3 ===
+  thresholds {'fixed_0.5': 0.5, 'pooled_1pct': 3.2002741753485296e-07, 'worst_1pct': 3.250733539319692e-07, 'worst_0.1pct': 3.54626630059213e-06}
+  held-out attack recall {'fixed_0.5': 0.9945, 'pooled_1pct': 0.9997, 'worst_1pct': 0.9997, 'worst_0.1pct': 0.9985}
+  campus FPR fixed_0.5=2.6e-05 pooled_1pct=0.008757 worst_1pct=0.00845 worst_0.1pct=0.000813  (170s)
+
+=== LOTO/dns2tcp seed 3 ===
+  thresholds {'fixed_0.5': 0.5, 'pooled_1pct': 6.160951205924202e-07, 'worst_1pct': 6.412318879714836e-07, 'worst_0.1pct': 0.0019653226508969074}
+  held-out attack recall {'fixed_0.5': 0.9997, 'pooled_1pct': 1.0, 'worst_1pct': 1.0, 'worst_0.1pct': 0.9999}
+  campus FPR fixed_0.5=2.2e-05 pooled_1pct=0.009348 worst_1pct=0.009204 worst_0.1pct=0.000515  (171s)
+
+=== LOTO/dnscat2 seed 3 ===
+  thresholds {'fixed_0.5': 0.5, 'pooled_1pct': 6.432099396647087e-07, 'worst_1pct': 6.691448787718767e-07, 'worst_0.1pct': 0.002141687577797546}
+  held-out attack recall {'fixed_0.5': 0.9995, 'pooled_1pct': 1.0, 'worst_1pct': 1.0, 'worst_0.1pct': 0.9998}
+  campus FPR fixed_0.5=2.4e-05 pooled_1pct=0.009424 worst_1pct=0.009125 worst_0.1pct=0.000529  (169s)
+
+=== LOTO/dnsexfiltrator seed 3 ===
+  thresholds {'fixed_0.5': 0.5, 'pooled_1pct': 7.194942109421132e-07, 'worst_1pct': 7.650478095824548e-07, 'worst_0.1pct': 0.00217096530179877}
+  held-out attack recall {'fixed_0.5': 0.9994, 'pooled_1pct': 1.0, 'worst_1pct': 1.0, 'worst_0.1pct': 0.9995}
+  campus FPR fixed_0.5=2.7e-05 pooled_1pct=0.009226 worst_1pct=0.008897 worst_0.1pct=0.000536  (168s)
+
+=== LOTO/dnspot seed 3 ===
+  thresholds {'fixed_0.5': 0.5, 'pooled_1pct': 4.514891981163689e-07, 'worst_1pct': 4.5764501449152993e-07, 'worst_0.1pct': 0.0018296729012938294}
+  held-out attack recall {'fixed_0.5': 0.9997, 'pooled_1pct': 0.9998, 'worst_1pct': 0.9998, 'worst_0.1pct': 0.9998}
+  campus FPR fixed_0.5=2.5e-05 pooled_1pct=0.010686 worst_1pct=0.010511 worst_0.1pct=0.000531  (176s)
+
+=== LOTO/iodine seed 3 ===
+  thresholds {'fixed_0.5': 0.5, 'pooled_1pct': 4.718554813432584e-07, 'worst_1pct': 4.861856565862031e-07, 'worst_0.1pct': 0.0020376839297624864}
+  held-out attack recall {'fixed_0.5': 0.9735, 'pooled_1pct': 0.9998, 'worst_1pct': 0.9998, 'worst_0.1pct': 0.9997}
+  campus FPR fixed_0.5=2.3e-05 pooled_1pct=0.010043 worst_1pct=0.009841 worst_0.1pct=0.000519  (159s)
+
+=== LOTO/ozymandns seed 3 ===
+  thresholds {'fixed_0.5': 0.5, 'pooled_1pct': 4.0463627566465674e-07, 'worst_1pct': 4.208113515835085e-07, 'worst_0.1pct': 0.0019215804194427982}
+  held-out attack recall {'fixed_0.5': 0.9981, 'pooled_1pct': 0.9985, 'worst_1pct': 0.9985, 'worst_0.1pct': 0.9984}
+  campus FPR fixed_0.5=1.4e-05 pooled_1pct=0.00995 worst_1pct=0.009754 worst_0.1pct=0.000459  (163s)
+
+=== LOTO/tcp_over_dns seed 3 ===
+  thresholds {'fixed_0.5': 0.5, 'pooled_1pct': 6.466394257286934e-07, 'worst_1pct': 6.702091564306597e-07, 'worst_0.1pct': 0.0022216701934822756}
+  held-out attack recall {'fixed_0.5': 0.9987, 'pooled_1pct': 1.0, 'worst_1pct': 1.0, 'worst_0.1pct': 0.9993}
+  campus FPR fixed_0.5=2e-05 pooled_1pct=0.009798 worst_1pct=0.009563 worst_0.1pct=0.00053  (161s)
+
+scheme           fold    threshold  heldout_attack_recall  campus_fpr  campus_alarms  campus_hosts_alarmed  campus_hosts  top1m_fpr
+  LOLO       lab_chen 1.950005e-07                 0.9997    0.008305          58709                  2202          3462   0.000276
+  LOLO     lab_daumel 7.650478e-07                 1.0000    0.008897          62899                  2468          3462   0.001005
+  LOLO        lab_gao 5.076565e-07                 1.0000    0.010203          72130                  2621          3462   0.005189
+  LOLO      lab_singh 2.410210e-07                    NaN    0.396171       14358786                 16475         17308   0.010890
+  LOTO   cobaltstrike 3.250734e-07                 0.9997    0.008450          59739                  2340          3462   0.000533
+  LOTO        dns2tcp 6.412319e-07                 1.0000    0.009204          65069                  2562          3462   0.001019
+  LOTO        dnscat2 6.691449e-07                 1.0000    0.009125          64510                  2544          3462   0.001005
+  LOTO dnsexfiltrator 7.650478e-07                 1.0000    0.008897          62899                  2468          3462   0.001005
+  LOTO         dnspot 4.576450e-07                 0.9998    0.010511          74309                  2611          3462   0.001433
+  LOTO         iodine 4.861857e-07                 0.9998    0.009841          69568                  2605          3462   0.001043
+  LOTO      ozymandns 4.208114e-07                 0.9985    0.009754          68955                  2642          3462   0.001224
+  LOTO   tcp_over_dns 6.702092e-07                 1.0000    0.009563          67602                  2556          3462   0.001081

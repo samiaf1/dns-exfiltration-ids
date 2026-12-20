@@ -1,0 +1,417 @@
+{
+  "pcap": "four_tests/ext/ext_tianjin/base_benign_dataset/ALEXA.pcap",
+  "seed": 0,
+  "tool_rule": null,
+  "queries": 68710,
+  "skipped": {},
+  "results": [
+    {
+      "model": "LOLO_lab_chen",
+      "queries": 68710,
+      "thresholds": {
+        "worst_0.1pct": 1.345586020311487e-06,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 2246,
+        "alert_rate": 0.0327,
+        "seconds_to_first_alert": 37.0,
+        "keys_alerted": 137,
+        "top_alerted_domains": {
+          "cloudfront.net": 906,
+          "duckdns.org": 184,
+          "azure.com": 72,
+          "bmo.com": 49,
+          "microsoft.com": 48
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 8,
+        "alert_rate": 0.0001,
+        "seconds_to_first_alert": 4558.6,
+        "keys_alerted": 7,
+        "top_alerted_domains": {
+          "sinkdns.org": 2,
+          "hsbc.com": 1,
+          "elbavietnam.com": 1,
+          "done.by": 1,
+          "cheeky-chimp.com": 1
+        }
+      }
+    },
+    {
+      "model": "LOLO_lab_daumel",
+      "queries": 68710,
+      "thresholds": {
+        "worst_0.1pct": 0.0022449349231482064,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 279,
+        "alert_rate": 0.0041,
+        "seconds_to_first_alert": 8501.0,
+        "keys_alerted": 40,
+        "top_alerted_domains": {
+          "cloudfront.net": 108,
+          "withyourface.com": 24,
+          "dsintlc.net": 20,
+          "onedrive-live.co.uk": 12,
+          "appdomain.cloud": 12
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 155,
+        "alert_rate": 0.0023,
+        "seconds_to_first_alert": 8501.0,
+        "keys_alerted": 17,
+        "top_alerted_domains": {
+          "cloudfront.net": 108,
+          "withyourface.com": 24,
+          "louisvillespeedingticket.com": 4,
+          "thomsonreuters.com": 3,
+          "onedrive-live.co.uk": 3
+        }
+      }
+    },
+    {
+      "model": "LOLO_lab_gao",
+      "queries": 68710,
+      "thresholds": {
+        "worst_0.1pct": 0.0022398340436484156,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 214,
+        "alert_rate": 0.0031,
+        "seconds_to_first_alert": 3590.4,
+        "keys_alerted": 39,
+        "top_alerted_domains": {
+          "duckdns.org": 102,
+          "withyourface.com": 17,
+          "elbavietnam.com": 11,
+          "done.by": 8,
+          "arenadaemon.com": 5
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 9,
+        "alert_rate": 0.0001,
+        "seconds_to_first_alert": 12791.4,
+        "keys_alerted": 7,
+        "top_alerted_domains": {
+          "withyourface.com": 3,
+          "cellphoneviz.com": 1,
+          "videoperson.com": 1,
+          "louisvillespeedingticket.com": 1,
+          "mjuyh.com": 1
+        }
+      }
+    },
+    {
+      "model": "LOLO_lab_singh",
+      "queries": 68710,
+      "thresholds": {
+        "worst_0.1pct": 5.761260421639106e-06,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 63509,
+        "alert_rate": 0.9243,
+        "seconds_to_first_alert": 1.1,
+        "keys_alerted": 577,
+        "top_alerted_domains": {
+          "cloudfront.net": 43529,
+          "amazonaws.com": 1469,
+          "gstatic.com": 712,
+          "microsoft.com": 576,
+          "acs.org": 576
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 53378,
+        "alert_rate": 0.7769,
+        "seconds_to_first_alert": 76.7,
+        "keys_alerted": 289,
+        "top_alerted_domains": {
+          "cloudfront.net": 43183,
+          "amazonaws.com": 751,
+          "acs.org": 513,
+          "rackcdn.com": 378,
+          "hsbc.com.hk": 371
+        }
+      }
+    },
+    {
+      "model": "LOTO_cobaltstrike",
+      "queries": 68710,
+      "thresholds": {
+        "worst_0.1pct": 4.361296205122473e-06,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 1693,
+        "alert_rate": 0.0246,
+        "seconds_to_first_alert": 37.0,
+        "keys_alerted": 187,
+        "top_alerted_domains": {
+          "duckdns.org": 163,
+          "hsbc.com.hk": 117,
+          "azure.com": 90,
+          "zone-telechargement.com": 57,
+          "microsoft.com": 53
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 9,
+        "alert_rate": 0.0001,
+        "seconds_to_first_alert": 12252.5,
+        "keys_alerted": 9,
+        "top_alerted_domains": {
+          "talrak.co.in": 1,
+          "cellphoneviz.com": 1,
+          "videoperson.com": 1,
+          "sadirvanrestaurant.com": 1,
+          "mynige.com": 1
+        }
+      }
+    },
+    {
+      "model": "LOTO_dns2tcp",
+      "queries": 68710,
+      "thresholds": {
+        "worst_0.1pct": 0.002032406669644192,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 348,
+        "alert_rate": 0.0051,
+        "seconds_to_first_alert": 5123.7,
+        "keys_alerted": 47,
+        "top_alerted_domains": {
+          "cloudfront.net": 138,
+          "withyourface.com": 24,
+          "dsintlc.net": 20,
+          "onedrive-live.co.uk": 12,
+          "ghak.com": 12
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 164,
+        "alert_rate": 0.0024,
+        "seconds_to_first_alert": 8501.0,
+        "keys_alerted": 20,
+        "top_alerted_domains": {
+          "cloudfront.net": 138,
+          "louisvillespeedingticket.com": 4,
+          "thomsonreuters.com": 3,
+          "withyourface.com": 3,
+          "lacarta.xyz": 1
+        }
+      }
+    },
+    {
+      "model": "LOTO_dnscat2",
+      "queries": 68710,
+      "thresholds": {
+        "worst_0.1pct": 0.0022141848197537606,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 236,
+        "alert_rate": 0.0034,
+        "seconds_to_first_alert": 4693.1,
+        "keys_alerted": 43,
+        "top_alerted_domains": {
+          "cloudfront.net": 72,
+          "withyourface.com": 24,
+          "dsintlc.net": 20,
+          "onedrive-live.co.uk": 12,
+          "appdomain.cloud": 9
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 92,
+        "alert_rate": 0.0013,
+        "seconds_to_first_alert": 8501.0,
+        "keys_alerted": 14,
+        "top_alerted_domains": {
+          "cloudfront.net": 72,
+          "thomsonreuters.com": 3,
+          "withyourface.com": 3,
+          "onedrive-live.co.uk": 3,
+          "dsintlc.net": 2
+        }
+      }
+    },
+    {
+      "model": "LOTO_dnsexfiltrator",
+      "queries": 68710,
+      "thresholds": {
+        "worst_0.1pct": 0.0022449349231482064,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 279,
+        "alert_rate": 0.0041,
+        "seconds_to_first_alert": 8501.0,
+        "keys_alerted": 40,
+        "top_alerted_domains": {
+          "cloudfront.net": 108,
+          "withyourface.com": 24,
+          "dsintlc.net": 20,
+          "onedrive-live.co.uk": 12,
+          "appdomain.cloud": 12
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 155,
+        "alert_rate": 0.0023,
+        "seconds_to_first_alert": 8501.0,
+        "keys_alerted": 17,
+        "top_alerted_domains": {
+          "cloudfront.net": 108,
+          "withyourface.com": 24,
+          "louisvillespeedingticket.com": 4,
+          "thomsonreuters.com": 3,
+          "onedrive-live.co.uk": 3
+        }
+      }
+    },
+    {
+      "model": "LOTO_dnspot",
+      "queries": 68710,
+      "thresholds": {
+        "worst_0.1pct": 0.0018925809764959065,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 309,
+        "alert_rate": 0.0045,
+        "seconds_to_first_alert": 37.0,
+        "keys_alerted": 50,
+        "top_alerted_domains": {
+          "cloudfront.net": 72,
+          "ghak.com": 34,
+          "hsbc.com.hk": 31,
+          "withyourface.com": 24,
+          "dsintlc.net": 20
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 104,
+        "alert_rate": 0.0015,
+        "seconds_to_first_alert": 8501.0,
+        "keys_alerted": 12,
+        "top_alerted_domains": {
+          "cloudfront.net": 72,
+          "withyourface.com": 17,
+          "thomsonreuters.com": 3,
+          "onedrive-live.co.uk": 3,
+          "dsintlc.net": 2
+        }
+      }
+    },
+    {
+      "model": "LOTO_iodine",
+      "queries": 68710,
+      "thresholds": {
+        "worst_0.1pct": 0.00210710786870828,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 988,
+        "alert_rate": 0.0144,
+        "seconds_to_first_alert": 866.9,
+        "keys_alerted": 54,
+        "top_alerted_domains": {
+          "cloudfront.net": 737,
+          "withyourface.com": 24,
+          "amazonaws.com": 20,
+          "dsintlc.net": 20,
+          "arenadaemon.com": 15
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 23,
+        "alert_rate": 0.0003,
+        "seconds_to_first_alert": 12252.5,
+        "keys_alerted": 16,
+        "top_alerted_domains": {
+          "dsintlc.net": 5,
+          "withyourface.com": 3,
+          "onedrive-live.co.uk": 2,
+          "talrak.co.in": 1,
+          "cellphoneviz.com": 1
+        }
+      }
+    },
+    {
+      "model": "LOTO_ozymandns",
+      "queries": 68710,
+      "thresholds": {
+        "worst_0.1pct": 0.001987141505263235,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 280,
+        "alert_rate": 0.0041,
+        "seconds_to_first_alert": 37.0,
+        "keys_alerted": 56,
+        "top_alerted_domains": {
+          "cloudfront.net": 72,
+          "withyourface.com": 24,
+          "dsintlc.net": 20,
+          "arenadaemon.com": 20,
+          "onedrive-live.co.uk": 12
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 98,
+        "alert_rate": 0.0014,
+        "seconds_to_first_alert": 8501.0,
+        "keys_alerted": 17,
+        "top_alerted_domains": {
+          "cloudfront.net": 72,
+          "dsintlc.net": 5,
+          "thomsonreuters.com": 3,
+          "withyourface.com": 3,
+          "onedrive-live.co.uk": 3
+        }
+      }
+    },
+    {
+      "model": "LOTO_tcp_over_dns",
+      "queries": 68710,
+      "thresholds": {
+        "worst_0.1pct": 0.0022984207257496438,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 136,
+        "alert_rate": 0.002,
+        "seconds_to_first_alert": 866.9,
+        "keys_alerted": 47,
+        "top_alerted_domains": {
+          "withyourface.com": 17,
+          "hsbc.com.hk": 16,
+          "appdomain.cloud": 8,
+          "virginmedia.com": 8,
+          "dsintlc.net": 5
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 11,
+        "alert_rate": 0.0002,
+        "seconds_to_first_alert": 12252.5,
+        "keys_alerted": 10,
+        "top_alerted_domains": {
+          "withyourface.com": 2,
+          "talrak.co.in": 1,
+          "cellphoneviz.com": 1,
+          "videoperson.com": 1,
+          "blackoakcomputers.com": 1
+        }
+      }
+    }
+  ]
+}

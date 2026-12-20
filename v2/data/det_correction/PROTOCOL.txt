@@ -1,0 +1,33 @@
+DET input correction - protocol v2, written 2026-12-21 (supersedes earlier drafts, which are kept unchanged).
+VALUES ALREADY SEEN BEFORE FREEZING (diagnostic that revealed the problem; worst_0.1pct; old corrupt -> official):
+  LOLO_lab_chen seed0 0 -> 38330 | LOLO_lab_singh seed0 38365 -> 38365 | M_C seed0 37823 -> 38216 | seed1 38026 -> 38216 |
+  seed2 37919 -> 38215 | seed3 37821 -> 38216 | seed4 37862 -> 38216. No other corrected value had been computed.
+OBSERVATION (raw bytes, independent of dpkt): det_a_up.pcap (sha256 7acab9b805deba1ed8c695329018da91af4aa90ab0115da99f5ad909b4e8dee6)
+  has a pcapng signature (0a0d0d0a) despite its name; its Interface Description Block carries NO if_tsresol option; its first
+  Enhanced Packet Block holds the raw value 1576086146668851350. The official det_a_up.pcapng
+  (sha256 7c050264baab241f28358609aefddaf054ea985226a7d02ba0daddd2c018bcf5; byte-identical to
+  datasets/base_malicious_dataset/det/det_a_up.pcapng in the official Tianjin repository, Tu, Liu & Sun 2023) declares
+  if_tsresol 9 and holds the same raw value -> 2019-12-11 17:42:26, span 2.21 h.
+INTERPRETATION: the pcapng specification (IETF Internet-Draft "PCAP Now Generic (pcapng) Capture File Format",
+  draft-ietf-opsawg-pcapng) states that readers assume 10^-6 s when if_tsresol is absent and 10^-9 s when it is 9. The same raw
+  integer read under those two rules differs by exactly x1000. This explains the timestamp discrepancy; it does not by itself
+  validate every downstream timestamp-dependent feature (checked separately: names/IPs/types identical; only ts and window
+  features differ).
+SCOPE: all 17 external captures checked 2026-12-21; only det_a_up.pcap shows impossible timestamps. Other inputs are unaffected
+  by THIS defect (not a claim that every other processing step is independently validated).
+CORRECTION: features from the official pcapng with features.extract_pcap UNCHANGED; DET re-scored ONLY with frozen models and
+  their saved thresholds; nothing retrained, re-tuned or re-thresholded. 180 rows: (1) 60 frozen models x 2 rules = 120;
+  (2) singh_plus_campus A_original/B_calibration_only/C_training_plus_calibration x 5 seeds x 2 rules = 30;
+  (3) fp_ablation Baseline/no_hmsl/no_len8 x 5 seeds x 2 rules = 30.
+OLD-VALUE CHECK: every old value is recomputed from the cached corrupt features and must equal its saved value wherever saved.
+  Saved values (verified 2026-12-21): frozen seed 0 worst_0.1pct (12; worst_1pct was never saved), all singh_plus_campus rows
+  (30), all fp_ablation rows (30). EXPECTED EXACTLY: 72 matched, 108 never previously saved; any other count, or any missing or
+  duplicate expected saved value, is a hard STOP. The saved seed-0 thresholds must equal the evaluation-file thresholds.
+FEATURE CHECK (independent of alert counts): fp_ablation feature lists must equal, in order, the definitions frozen in
+  data/fp_ablation/PROTOCOL.txt: Baseline = all 26; no_hmsl = 26 minus hist_mean_sub_len; no_len8 = 26 minus hist_mean_sub_len,
+  hist_max_sub_len, sub_len, max_label, mean_label, max_alpha_run, n_labels, name_len. Each model's feature count must match.
+AUDIT: audit.json records protocol hash, input hashes, feature list, every model file with sha256, every threshold
+  (group|model|seed|rule), source result files with sha256, software versions, and the final counts.
+REPORTING: old (corrupt input) and corrected values side by side, clearly labelled; original result files never modified.
+  Every DET-based claim is restated from corrected values; the fp-ablation pre-registered verdict is reported as originally
+  computed AND marked as computed on a corrupt input. Corrected outputs are reviewed before any paper text changes.

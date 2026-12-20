@@ -1,0 +1,16 @@
+external cache: exactly the 12 expected captures, all feature hashes verified
+V1 no_hmsl reproduces the saved record: thresholds, held-out recall incl. per-tool, campus + top-1M alarms
+
+=== seed 2, worst_1pct ===
+           int.recall% campusFPR%  TJ FPR%  ext rec%    DET%  dmach%  shell%
+Baseline         99.96     1.3088   2.8708     66.57    0.78   97.47   99.98
+no_hmsl          99.96     1.2108   3.1207     66.35    0.13   97.65   99.98
+no_len8          99.92     1.2970   2.4587     66.30    0.05   97.11   99.95
+
+=== seed 2, worst_0.1pct ===
+           int.recall% campusFPR%  TJ FPR%  ext rec%    DET%  dmach%  shell%
+Baseline         99.85     0.0831   0.5172     66.26    0.00   93.31   99.94
+no_hmsl          99.85     0.0818   0.2908     66.25    0.00   92.22   99.94
+no_len8          99.79     0.0925   0.1635     66.22    0.02   91.14   99.89
+
+saved /Users/kamal/dns-exfiltration-ids/v2/data/fp_ablation/seed2/result.json

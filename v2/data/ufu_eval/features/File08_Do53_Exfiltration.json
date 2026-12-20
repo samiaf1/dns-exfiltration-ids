@@ -1,0 +1,41 @@
+{
+  "file": "File08_Do53_Exfiltration.pcapng",
+  "pcap_sha256": "6d5aee2905a35aaa5b7cf28c806fccf51cd1774aa28f830ade12e3997bc04067",
+  "rows": 3366076,
+  "features": [
+    "name_len",
+    "sub_len",
+    "n_labels",
+    "max_label",
+    "mean_label",
+    "std_label",
+    "frac_long_labels",
+    "sub_entropy",
+    "digit_ratio",
+    "hex_ratio",
+    "pure_hex",
+    "b32_ratio",
+    "upper_ratio",
+    "nonascii_ratio",
+    "vowel_consonant_ratio",
+    "max_alpha_run",
+    "max_consonant_run",
+    "max_digit_run",
+    "max_same_run",
+    "win_queries",
+    "win_unique_subs",
+    "win_unique_ratio",
+    "hist_mean_entropy",
+    "hist_mean_sub_len",
+    "hist_max_sub_len",
+    "hist_unique_ratio"
+  ],
+  "dtype": "float64",
+  "feature_sha256": "907f41b414b7406b33b9690629cc305d804266e5acfa8b58140f83569d41a42b",
+  "skipped": {
+    "non-DNS payload on port 53": 80
+  },
+  "seconds": 550,
+  "peak_ram_gb": 11.23,
+  "protocol_sha256": "1ad1e00ac7713a8c5b264de25b4caca97fb8af6aa6871678c0fe36ad036fcfd8"
+}

@@ -1,0 +1,25 @@
+scored 36,243,887 campus rows in 166s
+=== REPRODUCTION CHECK (saved thresholds) ===
+  fixed_0.5     rescored alarms    702,885  saved    702,885  OK
+  pooled_1pct   rescored alarms 16,869,194  saved 16,869,194  OK
+  worst_1pct    rescored alarms 16,869,194  saved 16,869,194  OK
+  worst_0.1pct  rescored alarms  4,727,055  saved  4,727,055  OK
+top-1M test rows 210,000 | validation tunnel rows 209,432
+
+=== time: first 20% of campus traffic -> later 80% ===
+  calibration rows 7,248,778 | test rows 28,995,109 | test hosts 16,847
+  calibration period: 10.0 h of 110.3 h total
+  worst_1pct   original   thr 2.121e-07 | campus FPR  46.7012% (16,244 hosts) | top-1M FPR 1.1781% | val-tunnel recall 1.0
+  worst_1pct   calibrated thr 9.917e-01 | campus FPR   1.1480% (7,500 hosts) | top-1M FPR 0.0005% | val-tunnel recall 0.9999904503609763
+  worst_0.1pct original   thr 5.761e-06 | campus FPR  13.1144% (14,649 hosts) | top-1M FPR 0.1019% | val-tunnel recall 1.0
+  worst_0.1pct calibrated thr 1.000e+00 | campus FPR   0.1200% (2,290 hosts) | top-1M FPR 0.0000% | val-tunnel recall 0.9999618014439055
+
+=== hosts: 20% of hosts -> other 80% (disjoint) ===
+  calibration rows 7,376,871 | test rows 28,867,016 | test hosts 13,847
+  worst_1pct   original   thr 2.121e-07 | campus FPR  46.8465% (13,348 hosts) | top-1M FPR 1.1781% | val-tunnel recall 1.0
+  worst_1pct   calibrated thr 9.741e-01 | campus FPR   1.3673% (7,234 hosts) | top-1M FPR 0.0010% | val-tunnel recall 0.9999904503609763
+  worst_0.1pct original   thr 5.761e-06 | campus FPR  13.2961% (12,273 hosts) | top-1M FPR 0.1019% | val-tunnel recall 1.0
+  worst_0.1pct calibrated thr 1.000e+00 | campus FPR   0.1366% (2,372 hosts) | top-1M FPR 0.0000% | val-tunnel recall 0.9999665762634172
+
+saved data/calibration/calibration_LOLO_lab_singh_seed0.json
+NOTE: val-tunnel recall uses held-out rows of tools/labs this model saw in training: optimistic.

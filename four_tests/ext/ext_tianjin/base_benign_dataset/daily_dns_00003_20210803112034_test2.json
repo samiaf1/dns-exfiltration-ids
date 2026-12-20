@@ -1,0 +1,354 @@
+{
+  "pcap": "four_tests/ext/ext_tianjin/base_benign_dataset/daily_dns_00003_20210803112034.pcap",
+  "seed": 0,
+  "tool_rule": null,
+  "queries": 223688,
+  "skipped": {
+    "non-DNS payload on port 53": 1869
+  },
+  "results": [
+    {
+      "model": "LOLO_lab_chen",
+      "queries": 223688,
+      "thresholds": {
+        "worst_0.1pct": 1.345586020311487e-06,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 1422,
+        "alert_rate": 0.0064,
+        "seconds_to_first_alert": 14.8,
+        "keys_alerted": 17,
+        "top_alerted_domains": {
+          "in-addr.arpa": 1105,
+          "douyincdn.com": 280,
+          "mozgcp.net": 12,
+          "a2z.com": 11,
+          "bjrtcdn.com": 4
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 1,
+        "alert_rate": 0.0,
+        "seconds_to_first_alert": 45019.3,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "in-addr.arpa": 1
+        }
+      }
+    },
+    {
+      "model": "LOLO_lab_daumel",
+      "queries": 223688,
+      "thresholds": {
+        "worst_0.1pct": 0.0022449349231482064,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 87,
+        "alert_rate": 0.0004,
+        "seconds_to_first_alert": 581.5,
+        "keys_alerted": 5,
+        "top_alerted_domains": {
+          "firefox.com": 66,
+          "in-addr.arpa": 18,
+          "microsoft.com": 3
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 16,
+        "alert_rate": 0.0001,
+        "seconds_to_first_alert": 34569.8,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "firefox.com": 16
+        }
+      }
+    },
+    {
+      "model": "LOLO_lab_gao",
+      "queries": 223688,
+      "thresholds": {
+        "worst_0.1pct": 0.0022398340436484156,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 73,
+        "alert_rate": 0.0003,
+        "seconds_to_first_alert": 581.5,
+        "keys_alerted": 5,
+        "top_alerted_domains": {
+          "firefox.com": 66,
+          "alibabadns.com": 4,
+          "microsoft.com": 3
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 23,
+        "alert_rate": 0.0001,
+        "seconds_to_first_alert": 34569.8,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "firefox.com": 23
+        }
+      }
+    },
+    {
+      "model": "LOLO_lab_singh",
+      "queries": 223688,
+      "thresholds": {
+        "worst_0.1pct": 5.761260421639106e-06,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 130882,
+        "alert_rate": 0.5851,
+        "seconds_to_first_alert": 6.7,
+        "keys_alerted": 476,
+        "top_alerted_domains": {
+          "w3.org": 22458,
+          "ubuntu.com": 21800,
+          "qq.com": 17701,
+          "xueqiu.com": 17196,
+          "microsoft.com": 7005
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 5859,
+        "alert_rate": 0.0262,
+        "seconds_to_first_alert": 6.7,
+        "keys_alerted": 63,
+        "top_alerted_domains": {
+          "in-addr.arpa": 3058,
+          "microsoft.com": 977,
+          "douyincdn.com": 939,
+          "yximgs.com": 238,
+          "pstatp.com": 120
+        }
+      }
+    },
+    {
+      "model": "LOTO_cobaltstrike",
+      "queries": 223688,
+      "thresholds": {
+        "worst_0.1pct": 4.361296205122473e-06,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 705,
+        "alert_rate": 0.0032,
+        "seconds_to_first_alert": 6.7,
+        "keys_alerted": 41,
+        "top_alerted_domains": {
+          "in-addr.arpa": 416,
+          "microsoft.com": 71,
+          "firefox.com": 66,
+          "qq.com": 40,
+          "chinanetcenter.com": 28
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 44,
+        "alert_rate": 0.0002,
+        "seconds_to_first_alert": 34569.8,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "firefox.com": 44
+        }
+      }
+    },
+    {
+      "model": "LOTO_dns2tcp",
+      "queries": 223688,
+      "thresholds": {
+        "worst_0.1pct": 0.002032406669644192,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 84,
+        "alert_rate": 0.0004,
+        "seconds_to_first_alert": 581.5,
+        "keys_alerted": 5,
+        "top_alerted_domains": {
+          "firefox.com": 66,
+          "in-addr.arpa": 15,
+          "microsoft.com": 3
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 16,
+        "alert_rate": 0.0001,
+        "seconds_to_first_alert": 34569.8,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "firefox.com": 16
+        }
+      }
+    },
+    {
+      "model": "LOTO_dnscat2",
+      "queries": 223688,
+      "thresholds": {
+        "worst_0.1pct": 0.0022141848197537606,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 73,
+        "alert_rate": 0.0003,
+        "seconds_to_first_alert": 581.5,
+        "keys_alerted": 5,
+        "top_alerted_domains": {
+          "firefox.com": 52,
+          "in-addr.arpa": 18,
+          "microsoft.com": 3
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 8,
+        "alert_rate": 0.0,
+        "seconds_to_first_alert": 34569.8,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "firefox.com": 8
+        }
+      }
+    },
+    {
+      "model": "LOTO_dnsexfiltrator",
+      "queries": 223688,
+      "thresholds": {
+        "worst_0.1pct": 0.0022449349231482064,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 87,
+        "alert_rate": 0.0004,
+        "seconds_to_first_alert": 581.5,
+        "keys_alerted": 5,
+        "top_alerted_domains": {
+          "firefox.com": 66,
+          "in-addr.arpa": 18,
+          "microsoft.com": 3
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 16,
+        "alert_rate": 0.0001,
+        "seconds_to_first_alert": 34569.8,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "firefox.com": 16
+        }
+      }
+    },
+    {
+      "model": "LOTO_dnspot",
+      "queries": 223688,
+      "thresholds": {
+        "worst_0.1pct": 0.0018925809764959065,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 69,
+        "alert_rate": 0.0003,
+        "seconds_to_first_alert": 581.5,
+        "keys_alerted": 4,
+        "top_alerted_domains": {
+          "firefox.com": 66,
+          "microsoft.com": 3
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 23,
+        "alert_rate": 0.0001,
+        "seconds_to_first_alert": 34569.8,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "firefox.com": 23
+        }
+      }
+    },
+    {
+      "model": "LOTO_iodine",
+      "queries": 223688,
+      "thresholds": {
+        "worst_0.1pct": 0.00210710786870828,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 71,
+        "alert_rate": 0.0003,
+        "seconds_to_first_alert": 581.5,
+        "keys_alerted": 5,
+        "top_alerted_domains": {
+          "firefox.com": 66,
+          "microsoft.com": 3,
+          "in-addr.arpa": 2
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 37,
+        "alert_rate": 0.0002,
+        "seconds_to_first_alert": 34569.8,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "firefox.com": 37
+        }
+      }
+    },
+    {
+      "model": "LOTO_ozymandns",
+      "queries": 223688,
+      "thresholds": {
+        "worst_0.1pct": 0.001987141505263235,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 7,
+        "alert_rate": 0.0,
+        "seconds_to_first_alert": 581.5,
+        "keys_alerted": 6,
+        "top_alerted_domains": {
+          "microsoft.com": 3,
+          "a2z.com": 2,
+          "in-addr.arpa": 2
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 0,
+        "alert_rate": 0.0,
+        "seconds_to_first_alert": null,
+        "keys_alerted": 0,
+        "top_alerted_domains": {}
+      }
+    },
+    {
+      "model": "LOTO_tcp_over_dns",
+      "queries": 223688,
+      "thresholds": {
+        "worst_0.1pct": 0.0022984207257496438,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 73,
+        "alert_rate": 0.0003,
+        "seconds_to_first_alert": 581.5,
+        "keys_alerted": 5,
+        "top_alerted_domains": {
+          "firefox.com": 52,
+          "in-addr.arpa": 18,
+          "microsoft.com": 3
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 16,
+        "alert_rate": 0.0001,
+        "seconds_to_first_alert": 34569.8,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "firefox.com": 16
+        }
+      }
+    }
+  ]
+}

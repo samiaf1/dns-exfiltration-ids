@@ -1,0 +1,1911 @@
+===== 2026-12-19 21:06:34 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4559.25M
+System-wide memory free percentage: 76%
+disk free: 20Gi
+===== 2026-12-19 21:07:34 =====
+PID 16877 | CPU 100.0% | RAM 0.47 GB | running 00:53
+PID 16878 | CPU 0.0% | RAM 0.00 GB | running 00:53
+PID 16879 | CPU 0.0% | RAM 0.00 GB | running 00:53
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4559.25M
+System-wide memory free percentage: 77%
+disk free: 20Gi
+===== 2026-12-19 21:08:34 =====
+PID 16877 | CPU 98.8% | RAM 0.90 GB | running 01:53
+PID 16878 | CPU 0.0% | RAM 0.00 GB | running 01:53
+PID 16879 | CPU 0.0% | RAM 0.00 GB | running 01:53
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4559.25M
+System-wide memory free percentage: 75%
+disk free: 20Gi
+===== 2026-12-19 21:09:34 =====
+PID 16877 | CPU 98.5% | RAM 1.34 GB | running 02:53
+PID 16878 | CPU 0.0% | RAM 0.00 GB | running 02:53
+PID 16879 | CPU 0.0% | RAM 0.00 GB | running 02:53
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4559.25M
+System-wide memory free percentage: 77%
+disk free: 20Gi
+===== 2026-12-19 21:10:34 =====
+PID 16877 | CPU 100.0% | RAM 1.79 GB | running 03:53
+PID 16878 | CPU 0.0% | RAM 0.00 GB | running 03:53
+PID 16879 | CPU 0.0% | RAM 0.00 GB | running 03:53
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4559.25M
+System-wide memory free percentage: 77%
+disk free: 20Gi
+===== 2026-12-19 21:11:34 =====
+PID 16877 | CPU 99.4% | RAM 2.24 GB | running 04:54
+PID 16878 | CPU 0.0% | RAM 0.00 GB | running 04:54
+PID 16879 | CPU 0.0% | RAM 0.00 GB | running 04:54
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4559.25M
+System-wide memory free percentage: 77%
+disk free: 20Gi
+===== 2026-12-19 21:12:35 =====
+PID 16877 | CPU 99.3% | RAM 2.67 GB | running 05:54
+PID 16878 | CPU 0.0% | RAM 0.00 GB | running 05:54
+PID 16879 | CPU 0.0% | RAM 0.00 GB | running 05:54
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4559.25M
+System-wide memory free percentage: 76%
+disk free: 20Gi
+===== 2026-12-19 21:13:35 =====
+PID 16877 | CPU 98.4% | RAM 3.12 GB | running 06:54
+PID 16878 | CPU 0.0% | RAM 0.00 GB | running 06:54
+PID 16879 | CPU 0.0% | RAM 0.00 GB | running 06:54
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4559.25M
+System-wide memory free percentage: 77%
+disk free: 20Gi
+===== 2026-12-19 21:14:35 =====
+PID 16877 | CPU 99.5% | RAM 3.57 GB | running 07:54
+PID 16878 | CPU 0.0% | RAM 0.00 GB | running 07:54
+PID 16879 | CPU 0.0% | RAM 0.00 GB | running 07:54
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4559.25M
+System-wide memory free percentage: 77%
+disk free: 20Gi
+===== 2026-12-19 21:15:35 =====
+PID 16877 | CPU 98.6% | RAM 4.18 GB | running 08:54
+PID 16878 | CPU 0.0% | RAM 0.00 GB | running 08:54
+PID 16879 | CPU 0.0% | RAM 0.00 GB | running 08:54
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4559.25M
+System-wide memory free percentage: 76%
+disk free: 20Gi
+===== 2026-12-19 21:16:35 =====
+PID 16877 | CPU 99.6% | RAM 5.10 GB | running 09:54
+PID 16878 | CPU 0.0% | RAM 0.00 GB | running 09:54
+PID 16879 | CPU 0.0% | RAM 0.00 GB | running 09:54
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4559.25M
+System-wide memory free percentage: 77%
+disk free: 20Gi
+===== 2026-12-19 21:17:35 =====
+PID 16877 | CPU 98.1% | RAM 5.97 GB | running 10:54
+PID 16878 | CPU 0.0% | RAM 0.00 GB | running 10:54
+PID 16879 | CPU 0.0% | RAM 0.00 GB | running 10:54
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4559.25M
+System-wide memory free percentage: 77%
+disk free: 20Gi
+===== 2026-12-19 21:18:35 =====
+PID 16877 | CPU 93.7% | RAM 6.78 GB | running 11:54
+PID 16878 | CPU 0.0% | RAM 0.00 GB | running 11:54
+PID 16879 | CPU 0.0% | RAM 0.00 GB | running 11:54
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4559.25M
+System-wide memory free percentage: 76%
+disk free: 20Gi
+===== 2026-12-19 21:19:35 =====
+PID 16877 | CPU 100.0% | RAM 7.59 GB | running 12:54
+PID 16878 | CPU 0.0% | RAM 0.00 GB | running 12:54
+PID 16879 | CPU 0.0% | RAM 0.00 GB | running 12:54
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4559.25M
+System-wide memory free percentage: 76%
+disk free: 20Gi
+===== 2026-12-19 21:20:35 =====
+PID 16877 | CPU 99.6% | RAM 8.39 GB | running 13:55
+PID 16878 | CPU 0.0% | RAM 0.00 GB | running 13:55
+PID 16879 | CPU 0.0% | RAM 0.00 GB | running 13:55
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4559.25M
+System-wide memory free percentage: 75%
+disk free: 20Gi
+===== 2026-12-19 21:21:36 =====
+PID 16877 | CPU 100.0% | RAM 9.11 GB | running 14:55
+PID 16878 | CPU 0.0% | RAM 0.00 GB | running 14:55
+PID 16879 | CPU 0.0% | RAM 0.00 GB | running 14:55
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4559.25M
+System-wide memory free percentage: 74%
+disk free: 20Gi
+===== 2026-12-19 21:22:36 =====
+PID 16877 | CPU 89.9% | RAM 9.91 GB | running 15:55
+PID 16878 | CPU 0.0% | RAM 0.00 GB | running 15:55
+PID 16879 | CPU 0.0% | RAM 0.00 GB | running 15:55
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4559.25M
+System-wide memory free percentage: 74%
+disk free: 20Gi
+===== 2026-12-19 21:23:36 =====
+PID 16877 | CPU 99.6% | RAM 10.69 GB | running 16:55
+PID 16878 | CPU 0.0% | RAM 0.00 GB | running 16:55
+PID 16879 | CPU 0.0% | RAM 0.00 GB | running 16:55
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4559.25M
+System-wide memory free percentage: 74%
+disk free: 20Gi
+===== 2026-12-19 21:24:36 =====
+PID 16877 | CPU 97.9% | RAM 10.38 GB | running 17:55
+PID 16878 | CPU 0.0% | RAM 0.00 GB | running 17:55
+PID 16879 | CPU 0.0% | RAM 0.00 GB | running 17:55
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4559.25M
+System-wide memory free percentage: 72%
+disk free: 20Gi
+===== 2026-12-19 21:25:36 =====
+PID 16877 | CPU 99.3% | RAM 9.83 GB | running 18:55
+PID 16878 | CPU 0.0% | RAM 0.00 GB | running 18:55
+PID 16879 | CPU 0.0% | RAM 0.00 GB | running 18:55
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4559.25M
+System-wide memory free percentage: 70%
+disk free: 20Gi
+===== 2026-12-19 21:26:36 =====
+PID 16877 | CPU 98.5% | RAM 9.53 GB | running 19:55
+PID 16878 | CPU 0.0% | RAM 0.00 GB | running 19:55
+PID 16879 | CPU 0.0% | RAM 0.00 GB | running 19:55
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4559.25M
+System-wide memory free percentage: 69%
+disk free: 20Gi
+===== 2026-12-19 21:27:36 =====
+PID 16877 | CPU 97.3% | RAM 10.31 GB | running 20:55
+PID 16878 | CPU 0.0% | RAM 0.00 GB | running 20:55
+PID 16879 | CPU 0.0% | RAM 0.00 GB | running 20:55
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4559.25M
+System-wide memory free percentage: 67%
+disk free: 20Gi
+===== 2026-12-19 21:28:37 =====
+PID 16877 | CPU 96.2% | RAM 17.46 GB | running 21:56
+PID 16878 | CPU 0.0% | RAM 0.00 GB | running 21:56
+PID 16879 | CPU 0.0% | RAM 0.00 GB | running 21:56
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 7023.25M
+System-wide memory free percentage: 65%
+disk free: 18Gi
+===== 2026-12-19 21:29:37 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 7086.25M
+System-wide memory free percentage: 71%
+disk free: 16Gi
+===== 2026-12-19 21:30:37 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 7086.25M
+System-wide memory free percentage: 72%
+disk free: 16Gi
+===== 2026-12-19 21:31:37 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 7086.25M
+System-wide memory free percentage: 72%
+disk free: 16Gi
+===== 2026-12-19 21:32:37 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 7022.25M
+System-wide memory free percentage: 73%
+disk free: 16Gi
+===== 2026-12-19 21:33:37 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 7022.25M
+System-wide memory free percentage: 73%
+disk free: 16Gi
+===== 2026-12-19 21:34:37 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6990.25M
+System-wide memory free percentage: 74%
+disk free: 16Gi
+===== 2026-12-19 21:35:37 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6958.25M
+System-wide memory free percentage: 73%
+disk free: 16Gi
+===== 2026-12-19 21:36:38 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6958.25M
+System-wide memory free percentage: 73%
+disk free: 16Gi
+===== 2026-12-19 21:37:38 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6894.25M
+System-wide memory free percentage: 74%
+disk free: 16Gi
+===== 2026-12-19 21:38:38 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6894.25M
+System-wide memory free percentage: 74%
+disk free: 16Gi
+===== 2026-12-19 21:39:38 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6862.25M
+System-wide memory free percentage: 74%
+disk free: 16Gi
+===== 2026-12-19 21:40:38 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6862.25M
+System-wide memory free percentage: 74%
+disk free: 16Gi
+===== 2026-12-19 21:41:38 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6830.25M
+System-wide memory free percentage: 74%
+disk free: 16Gi
+===== 2026-12-19 21:42:38 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6830.25M
+System-wide memory free percentage: 74%
+disk free: 16Gi
+===== 2026-12-19 21:43:38 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6830.25M
+System-wide memory free percentage: 74%
+disk free: 16Gi
+===== 2026-12-19 21:44:38 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6830.25M
+System-wide memory free percentage: 75%
+disk free: 16Gi
+===== 2026-12-19 21:45:39 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6798.25M
+System-wide memory free percentage: 75%
+disk free: 16Gi
+===== 2026-12-19 21:46:39 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6798.25M
+System-wide memory free percentage: 74%
+disk free: 16Gi
+===== 2026-12-19 21:47:39 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6766.25M
+System-wide memory free percentage: 75%
+disk free: 16Gi
+===== 2026-12-19 21:48:40 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6766.25M
+System-wide memory free percentage: 75%
+disk free: 16Gi
+===== 2026-12-19 21:49:40 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6734.25M
+System-wide memory free percentage: 75%
+disk free: 16Gi
+===== 2026-12-19 21:50:40 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6702.25M
+System-wide memory free percentage: 75%
+disk free: 16Gi
+===== 2026-12-19 21:51:40 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6702.25M
+System-wide memory free percentage: 75%
+disk free: 16Gi
+===== 2026-12-19 21:52:41 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6702.25M
+System-wide memory free percentage: 75%
+disk free: 16Gi
+===== 2026-12-19 21:53:41 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6702.25M
+System-wide memory free percentage: 75%
+disk free: 16Gi
+===== 2026-12-19 21:54:41 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6670.25M
+System-wide memory free percentage: 74%
+disk free: 16Gi
+===== 2026-12-19 21:55:41 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6606.25M
+System-wide memory free percentage: 75%
+disk free: 16Gi
+===== 2026-12-19 21:56:42 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6606.25M
+System-wide memory free percentage: 75%
+disk free: 16Gi
+===== 2026-12-19 21:57:42 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6606.25M
+System-wide memory free percentage: 75%
+disk free: 16Gi
+===== 2026-12-19 21:58:42 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6606.25M
+System-wide memory free percentage: 75%
+disk free: 16Gi
+===== 2026-12-19 21:59:42 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6606.25M
+System-wide memory free percentage: 75%
+disk free: 16Gi
+===== 2026-12-19 22:00:43 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6606.25M
+System-wide memory free percentage: 74%
+disk free: 16Gi
+===== 2026-12-19 22:01:43 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6606.25M
+System-wide memory free percentage: 75%
+disk free: 16Gi
+===== 2026-12-19 22:02:43 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6606.25M
+System-wide memory free percentage: 75%
+disk free: 16Gi
+===== 2026-12-19 22:03:43 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6606.25M
+System-wide memory free percentage: 75%
+disk free: 16Gi
+===== 2026-12-19 22:04:43 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6574.25M
+System-wide memory free percentage: 75%
+disk free: 16Gi
+===== 2026-12-19 22:05:43 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6574.25M
+System-wide memory free percentage: 75%
+disk free: 16Gi
+===== 2026-12-19 22:06:43 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6574.25M
+System-wide memory free percentage: 75%
+disk free: 16Gi
+===== 2026-12-19 22:07:43 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6574.25M
+System-wide memory free percentage: 75%
+disk free: 16Gi
+===== 2026-12-19 22:08:43 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6574.25M
+System-wide memory free percentage: 74%
+disk free: 16Gi
+===== 2026-12-19 22:09:44 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6478.25M
+System-wide memory free percentage: 75%
+disk free: 16Gi
+===== 2026-12-19 22:10:44 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6478.25M
+System-wide memory free percentage: 75%
+disk free: 16Gi
+===== 2026-12-19 22:11:44 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6478.25M
+System-wide memory free percentage: 75%
+disk free: 16Gi
+===== 2026-12-19 22:12:44 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6478.25M
+System-wide memory free percentage: 75%
+disk free: 16Gi
+===== 2026-12-19 22:13:44 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6478.25M
+System-wide memory free percentage: 75%
+disk free: 16Gi
+===== 2026-12-19 22:14:44 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6434.75M
+System-wide memory free percentage: 74%
+disk free: 17Gi
+===== 2026-12-19 22:15:44 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6434.75M
+System-wide memory free percentage: 75%
+disk free: 17Gi
+===== 2026-12-19 22:16:44 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6402.75M
+System-wide memory free percentage: 75%
+disk free: 17Gi
+===== 2026-12-19 22:17:44 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6402.75M
+System-wide memory free percentage: 75%
+disk free: 17Gi
+===== 2026-12-19 22:18:45 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6402.75M
+System-wide memory free percentage: 75%
+disk free: 17Gi
+===== 2026-12-19 22:19:45 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6370.75M
+System-wide memory free percentage: 75%
+disk free: 17Gi
+===== 2026-12-19 22:20:45 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6370.75M
+System-wide memory free percentage: 75%
+disk free: 17Gi
+===== 2026-12-19 22:21:45 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6370.75M
+System-wide memory free percentage: 75%
+disk free: 17Gi
+===== 2026-12-19 22:22:45 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6370.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 22:23:45 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6370.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 22:24:45 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6338.75M
+System-wide memory free percentage: 75%
+disk free: 17Gi
+===== 2026-12-19 22:25:45 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6338.75M
+System-wide memory free percentage: 75%
+disk free: 17Gi
+===== 2026-12-19 22:26:45 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6338.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 22:27:45 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6306.75M
+System-wide memory free percentage: 75%
+disk free: 17Gi
+===== 2026-12-19 22:28:46 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6306.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 22:29:46 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6306.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 22:30:46 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6306.75M
+System-wide memory free percentage: 75%
+disk free: 17Gi
+===== 2026-12-19 22:31:46 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6306.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 22:32:46 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6306.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 22:33:46 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6306.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 22:34:46 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6274.75M
+System-wide memory free percentage: 75%
+disk free: 17Gi
+===== 2026-12-19 22:35:46 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6274.75M
+System-wide memory free percentage: 75%
+disk free: 17Gi
+===== 2026-12-19 22:36:46 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6274.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 22:37:47 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6274.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 22:38:47 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6274.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 22:39:47 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6210.75M
+System-wide memory free percentage: 75%
+disk free: 17Gi
+===== 2026-12-19 22:40:47 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6210.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 22:41:47 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6210.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 22:42:47 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6210.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 22:43:47 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6210.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 22:44:47 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6210.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 22:45:47 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6114.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 22:46:48 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6082.75M
+System-wide memory free percentage: 75%
+disk free: 17Gi
+===== 2026-12-19 22:47:48 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6082.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 22:48:48 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6018.75M
+System-wide memory free percentage: 75%
+disk free: 17Gi
+===== 2026-12-19 22:49:48 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6018.75M
+System-wide memory free percentage: 75%
+disk free: 17Gi
+===== 2026-12-19 22:50:48 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6018.75M
+System-wide memory free percentage: 75%
+disk free: 17Gi
+===== 2026-12-19 22:51:48 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6018.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 22:52:48 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5986.75M
+System-wide memory free percentage: 75%
+disk free: 17Gi
+===== 2026-12-19 22:53:48 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5986.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 22:54:49 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5986.75M
+System-wide memory free percentage: 75%
+disk free: 17Gi
+===== 2026-12-19 22:55:49 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5986.75M
+System-wide memory free percentage: 75%
+disk free: 17Gi
+===== 2026-12-19 22:56:49 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5986.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 22:57:49 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5986.75M
+System-wide memory free percentage: 75%
+disk free: 17Gi
+===== 2026-12-19 22:58:49 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5986.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 22:59:49 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5986.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 23:00:49 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5954.75M
+System-wide memory free percentage: 75%
+disk free: 17Gi
+===== 2026-12-19 23:01:49 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5954.75M
+System-wide memory free percentage: 75%
+disk free: 17Gi
+===== 2026-12-19 23:02:50 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5954.75M
+System-wide memory free percentage: 75%
+disk free: 17Gi
+===== 2026-12-19 23:03:50 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5954.75M
+System-wide memory free percentage: 75%
+disk free: 17Gi
+===== 2026-12-19 23:04:50 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5954.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 23:05:50 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5954.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 23:06:50 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5954.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 23:07:50 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5954.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 23:08:50 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5954.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 23:09:50 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5954.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 23:10:51 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5954.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 23:11:51 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5954.75M
+System-wide memory free percentage: 77%
+disk free: 17Gi
+===== 2026-12-19 23:12:51 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5954.75M
+System-wide memory free percentage: 77%
+disk free: 17Gi
+===== 2026-12-19 23:13:51 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5954.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 23:14:51 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5954.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 23:15:51 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5954.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 23:16:51 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5954.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 23:17:52 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5922.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 23:18:52 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5890.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 23:19:52 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5890.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 23:20:52 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5858.75M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-19 23:21:52 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5826.75M
+System-wide memory free percentage: 78%
+disk free: 17Gi
+===== 2026-12-19 23:23:18 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 13096.75M
+System-wide memory free percentage: 78%
+disk free: 9.9Gi
+===== 2026-12-19 23:24:19 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 8932.75M
+System-wide memory free percentage: 79%
+disk free: 15Gi
+===== 2026-12-19 23:25:19 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 8548.75M
+System-wide memory free percentage: 79%
+disk free: 15Gi
+===== 2026-12-19 23:26:19 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 8107.50M
+System-wide memory free percentage: 81%
+disk free: 16Gi
+===== 2026-12-19 23:27:19 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 7979.50M
+System-wide memory free percentage: 81%
+disk free: 16Gi
+===== 2026-12-19 23:28:20 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 7883.50M
+System-wide memory free percentage: 81%
+disk free: 16Gi
+===== 2026-12-19 23:29:20 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 7851.50M
+System-wide memory free percentage: 81%
+disk free: 16Gi
+===== 2026-12-19 23:30:21 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 7787.50M
+System-wide memory free percentage: 81%
+disk free: 16Gi
+===== 2026-12-19 23:31:22 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 9905.75M
+System-wide memory free percentage: 83%
+disk free: 14Gi
+===== 2026-12-19 23:32:22 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 9140.75M
+System-wide memory free percentage: 82%
+disk free: 15Gi
+===== 2026-12-19 23:33:22 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 9076.75M
+System-wide memory free percentage: 82%
+disk free: 15Gi
+===== 2026-12-19 23:34:22 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 8948.75M
+System-wide memory free percentage: 81%
+disk free: 15Gi
+===== 2026-12-19 23:35:23 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 8692.25M
+System-wide memory free percentage: 82%
+disk free: 15Gi
+===== 2026-12-19 23:36:23 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 12562.75M
+System-wide memory free percentage: 84%
+disk free: 12Gi
+===== 2026-12-19 23:37:23 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 12466.75M
+System-wide memory free percentage: 83%
+disk free: 12Gi
+===== 2026-12-19 23:38:24 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 12513.50M
+System-wide memory free percentage: 84%
+disk free: 12Gi
+===== 2026-12-19 23:39:25 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 10164.75M
+System-wide memory free percentage: 83%
+disk free: 13Gi
+===== 2026-12-19 23:40:25 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 12491.75M
+System-wide memory free percentage: 84%
+disk free: 12Gi
+===== 2026-12-19 23:41:25 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 12574.50M
+System-wide memory free percentage: 84%
+disk free: 12Gi
+===== 2026-12-19 23:42:30 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 12507.25M
+System-wide memory free percentage: 84%
+disk free: 12Gi
+===== 2026-12-19 23:43:32 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 10525.25M
+System-wide memory free percentage: 83%
+disk free: 13Gi
+===== 2026-12-19 23:44:32 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 12526.00M
+System-wide memory free percentage: 83%
+disk free: 12Gi
+===== 2026-12-19 23:45:32 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 12507.75M
+System-wide memory free percentage: 84%
+disk free: 12Gi
+===== 2026-12-19 23:46:35 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 12559.50M
+System-wide memory free percentage: 85%
+disk free: 12Gi
+===== 2026-12-19 23:47:37 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 10530.25M
+System-wide memory free percentage: 84%
+disk free: 14Gi
+===== 2026-12-19 23:48:37 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 12625.25M
+System-wide memory free percentage: 82%
+disk free: 12Gi
+===== 2026-12-19 23:49:37 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 12500.25M
+System-wide memory free percentage: 83%
+disk free: 12Gi
+===== 2026-12-19 23:50:39 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 12584.50M
+System-wide memory free percentage: 84%
+disk free: 12Gi
+===== 2026-12-19 23:51:40 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 10066.25M
+System-wide memory free percentage: 82%
+disk free: 14Gi
+===== 2026-12-19 23:52:40 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 12607.50M
+System-wide memory free percentage: 83%
+disk free: 12Gi
+===== 2026-12-19 23:53:40 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 12525.50M
+System-wide memory free percentage: 84%
+disk free: 12Gi
+===== 2026-12-19 23:54:45 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 12533.75M
+System-wide memory free percentage: 84%
+disk free: 12Gi
+===== 2026-12-19 23:55:46 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 10593.25M
+System-wide memory free percentage: 84%
+disk free: 13Gi
+===== 2026-12-19 23:56:46 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 12572.00M
+System-wide memory free percentage: 83%
+disk free: 12Gi
+===== 2026-12-19 23:57:46 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 12541.50M
+System-wide memory free percentage: 84%
+disk free: 12Gi
+===== 2026-12-19 23:58:51 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 12548.50M
+System-wide memory free percentage: 85%
+disk free: 12Gi
+===== 2026-12-19 23:59:52 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 10482.25M
+System-wide memory free percentage: 83%
+disk free: 14Gi
+===== 2026-12-20 00:00:52 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 12502.50M
+System-wide memory free percentage: 84%
+disk free: 12Gi
+===== 2026-12-20 00:01:53 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 12494.00M
+System-wide memory free percentage: 84%
+disk free: 12Gi
+===== 2026-12-20 00:02:53 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 12533.00M
+System-wide memory free percentage: 85%
+disk free: 12Gi
+===== 2026-12-20 00:03:53 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 10449.25M
+System-wide memory free percentage: 83%
+disk free: 14Gi
+===== 2026-12-20 00:05:00 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 12533.25M
+System-wide memory free percentage: 83%
+disk free: 12Gi
+===== 2026-12-20 00:06:00 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 12642.25M
+System-wide memory free percentage: 77%
+disk free: 12Gi
+===== 2026-12-20 00:07:00 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 6573.00M
+System-wide memory free percentage: 76%
+disk free: 17Gi
+===== 2026-12-20 00:08:00 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5705.75M
+System-wide memory free percentage: 78%
+disk free: 18Gi
+===== 2026-12-20 00:09:01 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5513.75M
+System-wide memory free percentage: 78%
+disk free: 18Gi
+===== 2026-12-20 00:10:01 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5449.75M
+System-wide memory free percentage: 79%
+disk free: 18Gi
+===== 2026-12-20 00:11:01 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5449.75M
+System-wide memory free percentage: 77%
+disk free: 18Gi
+===== 2026-12-20 00:12:01 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5449.75M
+System-wide memory free percentage: 79%
+disk free: 18Gi
+===== 2026-12-20 00:13:01 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5349.75M
+System-wide memory free percentage: 79%
+disk free: 19Gi
+===== 2026-12-20 00:14:01 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5189.50M
+System-wide memory free percentage: 79%
+disk free: 19Gi
+===== 2026-12-20 00:15:01 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5189.50M
+System-wide memory free percentage: 78%
+disk free: 19Gi
+===== 2026-12-20 00:16:01 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5189.50M
+System-wide memory free percentage: 79%
+disk free: 19Gi
+===== 2026-12-20 00:17:02 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5189.50M
+System-wide memory free percentage: 79%
+disk free: 19Gi
+===== 2026-12-20 00:18:02 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5189.50M
+System-wide memory free percentage: 79%
+disk free: 19Gi
+===== 2026-12-20 00:19:02 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5189.50M
+System-wide memory free percentage: 77%
+disk free: 19Gi
+===== 2026-12-20 00:20:02 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 5061.50M
+System-wide memory free percentage: 79%
+disk free: 19Gi
+===== 2026-12-20 00:21:02 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4997.50M
+System-wide memory free percentage: 80%
+disk free: 19Gi
+===== 2026-12-20 00:22:02 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4997.50M
+System-wide memory free percentage: 78%
+disk free: 19Gi
+===== 2026-12-20 00:23:02 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4997.50M
+System-wide memory free percentage: 78%
+disk free: 19Gi
+===== 2026-12-20 00:24:02 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4997.50M
+System-wide memory free percentage: 80%
+disk free: 19Gi
+===== 2026-12-20 00:25:03 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4997.50M
+System-wide memory free percentage: 80%
+disk free: 19Gi
+===== 2026-12-20 00:26:03 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4997.50M
+System-wide memory free percentage: 79%
+disk free: 19Gi
+===== 2026-12-20 00:27:03 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4933.50M
+System-wide memory free percentage: 80%
+disk free: 19Gi
+===== 2026-12-20 00:28:03 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4901.50M
+System-wide memory free percentage: 80%
+disk free: 19Gi
+===== 2026-12-20 00:29:03 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4901.50M
+System-wide memory free percentage: 80%
+disk free: 19Gi
+===== 2026-12-20 00:30:03 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4869.50M
+System-wide memory free percentage: 80%
+disk free: 19Gi
+===== 2026-12-20 00:31:03 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4869.50M
+System-wide memory free percentage: 80%
+disk free: 19Gi
+===== 2026-12-20 00:32:03 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4869.50M
+System-wide memory free percentage: 80%
+disk free: 19Gi
+===== 2026-12-20 00:33:04 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4837.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 00:34:04 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4837.50M
+System-wide memory free percentage: 80%
+disk free: 19Gi
+===== 2026-12-20 00:35:04 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4837.50M
+System-wide memory free percentage: 80%
+disk free: 19Gi
+===== 2026-12-20 00:36:04 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4837.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 00:37:04 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4837.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 00:38:04 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4837.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 00:39:04 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4837.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 00:40:05 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4837.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 00:41:05 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4837.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 00:42:05 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4805.50M
+System-wide memory free percentage: 80%
+disk free: 19Gi
+===== 2026-12-20 00:43:05 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4805.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 00:44:05 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4805.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 00:45:05 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4773.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 00:46:05 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4773.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 00:47:06 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4773.50M
+System-wide memory free percentage: 80%
+disk free: 19Gi
+===== 2026-12-20 00:48:06 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4773.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 00:49:06 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4773.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 00:50:06 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4773.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 00:51:06 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4773.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 00:52:06 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4773.50M
+System-wide memory free percentage: 80%
+disk free: 19Gi
+===== 2026-12-20 00:53:06 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4773.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 00:54:06 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4773.50M
+System-wide memory free percentage: 79%
+disk free: 19Gi
+===== 2026-12-20 00:55:07 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4773.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 00:56:07 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4773.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 00:57:07 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4773.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 00:58:07 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4773.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 00:59:07 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4773.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:00:07 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4773.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:01:07 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4773.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:02:07 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4773.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:03:08 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4773.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:04:08 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4773.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:05:08 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4773.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:06:08 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4741.50M
+System-wide memory free percentage: 79%
+disk free: 19Gi
+===== 2026-12-20 01:07:08 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4709.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:08:08 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4709.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:09:08 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4709.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:10:09 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4709.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:11:09 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4709.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:12:09 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4709.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:13:09 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4709.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:14:09 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4709.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:15:09 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4709.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:16:09 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4709.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:17:09 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4709.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:18:10 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4709.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:19:10 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4709.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:20:10 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4709.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:21:10 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4709.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:22:10 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4709.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:23:10 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4709.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:24:10 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4709.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:25:10 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4709.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:26:11 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4709.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:27:11 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4677.50M
+System-wide memory free percentage: 73%
+disk free: 19Gi
+===== 2026-12-20 01:28:11 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4677.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 01:29:11 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4677.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 01:30:11 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4677.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 01:31:11 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4677.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:32:11 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4677.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:33:11 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4677.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:34:12 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4677.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:35:12 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4677.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:36:12 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4677.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 01:37:12 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4677.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:38:12 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4677.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:39:12 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4677.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:40:12 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4677.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:41:12 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4677.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:42:12 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4677.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:43:13 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4677.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:44:13 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4677.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:45:13 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4677.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:46:13 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4677.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:47:13 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4677.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:48:13 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:49:13 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 01:50:13 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 01:51:14 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 01:52:14 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 01:53:14 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:54:14 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 01:55:14 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 01:56:14 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 01:57:14 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 01:58:14 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 01:59:15 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 02:00:15 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 79%
+disk free: 19Gi
+===== 2026-12-20 02:01:15 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 02:02:15 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:03:15 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 02:04:15 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 02:05:15 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 02:06:15 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:07:16 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:08:16 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:09:16 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:10:16 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:11:16 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:12:16 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:13:16 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:14:16 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:15:17 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4613.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:16:17 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4581.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 02:17:17 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4581.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:18:17 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4581.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:19:17 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4581.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:20:17 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4581.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:21:17 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4581.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:22:17 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4581.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:23:18 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4581.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:24:18 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4581.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:25:18 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4549.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:26:18 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4549.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:27:19 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4549.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:28:19 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4549.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:29:20 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4549.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:30:20 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4517.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:31:20 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4517.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:32:21 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4517.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:33:21 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4517.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:34:22 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4517.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:35:22 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4517.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:36:23 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4517.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:37:23 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4517.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 02:38:23 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4517.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 02:39:23 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4517.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 02:40:24 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4517.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 02:41:24 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4517.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 02:42:24 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4517.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 02:43:24 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4517.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 02:44:24 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4517.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 02:45:24 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4517.50M
+System-wide memory free percentage: 80%
+disk free: 19Gi
+===== 2026-12-20 02:46:24 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4517.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 02:47:25 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4485.50M
+System-wide memory free percentage: 82%
+disk free: 19Gi
+===== 2026-12-20 02:48:25 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4485.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 02:49:25 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4485.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 02:50:25 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4485.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 02:51:25 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4485.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 02:52:25 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4485.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 02:53:25 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4485.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 02:54:25 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4485.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 02:55:26 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4485.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 02:56:26 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4485.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 02:57:26 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4485.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 02:58:26 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4453.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 02:59:26 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4453.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 03:00:26 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4453.50M
+System-wide memory free percentage: 80%
+disk free: 19Gi
+===== 2026-12-20 03:01:26 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4453.50M
+System-wide memory free percentage: 80%
+disk free: 19Gi
+===== 2026-12-20 03:02:26 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4453.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 03:03:27 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4421.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 03:04:27 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4421.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 03:05:27 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4421.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 03:06:27 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4421.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 03:07:27 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4421.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 03:08:27 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4421.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 03:09:27 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4421.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 03:10:28 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4421.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 03:11:28 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4421.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 03:12:28 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4421.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 03:13:28 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4421.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 03:14:28 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4421.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 03:15:28 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4421.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi
+===== 2026-12-20 03:16:28 =====
+pressure level raw: 1 (expected 1=normal 2=warn 4=critical; confirm in Activity Monitor)
+swap used: 4421.50M
+System-wide memory free percentage: 81%
+disk free: 19Gi

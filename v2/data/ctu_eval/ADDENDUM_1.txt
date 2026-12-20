@@ -1,0 +1,12 @@
+Addendum 1 to the CTU protocol - written 2026-12-13, BEFORE any CTU score was computed.
+1. The Clopper-Pearson interval is a query-level binomial interval that assumes independent queries. The 3,889 queries
+   come from only 2 hosts and are correlated; the interval is NOT an estimate of uncertainty across users or networks.
+2. A PASS means only: "the frozen condition-C models met the pre-registered pooled query-level FPR criterion on these
+   two CTU captures across all five seeds." The five seeds are not independent external networks. It does not show
+   that weakness B is solved for unseen benign networks in general.
+3. Exact Clopper-Pearson 95% upper bounds with 0 alarms: CTU-4 (n=3,029) 0.122%; CTU-6 (n=860) 0.429%; pooled
+   (n=3,889) 0.095%. Rule-of-three values (3/n: 0.099%, 0.349%, 0.077%) are approximations and are not reported as exact.
+4. Independence wording: checks show no exact pcap duplicate among the 155 training captures, no temporal overlap, and
+   two separately documented captures from different users and networks. This supports an external test; it does not
+   prove statistical independence of queries or generalisation across a population of networks.
+5. Attempt 0 (logs/ctu_eval_attempt0_protocol_missing.log) stopped at the protocol check before any CTU data was scored.

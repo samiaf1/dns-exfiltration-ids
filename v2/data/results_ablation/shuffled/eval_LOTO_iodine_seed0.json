@@ -1,0 +1,172 @@
+{
+  "scheme": "LOTO",
+  "fold": "iodine",
+  "seed": 0,
+  "valid_metrics": "attack recall only (+ separately reported benign controls)",
+  "threshold_note": "calibrated on validation benign of every training-side source",
+  "train_rows": {
+    "benign": 2699852,
+    "attack": 733480
+  },
+  "threshold_basis_val_benign_rows": {
+    "top1m": 90000,
+    "campus": 3635630
+  },
+  "thresholds": {
+    "fixed_0.5": 0.5,
+    "pooled_1pct": 0.522067225249855,
+    "worst_1pct": 0.5224664671306821,
+    "worst_0.1pct": 0.5598412843639168
+  },
+  "val_attack_recall": {
+    "fixed_0.5": 0.3439,
+    "pooled_1pct": 0.0293,
+    "worst_1pct": 0.0288,
+    "worst_0.1pct": 0.0078
+  },
+  "heldout_attack": {
+    "rows": 130248,
+    "recall": {
+      "fixed_0.5": 0.2693,
+      "pooled_1pct": 0.0801,
+      "worst_1pct": 0.0793,
+      "worst_0.1pct": 0.0057
+    },
+    "per_tool_recall": {
+      "iodine": {
+        "fixed_0.5": 0.2693,
+        "pooled_1pct": 0.0801,
+        "worst_1pct": 0.0793,
+        "worst_0.1pct": 0.0057
+      }
+    }
+  },
+  "campus_benign_heldout_hosts": {
+    "rows": 7189019,
+    "fixed_0.5": {
+      "fpr": 0.511348,
+      "alarms": 3676089,
+      "ties_at_threshold": 0,
+      "hosts": 3462,
+      "hosts_alarmed": 3371,
+      "alarms_per_alarmed_host_median": 564.0,
+      "alarms_per_alarmed_host_p95": 3491.0
+    },
+    "pooled_1pct": {
+      "fpr": 0.010756,
+      "alarms": 77324,
+      "ties_at_threshold": 0,
+      "hosts": 3462,
+      "hosts_alarmed": 2494,
+      "alarms_per_alarmed_host_median": 9.0,
+      "alarms_per_alarmed_host_p95": 111.39999999999964
+    },
+    "worst_1pct": {
+      "fpr": 0.010475,
+      "alarms": 75303,
+      "ties_at_threshold": 60,
+      "hosts": 3462,
+      "hosts_alarmed": 2474,
+      "alarms_per_alarmed_host_median": 9.0,
+      "alarms_per_alarmed_host_p95": 109.34999999999991
+    },
+    "worst_0.1pct": {
+      "fpr": 0.001128,
+      "alarms": 8109,
+      "ties_at_threshold": 413,
+      "hosts": 3462,
+      "hosts_alarmed": 785,
+      "alarms_per_alarmed_host_median": 2.0,
+      "alarms_per_alarmed_host_p95": 37.0
+    }
+  },
+  "top1m_benign_all": {
+    "rows": 210000,
+    "fixed_0.5": {
+      "fpr": 0.922067,
+      "alarms": 193634,
+      "ties_at_threshold": 0
+    },
+    "pooled_1pct": {
+      "fpr": 0.0004,
+      "alarms": 84,
+      "ties_at_threshold": 0
+    },
+    "worst_1pct": {
+      "fpr": 0.00039,
+      "alarms": 82,
+      "ties_at_threshold": 0
+    },
+    "worst_0.1pct": {
+      "fpr": 3.3e-05,
+      "alarms": 7,
+      "ties_at_threshold": 0
+    }
+  },
+  "top1m_benign_clean (domain never in top-1M training)": {
+    "rows": 199919,
+    "fixed_0.5": {
+      "fpr": 0.936894,
+      "alarms": 187303,
+      "ties_at_threshold": 0
+    },
+    "pooled_1pct": {
+      "fpr": 5e-05,
+      "alarms": 10,
+      "ties_at_threshold": 0
+    },
+    "worst_1pct": {
+      "fpr": 5e-05,
+      "alarms": 10,
+      "ties_at_threshold": 0
+    },
+    "worst_0.1pct": {
+      "fpr": 0.0,
+      "alarms": 0,
+      "ties_at_threshold": 0
+    }
+  },
+  "top_features_by_gain_share": {
+    "hist_mean_entropy": 0.11,
+    "vowel_consonant_ratio": 0.092,
+    "sub_entropy": 0.088,
+    "win_queries": 0.084,
+    "win_unique_ratio": 0.076,
+    "b32_ratio": 0.064,
+    "hex_ratio": 0.061,
+    "digit_ratio": 0.058
+  },
+  "variant": "shuffled",
+  "features": [
+    "name_len",
+    "sub_len",
+    "n_labels",
+    "max_label",
+    "mean_label",
+    "std_label",
+    "frac_long_labels",
+    "sub_entropy",
+    "digit_ratio",
+    "hex_ratio",
+    "pure_hex",
+    "b32_ratio",
+    "upper_ratio",
+    "nonascii_ratio",
+    "vowel_consonant_ratio",
+    "max_alpha_run",
+    "max_consonant_run",
+    "max_digit_run",
+    "max_same_run",
+    "win_queries",
+    "win_unique_subs",
+    "win_unique_ratio",
+    "hist_mean_entropy",
+    "hist_mean_sub_len",
+    "hist_max_sub_len",
+    "hist_unique_ratio"
+  ],
+  "shuffled_training_labels": true,
+  "run_id": "e4de80accadf2d87",
+  "ablation_id": "9a2682505d9bd1c9",
+  "seconds": 128
+}

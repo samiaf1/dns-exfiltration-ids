@@ -1,0 +1,41 @@
+{
+  "file": "File03_Do53_Benign.pcapng",
+  "pcap_sha256": "d932202eadc78554569e7187efa23be1e1bab5642ba0c8328ab79f447dfd9eed",
+  "rows": 2201176,
+  "features": [
+    "name_len",
+    "sub_len",
+    "n_labels",
+    "max_label",
+    "mean_label",
+    "std_label",
+    "frac_long_labels",
+    "sub_entropy",
+    "digit_ratio",
+    "hex_ratio",
+    "pure_hex",
+    "b32_ratio",
+    "upper_ratio",
+    "nonascii_ratio",
+    "vowel_consonant_ratio",
+    "max_alpha_run",
+    "max_consonant_run",
+    "max_digit_run",
+    "max_same_run",
+    "win_queries",
+    "win_unique_subs",
+    "win_unique_ratio",
+    "hist_mean_entropy",
+    "hist_mean_sub_len",
+    "hist_max_sub_len",
+    "hist_unique_ratio"
+  ],
+  "dtype": "float64",
+  "feature_sha256": "f67d3669a58de8a1e4144744d73e70d5bf2f875fb5772dedc64da276c968bf68",
+  "skipped": {
+    "non-DNS payload on port 53": 4
+  },
+  "seconds": 403,
+  "peak_ram_gb": 7.35,
+  "protocol_sha256": "1ad1e00ac7713a8c5b264de25b4caca97fb8af6aa6871678c0fe36ad036fcfd8"
+}

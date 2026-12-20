@@ -1,0 +1,165 @@
+{
+  "scheme": "LOTO",
+  "fold": "dns2tcp",
+  "seed": 2,
+  "valid_metrics": "attack recall only (+ separately reported benign controls)",
+  "threshold_note": "calibrated on validation benign of every training-side source",
+  "train_rows": {
+    "benign": 2717821,
+    "attack": 760395
+  },
+  "threshold_basis_val_benign_rows": {
+    "top1m": 90000,
+    "campus": 3696233
+  },
+  "thresholds": {
+    "fixed_0.5": 0.5,
+    "pooled_1pct": 1.0,
+    "worst_1pct": 1.0,
+    "worst_0.1pct": 1.0
+  },
+  "val_attack_recall": {
+    "fixed_0.5": 0.994,
+    "pooled_1pct": 0.0,
+    "worst_1pct": 0.0,
+    "worst_0.1pct": 0.0
+  },
+  "heldout_attack": {
+    "rows": 96602,
+    "recall": {
+      "fixed_0.5": 0.4329,
+      "pooled_1pct": 0.0,
+      "worst_1pct": 0.0,
+      "worst_0.1pct": 0.0
+    },
+    "per_tool_recall": {
+      "dns2tcp": {
+        "fixed_0.5": 0.4329,
+        "pooled_1pct": 0.0,
+        "worst_1pct": 0.0,
+        "worst_0.1pct": 0.0
+      }
+    }
+  },
+  "campus_benign_heldout_hosts": {
+    "rows": 7300056,
+    "fixed_0.5": {
+      "fpr": 0.011959,
+      "alarms": 87303,
+      "ties_at_threshold": 0,
+      "hosts": 3462,
+      "hosts_alarmed": 2358,
+      "alarms_per_alarmed_host_median": 10.0,
+      "alarms_per_alarmed_host_p95": 118.15000000000009
+    },
+    "pooled_1pct": {
+      "fpr": 0.0,
+      "alarms": 0,
+      "ties_at_threshold": 83938,
+      "hosts": 3462,
+      "hosts_alarmed": 0,
+      "alarms_per_alarmed_host_median": 0.0,
+      "alarms_per_alarmed_host_p95": 0.0
+    },
+    "worst_1pct": {
+      "fpr": 0.0,
+      "alarms": 0,
+      "ties_at_threshold": 83938,
+      "hosts": 3462,
+      "hosts_alarmed": 0,
+      "alarms_per_alarmed_host_median": 0.0,
+      "alarms_per_alarmed_host_p95": 0.0
+    },
+    "worst_0.1pct": {
+      "fpr": 0.0,
+      "alarms": 0,
+      "ties_at_threshold": 83938,
+      "hosts": 3462,
+      "hosts_alarmed": 0,
+      "alarms_per_alarmed_host_median": 0.0,
+      "alarms_per_alarmed_host_p95": 0.0
+    }
+  },
+  "top1m_benign_all": {
+    "rows": 196247,
+    "fixed_0.5": {
+      "fpr": 0.000571,
+      "alarms": 112,
+      "ties_at_threshold": 0
+    },
+    "pooled_1pct": {
+      "fpr": 0.0,
+      "alarms": 0,
+      "ties_at_threshold": 109
+    },
+    "worst_1pct": {
+      "fpr": 0.0,
+      "alarms": 0,
+      "ties_at_threshold": 109
+    },
+    "worst_0.1pct": {
+      "fpr": 0.0,
+      "alarms": 0,
+      "ties_at_threshold": 109
+    }
+  },
+  "top1m_benign_clean (domain never in top-1M training)": {
+    "rows": 186817,
+    "fixed_0.5": {
+      "fpr": 0.000219,
+      "alarms": 41,
+      "ties_at_threshold": 0
+    },
+    "pooled_1pct": {
+      "fpr": 0.0,
+      "alarms": 0,
+      "ties_at_threshold": 40
+    },
+    "worst_1pct": {
+      "fpr": 0.0,
+      "alarms": 0,
+      "ties_at_threshold": 40
+    },
+    "worst_0.1pct": {
+      "fpr": 0.0,
+      "alarms": 0,
+      "ties_at_threshold": 40
+    }
+  },
+  "top_features_by_gain_share": {
+    "b32_ratio": 0.598,
+    "max_consonant_run": 0.111,
+    "sub_entropy": 0.068,
+    "hex_ratio": 0.067,
+    "vowel_consonant_ratio": 0.042,
+    "digit_ratio": 0.027,
+    "max_alpha_run": 0.023,
+    "max_digit_run": 0.018
+  },
+  "variant": "lexical",
+  "features": [
+    "name_len",
+    "sub_len",
+    "n_labels",
+    "max_label",
+    "mean_label",
+    "std_label",
+    "frac_long_labels",
+    "sub_entropy",
+    "digit_ratio",
+    "hex_ratio",
+    "pure_hex",
+    "b32_ratio",
+    "upper_ratio",
+    "nonascii_ratio",
+    "vowel_consonant_ratio",
+    "max_alpha_run",
+    "max_consonant_run",
+    "max_digit_run",
+    "max_same_run"
+  ],
+  "shuffled_training_labels": false,
+  "run_id": "e4de80accadf2d87",
+  "ablation_id": "9a2682505d9bd1c9",
+  "seconds": 142
+}

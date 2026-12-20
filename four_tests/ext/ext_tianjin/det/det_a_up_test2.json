@@ -1,0 +1,315 @@
+{
+  "pcap": "four_tests/ext/ext_tianjin/det/det_a_up.pcap",
+  "seed": 0,
+  "tool_rule": null,
+  "queries": 38365,
+  "skipped": {},
+  "results": [
+    {
+      "model": "LOLO_lab_chen",
+      "queries": 38365,
+      "thresholds": {
+        "worst_0.1pct": 1.345586020311487e-06,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 0,
+        "alert_rate": 0.0,
+        "seconds_to_first_alert": null,
+        "keys_alerted": 0,
+        "top_alerted_domains": {}
+      },
+      "fixed_0.5": {
+        "alerts": 0,
+        "alert_rate": 0.0,
+        "seconds_to_first_alert": null,
+        "keys_alerted": 0,
+        "top_alerted_domains": {}
+      }
+    },
+    {
+      "model": "LOLO_lab_daumel",
+      "queries": 38365,
+      "thresholds": {
+        "worst_0.1pct": 0.0022449349231482064,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 37775,
+        "alert_rate": 0.9846,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "det-a.com": 37775
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 37708,
+        "alert_rate": 0.9829,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "det-a.com": 37708
+        }
+      }
+    },
+    {
+      "model": "LOLO_lab_gao",
+      "queries": 38365,
+      "thresholds": {
+        "worst_0.1pct": 0.0022398340436484156,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 37817,
+        "alert_rate": 0.9857,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "det-a.com": 37817
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 37666,
+        "alert_rate": 0.9818,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "det-a.com": 37666
+        }
+      }
+    },
+    {
+      "model": "LOLO_lab_singh",
+      "queries": 38365,
+      "thresholds": {
+        "worst_0.1pct": 5.761260421639106e-06,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 38365,
+        "alert_rate": 1.0,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "det-a.com": 38365
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 38311,
+        "alert_rate": 0.9986,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "det-a.com": 38311
+        }
+      }
+    },
+    {
+      "model": "LOTO_cobaltstrike",
+      "queries": 38365,
+      "thresholds": {
+        "worst_0.1pct": 4.361296205122473e-06,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 38365,
+        "alert_rate": 1.0,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "det-a.com": 38365
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 37680,
+        "alert_rate": 0.9821,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "det-a.com": 37680
+        }
+      }
+    },
+    {
+      "model": "LOTO_dns2tcp",
+      "queries": 38365,
+      "thresholds": {
+        "worst_0.1pct": 0.002032406669644192,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 37757,
+        "alert_rate": 0.9842,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "det-a.com": 37757
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 37077,
+        "alert_rate": 0.9664,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "det-a.com": 37077
+        }
+      }
+    },
+    {
+      "model": "LOTO_dnscat2",
+      "queries": 38365,
+      "thresholds": {
+        "worst_0.1pct": 0.0022141848197537606,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 4020,
+        "alert_rate": 0.1048,
+        "seconds_to_first_alert": 3950.9,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "det-a.com": 4020
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 0,
+        "alert_rate": 0.0,
+        "seconds_to_first_alert": null,
+        "keys_alerted": 0,
+        "top_alerted_domains": {}
+      }
+    },
+    {
+      "model": "LOTO_dnsexfiltrator",
+      "queries": 38365,
+      "thresholds": {
+        "worst_0.1pct": 0.0022449349231482064,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 37775,
+        "alert_rate": 0.9846,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "det-a.com": 37775
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 37708,
+        "alert_rate": 0.9829,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "det-a.com": 37708
+        }
+      }
+    },
+    {
+      "model": "LOTO_dnspot",
+      "queries": 38365,
+      "thresholds": {
+        "worst_0.1pct": 0.0018925809764959065,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 37768,
+        "alert_rate": 0.9844,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "det-a.com": 37768
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 37665,
+        "alert_rate": 0.9818,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "det-a.com": 37665
+        }
+      }
+    },
+    {
+      "model": "LOTO_iodine",
+      "queries": 38365,
+      "thresholds": {
+        "worst_0.1pct": 0.00210710786870828,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 3755,
+        "alert_rate": 0.0979,
+        "seconds_to_first_alert": 3962.4,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "det-a.com": 3755
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 6,
+        "alert_rate": 0.0002,
+        "seconds_to_first_alert": 631085.1,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "det-a.com": 6
+        }
+      }
+    },
+    {
+      "model": "LOTO_ozymandns",
+      "queries": 38365,
+      "thresholds": {
+        "worst_0.1pct": 0.001987141505263235,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 38019,
+        "alert_rate": 0.991,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "det-a.com": 38019
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 37701,
+        "alert_rate": 0.9827,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "det-a.com": 37701
+        }
+      }
+    },
+    {
+      "model": "LOTO_tcp_over_dns",
+      "queries": 38365,
+      "thresholds": {
+        "worst_0.1pct": 0.0022984207257496438,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 37770,
+        "alert_rate": 0.9845,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "det-a.com": 37770
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 37504,
+        "alert_rate": 0.9776,
+        "seconds_to_first_alert": 0.0,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "det-a.com": 37504
+        }
+      }
+    }
+  ]
+}

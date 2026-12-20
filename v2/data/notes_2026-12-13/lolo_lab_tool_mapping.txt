@@ -1,0 +1,4 @@
+chen    held-out rows 626909 | tools ['cobaltstrike', 'dns2tcp', 'dnscat2', 'iodine', 'ozymandns']
+daumel  held-out rows 186700 | tools ['dnsexfiltrator']
+gao     held-out rows 233498 | tools ['dnspot', 'tcp_over_dns']
+singh   held-out rows 0 | tools []

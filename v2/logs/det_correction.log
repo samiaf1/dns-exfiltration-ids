@@ -1,0 +1,50 @@
+verified: fp_ablation source fingerprint + LEN8 ['hist_mean_sub_len', 'hist_max_sub_len', 'sub_len', 'max_label', 'mean_label', 'max_alpha_run', 'n_labels', 'name_len']; cache = features of det_a_up.pcap; official DET re-extracted (38,365 rows; names/IPs/types identical); features that differ: ['win_queries', 'win_unique_subs', 'win_unique_ratio']
+seed 0 done
+seed 1 done
+seed 2 done
+seed 3 done
+seed 4 done
+
+rows 180 | old values matched saved: 72 | never previously saved: 108  (protocol: 180 / 72 / 108)
+
+=== DET recall %, worst_0.1pct: old (corrupt input) -> corrected, mean [min-max] over 5 seeds ===
+  frozen60          LOLO_lab_chen                 11.24 [  0.00- 56.19]  ->   99.91 [ 99.89- 99.94]
+  frozen60          LOLO_lab_daumel               98.58 [ 98.38- 98.80]  ->   99.61 [ 99.61- 99.61]
+  frozen60          LOLO_lab_gao                  98.62 [ 98.53- 98.81]  ->   99.61 [ 99.61- 99.61]
+  frozen60          LOLO_lab_singh                99.96 [ 99.78-100.00]  ->  100.00 [100.00-100.00]
+  frozen60          LOTO_cobaltstrike             99.98 [ 99.92-100.00]  ->  100.00 [100.00-100.00]
+  frozen60          LOTO_dns2tcp                  98.56 [ 98.42- 98.75]  ->   99.61 [ 99.61- 99.61]
+  frozen60          LOTO_dnscat2                  66.73 [ 10.48- 95.00]  ->   99.60 [ 99.56- 99.61]
+  frozen60          LOTO_dnsexfiltrator           98.58 [ 98.38- 98.80]  ->   99.61 [ 99.61- 99.61]
+  frozen60          LOTO_dnspot                   98.55 [ 98.44- 98.74]  ->   99.61 [ 99.61- 99.61]
+  frozen60          LOTO_iodine                    3.84 [  0.36-  9.79]  ->   99.93 [ 99.91- 99.99]
+  frozen60          LOTO_ozymandns                98.99 [ 98.91- 99.10]  ->   99.61 [ 99.61- 99.61]
+  frozen60          LOTO_tcp_over_dns             98.52 [ 98.45- 98.61]  ->   99.61 [ 99.61- 99.61]
+  singh_plus_campus A_original                    99.96 [ 99.78-100.00]  ->  100.00 [100.00-100.00]
+  singh_plus_campus B_calibration_only            20.18 [  0.00- 98.23]  ->   79.66 [  0.00- 99.61]
+  singh_plus_campus C_training_plus_calibration   98.76 [ 98.58- 99.12]  ->   99.61 [ 99.61- 99.61]
+  fp_ablation       Baseline                      11.24 [  0.00- 56.19]  ->   99.91 [ 99.89- 99.94]
+  fp_ablation       no_hmsl                        0.00 [  0.00-  0.00]  ->   99.91 [ 99.89- 99.92]
+  fp_ablation       no_len8                        0.03 [  0.02-  0.04]  ->   99.78 [ 99.70- 99.86]
+
+=== DET recall %, worst_1pct: old (corrupt input) -> corrected, mean [min-max] over 5 seeds ===
+  frozen60          LOLO_lab_chen                 39.54 [  0.02-100.00]  ->   99.94 [ 99.89-100.00]
+  frozen60          LOLO_lab_daumel              100.00 [100.00-100.00]  ->  100.00 [100.00-100.00]
+  frozen60          LOLO_lab_gao                 100.00 [100.00-100.00]  ->  100.00 [100.00-100.00]
+  frozen60          LOLO_lab_singh               100.00 [100.00-100.00]  ->  100.00 [100.00-100.00]
+  frozen60          LOTO_cobaltstrike            100.00 [100.00-100.00]  ->  100.00 [100.00-100.00]
+  frozen60          LOTO_dns2tcp                 100.00 [100.00-100.00]  ->  100.00 [100.00-100.00]
+  frozen60          LOTO_dnscat2                 100.00 [100.00-100.00]  ->  100.00 [100.00-100.00]
+  frozen60          LOTO_dnsexfiltrator          100.00 [100.00-100.00]  ->  100.00 [100.00-100.00]
+  frozen60          LOTO_dnspot                  100.00 [100.00-100.00]  ->  100.00 [100.00-100.00]
+  frozen60          LOTO_iodine                  100.00 [100.00-100.00]  ->  100.00 [100.00-100.00]
+  frozen60          LOTO_ozymandns               100.00 [100.00-100.00]  ->  100.00 [100.00-100.00]
+  frozen60          LOTO_tcp_over_dns            100.00 [100.00-100.00]  ->  100.00 [100.00-100.00]
+  singh_plus_campus A_original                   100.00 [100.00-100.00]  ->  100.00 [100.00-100.00]
+  singh_plus_campus B_calibration_only            94.29 [ 83.08- 99.61]  ->   99.63 [ 99.61- 99.72]
+  singh_plus_campus C_training_plus_calibration  100.00 [100.00-100.00]  ->  100.00 [100.00-100.00]
+  fp_ablation       Baseline                      39.54 [  0.02-100.00]  ->   99.94 [ 99.89-100.00]
+  fp_ablation       no_hmsl                       38.69 [  0.02- 96.71]  ->   99.94 [ 99.89-100.00]
+  fp_ablation       no_len8                        0.43 [  0.05-  0.61]  ->   99.87 [ 99.84- 99.93]
+
+saved /Users/kamal/dns-exfiltration-ids/v2/data/det_correction/det_correction.csv and audit.json (audit.json written last = complete set)

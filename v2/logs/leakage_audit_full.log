@@ -1,0 +1,157 @@
+===== section 0 =====
+[PASS] 0 capture_id == inventory md5 (both 32-hex), same file path, feature file present: bad format 0, not in inventory 0, no feature file 0, path mismatch 0   [coverage: all 154 captures]   (capture_provenance.csv / inventory.csv)
+[PASS] 0 original pcap reachable for every capture (needed by the causality checks): missing pcaps: 0   [coverage: all 154 captures]   (inventory.csv path)
+
+===== section A =====
+[PASS] A held-out labs/tools/captures never in train or val (all folds, all seeds): 60 fold-seeds checked   [coverage: all 60 fold x seed manifests, every capture]   (splits.py:213)
+[PASS] A provenance consistent (each tool one group + one lab; dnsexfiltrator variants share a group): tools=11, dnsexfiltrator groups=['dnsexfiltrator']   [coverage: all 11 tools]   (data/provenance_groups.csv)
+[PASS] A no attack source host shared by two tool groups within a lab: 16 attack (lab, host) keys   [coverage: every attack capture's source hosts]   (splits.py:189)
+
+===== section B =====
+[FAIL] B byte-identical pcaps (md5) among used captures: 1 duplicates in use; 1 duplicate file(s) excluded at build: malicious/dnscat2/dnscat_cname_up.pcapng   [coverage: all 154 captures]   (inventory.csv duplicate_of)
+[PASS] B content duplicates: two captures with the same multiset of query names (renamed copies): 98 attack/top-1M captures compared   [coverage: all 98 attack + top-1M captures]
+[PASS] B identical observations (ts, src, qname) in two different captures: 0 shared observation-pairs in 0 capture pairs (all owners per observation); crossing train/test in any fold/seed: 0   [coverage: all 98 attack + top-1M captures, all folds x seeds; campus not included here (host split keeps every host in one partition)]
+[PASS] B campus hourly files overlapping in time (same packet could sit in two files): 0 overlapping file pairs (all pairs, nested included) of 56 files; host split keeps a host in ONE partition anyway   [coverage: all 56 campus files]   (inventory.csv first_ts/last_ts)
+
+===== section C =====
+[WARN] C top-1M: registered domains in both train and test files: seed 0: 2,926 shared domains / 2,926 (src, domain) pairs of 190,321 test domains; seed 1: 2,814 shared domains / 2,814 (src, domain) pairs of 192,026 test domains; seed 2: 2,784 shared domains / 2,784 (src, domain) pairs of 177,915 test domains; seed 3: 2,884 shared domains / 2,884 (src, domain) pairs of 190,225 test domains; seed 4: 2,870 shared domains / 2,870 (src, domain) pairs of 190,078 test domains; examples: ['0024ad98dd.com', '003store.com', '0calc.com']   [coverage: all 5 seeds, all 68 top-1M files]   (splits.py top_cross)
+[INFO] C clean subset definition: intended: drop every top-1M TEST row whose registered domain occurs ANYWHERE in top-1M training (any source host). Verified on the rows actually selected in the executed fold of section F   [coverage: definition; execution check in section F]   (train_eval.py:91)
+
+===== section D =====
+   causality checked [1/99] a0247671: rows 15,000, identical=True
+   causality checked [2/99] 6c5f6087: rows 15,000, identical=True
+   causality checked [3/99] a8809393: rows 15,000, identical=True
+   causality checked [4/99] 70b144e9: rows 15,000, identical=True
+   causality checked [5/99] 814c0d10: rows 15,000, identical=True
+   causality checked [6/99] dc41761c: rows 15,000, identical=True
+   causality checked [7/99] 67eac23d: rows 15,000, identical=True
+   causality checked [8/99] 84df7e1a: rows 15,000, identical=True
+   causality checked [9/99] 63f1e74a: rows 15,000, identical=True
+   causality checked [10/99] 8b579a42: rows 15,000, identical=True
+   causality checked [11/99] 253af349: rows 15,000, identical=True
+   causality checked [12/99] e9aac0df: rows 15,000, identical=True
+   causality checked [13/99] 7a6a38f6: rows 15,000, identical=True
+   causality checked [14/99] 90d4a922: rows 15,000, identical=True
+   causality checked [15/99] bc23e3fd: rows 15,000, identical=True
+   causality checked [16/99] 575e6888: rows 15,000, identical=True
+   causality checked [17/99] efa5abde: rows 15,000, identical=True
+   causality checked [18/99] 9fbed5c3: rows 15,000, identical=True
+   causality checked [19/99] 5144fbae: rows 15,000, identical=True
+   causality checked [20/99] 61114537: rows 15,000, identical=True
+   causality checked [21/99] 022f176d: rows 15,000, identical=True
+   causality checked [22/99] 44918b77: rows 15,000, identical=True
+   causality checked [23/99] 3ef30e49: rows 15,000, identical=True
+   causality checked [24/99] 9bd6425a: rows 15,000, identical=True
+   causality checked [25/99] c2791a5b: rows 15,000, identical=True
+   causality checked [26/99] f58d69e4: rows 15,000, identical=True
+   causality checked [27/99] 429b84bf: rows 15,000, identical=True
+   causality checked [28/99] cdc85f35: rows 15,000, identical=True
+   causality checked [29/99] bd9a7365: rows 15,000, identical=True
+   causality checked [30/99] d752051b: rows 15,000, identical=True
+   causality checked [31/99] 203f8847: rows 15,000, identical=True
+   causality checked [32/99] 1c0769e1: rows 15,000, identical=True
+   causality checked [33/99] b5d7be8c: rows 15,000, identical=True
+   causality checked [34/99] 53e8a65f: rows 15,000, identical=True
+   causality checked [35/99] 5fd88642: rows 15,000, identical=True
+   causality checked [36/99] 809d1b83: rows 15,000, identical=True
+   causality checked [37/99] 5d930e81: rows 15,000, identical=True
+   causality checked [38/99] 798a2d46: rows 15,000, identical=True
+   causality checked [39/99] a9814100: rows 15,000, identical=True
+   causality checked [40/99] d82bdbb8: rows 15,000, identical=True
+   causality checked [41/99] 5d641623: rows 15,000, identical=True
+   causality checked [42/99] d0f908c4: rows 15,000, identical=True
+   causality checked [43/99] cf068bcf: rows 15,000, identical=True
+   causality checked [44/99] 7382e8de: rows 15,000, identical=True
+   causality checked [45/99] f99c3078: rows 15,000, identical=True
+   causality checked [46/99] 5688fec8: rows 15,000, identical=True
+   causality checked [47/99] 7cefd7d1: rows 15,000, identical=True
+   causality checked [48/99] 54a9c8f1: rows 15,000, identical=True
+   causality checked [49/99] c7e478be: rows 15,000, identical=True
+   causality checked [50/99] 2bc93f61: rows 15,000, identical=True
+   causality checked [51/99] 1c235113: rows 15,000, identical=True
+   causality checked [52/99] bf812c03: rows 15,000, identical=True
+   causality checked [53/99] c3bdaa24: rows 15,000, identical=True
+   causality checked [54/99] 0dcd6e83: rows 15,000, identical=True
+   causality checked [55/99] a57b2e94: rows 15,000, identical=True
+   causality checked [56/99] 7e1bfd35: rows 15,000, identical=True
+   causality checked [57/99] 3fe31695: rows 15,000, identical=True
+   causality checked [58/99] d2cc968f: rows 15,000, identical=True
+   causality checked [59/99] 868ca1eb: rows 15,000, identical=True
+   causality checked [60/99] d6de2874: rows 15,000, identical=True
+   causality checked [61/99] 39c9b7d6: rows 15,000, identical=True
+   causality checked [62/99] 44066e55: rows 15,000, identical=True
+   causality checked [63/99] 6e08d343: rows 15,000, identical=True
+   causality checked [64/99] e4f06ce9: rows 15,000, identical=True
+   causality checked [65/99] e18f1063: rows 15,000, identical=True
+   causality checked [66/99] 5eb45590: rows 15,000, identical=True
+   causality checked [67/99] 54f94dfd: rows 15,000, identical=True
+   causality checked [68/99] fd6399f6: rows 1,247, identical=True
+   causality checked [69/99] 577cdd46: rows 25,040, identical=True
+   causality checked [70/99] 11cc95ae: rows 50,009, identical=True
+   causality checked [71/99] d422f040: rows 25,001, identical=True
+   causality checked [72/99] d9663242: rows 25,003, identical=True
+   causality checked [73/99] 5165fbf1: rows 25,000, identical=True
+   causality checked [74/99] b2e5f53e: rows 25,001, identical=True
+   causality checked [75/99] 84deca75: rows 25,003, identical=True
+   causality checked [76/99] 609063eb: rows 25,002, identical=True
+   causality checked [77/99] 0e82bd22: rows 25,021, identical=True
+   causality checked [78/99] 9f5a9f58: rows 25,003, identical=True
+   causality checked [79/99] 82156b9f: rows 5,211, identical=True
+   causality checked [80/99] 65109842: rows 24,997, identical=True
+   causality checked [81/99] 1cec8e3c: rows 25,003, identical=True
+   causality checked [82/99] 9c1667fe: rows 25,013, identical=True
+   causality checked [83/99] 00879a37: rows 111,717, identical=True
+   causality checked [84/99] e163e7d9: rows 133,839, identical=True
+   causality checked [85/99] 787b0eaf: rows 72,972, identical=True
+   causality checked [86/99] d2d6e73e: rows 74,983, identical=True
+   causality checked [87/99] 36d86e11: rows 26,687, identical=True
+   causality checked [88/99] 99510775: rows 22,996, identical=True
+   causality checked [89/99] 7d5a7396: rows 25,018, identical=True
+   causality checked [90/99] be0eab40: rows 23,574, identical=True
+   causality checked [91/99] 2f30cb79: rows 25,014, identical=True
+   causality checked [92/99] b4bd14ec: rows 25,000, identical=True
+   causality checked [93/99] e7769854: rows 25,000, identical=True
+   causality checked [94/99] cb89098a: rows 25,000, identical=True
+   causality checked [95/99] 5c340fd5: rows 25,000, identical=True
+   causality checked [96/99] 2f9c82bd: rows 25,000, identical=True
+   causality checked [97/99] 97f4c860: rows 25,000, identical=True
+   causality checked [98/99] a8c4bee8: rows 25,000, identical=True
+   causality checked [99/99] 96df4c55: rows 600,687, identical=True
+[PASS] D future packets cannot change earlier features (packets <= median ts vs all packets, same reader, exact timestamps): row mismatches: none | packet-count mismatches: none   [coverage: ALL 98 attack + top-1M captures (exhaustive) + 1 campus file (smallest; representative of 56); tested 99]   (features.py:188)
+[PASS] D stored feature files == current extractor (row order, ts, src, qname and all 26 features): mismatch: none (qname compared raw or with the documented control-character escaping)   [coverage: ALL 98 attack + top-1M captures (exhaustive) + 1 campus file (smallest; representative of 56); tested 99]   (features.py:209)
+[PASS] D state starts fresh per (src, domain) and per capture file: first query of every key has win_queries == 1 and hist_unique_ratio == 1; bad: none   [coverage: ALL 98 attack + top-1M captures (exhaustive) + 1 campus file (smallest; representative of 56); tested 99]   (features.py:234)
+[PASS] D attack train/val temporal cutoff respected (executed with fold_loader.route): 1500 (capture, fold, seed) routings: counts == manifest and train max ts < cutoff <= val min ts   [coverage: all 30 training-side attack captures x every fold and seed]   (fold_loader.py:73)
+[INFO] D known limitation: campus state resets at each hourly file boundary: features are causal but restart every file; affects realism of the first minute per file, not leakage   (features.py:?)
+
+===== section E =====
+[PASS] E no label / id / tool / lab / address / name / answer-side column among the 26 model features: 26 features: name_len, sub_len, n_labels, max_label, mean_label, std_label, frac_long_labels, sub_entropy, digit_ratio, hex_ratio, pure_hex, b32_ratio, upper_ratio, nonascii_ratio, vowel_consonant_ratio, max_alpha_run, max_consonant_run, max_digit_run, max_same_run, win_queries, win_unique_subs, win_unique_ratio, hist_mean_entropy, hist_mean_sub_len, hist_max_sub_len, hist_unique_ratio   [coverage: the full model feature list]   (fold_loader.py:29)
+[PASS] E feature extractor never reads labels or folder names: extract_pcap(path) takes only the pcap; no label/tool token in code   [coverage: whole features.py source]   (features.py:209)
+[PASS] E model input is exactly the 26 features (train, val, test, campus cache): train_eval builds X from F = FEATURES_26 only; campus cache stores exactly FEATURES_26 (asserted at load)   [coverage: train_eval.py source]   (train_eval.py:133)
+[PASS] E shuffled-label control (LOTO/iodine, 600k train sample, held-out iodine + campus test sample): test AUC with real labels 0.9999 | with SHUFFLED labels 0.4798 (must be ~0.5)   [coverage: one fold executed (LOTO/iodine, seed 0), 600k training sample]
+
+===== section F =====
+[PASS] F benign undersampling only in the training partition: code inspection   [coverage: source code]   (fold_loader.py:142)
+[PASS] F class weights computed from training labels only: code inspection   [coverage: source code]   (train_eval.py:130)
+[PASS] F hyperparameters fixed in code (no tuning loop over test results): code inspection   [coverage: source code]   (train_eval.py:131)
+[PASS] F no scaler / feature selection fitted on data (tree model on raw features): code inspection   [coverage: source code]   (train_eval.py)
+[PASS] F campus validation/test rows are complete (never sampled): row counts == host map totals (executed): Campus.partition() asserted every partition's row count for every seed   [coverage: all 5 seeds]   (campus_cache.py:79)
+[PASS] F thresholds use exactly the validation benign scores and run before any test data (executed): call order: load:train -> load:val -> predict_campus -> thresholds -> load:test -> predict_campus | campus rows predicted for the threshold == validation indices (3,635,630): True | threshold inputs identical to the model's validation-benign scores (top1m 90,000, campus 3,635,630): True   [coverage: one fold executed end to end (LOTO/dnspot, seed 0); every fold runs this same function]   (train_eval.py:142)
+[PASS] C top-1M clean subset actually used is domain-disjoint from top-1M training (executed): top-1M test rows 210,000, clean 199,919; row identities selected by train_eval (positions in the test array) == independently rebuilt all/clean subsets: True; scores passed to the FPR blocks == exactly those rows' scores in order: True; clean domains also in training: 0; every dropped row's domain is in training: True   [coverage: one fold executed (LOTO/dnspot, seed 0)]   (train_eval.py:91)
+[INFO] F human model selection after seeing test results: cannot be checked by code: protocol = every run is kept (run_id), the config is fixed before the run, and any later change is reported as a new run, never as a replacement
+
+===== section G =====
+[PASS] G split caches built from the current feature files: fingerprint now e21d664421d3 vs saved e21d664421d3   [coverage: all feature files + provenance]   (splits.py:26)
+[PASS] G campus cache current and feature list identical: Campus() load asserts both   [coverage: whole cache]   (campus_cache.py:73)
+   running campus cache == loader comparison (30-45 min) ...
+LOLO/lab_chen seed0 campus train: cache 1,993,605 rows, loader 1,993,605 rows, identical=True
+LOLO/lab_chen seed0 campus val: cache 3,635,630 rows, loader 3,635,630 rows, identical=True
+LOLO/lab_chen seed0 campus test: cache 7,189,019 rows, loader 7,189,019 rows, identical=True
+CAMPUS CACHE == VERIFIED LOADER
+[PASS] G campus cache == verified loader (values, order, partitions): executed now: train / val / test rows identical in value and order   [coverage: LOLO/lab_chen seed 0 (one fold-seed; not exhaustive)]   (campus_cache.py:99)
+[PASS] G results reused only from an identical run (code + data + split fingerprint): run_id = sha256(data fingerprint + train_eval/fold_loader/campus_cache/splits code + folds.csv)   [coverage: code check of the reuse rule]   (train_eval.py:38)
+
+SUMMARY (57035 s): PASS 27, INFO 3, FAIL 1, WARN 1
+  FAIL [B] byte-identical pcaps (md5) among used captures: 1 duplicates in use; 1 duplicate file(s) excluded at build: malicious/dnscat2/dnscat_cname_up.pcapng
+  WARN [C] top-1M: registered domains in both train and test files: seed 0: 2,926 shared domains / 2,926 (src, domain) pairs of 190,321 test domains; seed 1: 2,814 shared domains / 2,814 (src, domain) pairs of 192,026 test domains; seed 2: 2,784 shared domains / 2,784 (src, domain) pairs of 177,915 test domains; seed 3: 2,884 shared domains / 2,884 (src, domain) pairs of 190,225 test domains; seed 4: 2,870 shared domains / 2,870 (src, domain) pairs of 190,078 test domains; examples: ['0024ad98dd.com', '003store.com', '0calc.com']
+report: ~/dns-exfiltration-ids/v2/data/audit/leakage_audit_20261209_200948_058804_76800.md
+exit code 1 (0 = no FAIL/ERROR, 1 = at least one FAIL, 2 = at least one ERROR / audit incomplete)

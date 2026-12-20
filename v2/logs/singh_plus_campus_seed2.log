@@ -1,0 +1,38 @@
+seed 2 FRAC 1: caps of the other 11 folds {191: 11} -> using cap 191
+campus train rows 1,997,821 from 12,116 train hosts (val/test hosts excluded: verified)
+non-campus train rows identical to the original Singh plan: top-1M 720,000, tunnel 837,675
+trained in 54s, rows {'benign': 2717821, 'attack': 837675, 'campus': 1997821}
+  A_original                     thresholds {'fixed_0.5': '0.5', 'pooled_1pct': '2.09618e-07', 'worst_1pct': '2.09618e-07', 'worst_0.1pct': '1.95515e-06'}
+  B_calibration_only             thresholds {'fixed_0.5': '0.5', 'pooled_1pct': '0.995503', 'worst_1pct': '0.99586', 'worst_0.1pct': '0.999951'}
+  C_training_plus_calibration    thresholds {'fixed_0.5': '0.5', 'pooled_1pct': '7.17744e-07', 'worst_1pct': '7.53636e-07', 'worst_0.1pct': '0.00186716'}
+  validation basis rows: B {'top1m': 90000, 'campus': 3696233} | C {'top1m': 90000, 'campus': 3696233}
+external features: all 12 feature hashes match the seed-0 reference
+original Singh model reproduces its saved external alert counts (both rules, all 12 captures)
+
+=== seed 2, FRAC 1: same rows for all three conditions (campus test hosts 3,462) ===
+--- worst_1pct ---
+  metric                                          A original  B calib only  C train+calib
+  campus TEST hosts FPR                              42.6248%       1.0535%       1.0500%
+  campus TEST hosts alarmed                             3,310         1,789         2,479
+  top-1M test FPR (diagnostic)                        1.0777%       0.0000%       0.1121%
+  Tianjin daily FPR                                  73.1625%       1.8923%       0.9224%
+  Tianjin ALEXA FPR                                  99.0322%      32.3141%       4.8086%
+  ext tunnel recall (all, Tianjin-dominated)        100.0000%      98.8688%      99.9728%
+  dmachard recall (n=553)                           100.0000%      97.6492%      99.4575%
+  DET recall                                        100.0000%      96.7132%     100.0000%
+  dns_shell recall                                  100.0000%      99.9800%      99.9627%
+  iodine (dmachard, n=12)                           100.0000%      33.3333%      83.3333%
+--- worst_0.1pct ---
+  metric                                          A original  B calib only  C train+calib
+  campus TEST hosts FPR                              12.8979%       0.1537%       0.0509%
+  campus TEST hosts alarmed                             3,068           901           504
+  top-1M test FPR (diagnostic)                        0.1310%       0.0000%       0.0000%
+  Tianjin daily FPR                                  30.3358%       0.6116%       0.0362%
+  Tianjin ALEXA FPR                                  93.7738%       0.0538%       0.4075%
+  ext tunnel recall (all, Tianjin-dominated)         99.9991%      67.1918%      99.5366%
+  dmachard recall (n=553)                            99.8192%      96.9259%      98.5533%
+  DET recall                                        100.0000%       2.6535%      98.8375%
+  dns_shell recall                                  100.0000%      99.9733%      99.9014%
+  iodine (dmachard, n=12)                            91.6667%      25.0000%      41.6667%
+
+saved /Users/kamal/dns-exfiltration-ids/v2/data/singh_plus_campus/frac1/seed2/result.json  (171s total)

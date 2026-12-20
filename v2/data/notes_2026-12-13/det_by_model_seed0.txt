@@ -1,0 +1,13 @@
+DET capture det_a_up.pcap, seed 0, queries 38365, rule worst_0.1pct
+LOLO_lab_chen                  alerts      0  recall   0.00%
+LOLO_lab_daumel                alerts  37775  recall  98.46%
+LOLO_lab_gao                   alerts  37817  recall  98.57%
+LOLO_lab_singh                 alerts  38365  recall 100.00%
+LOTO_cobaltstrike              alerts  38365  recall 100.00%
+LOTO_dns2tcp                   alerts  37757  recall  98.42%
+LOTO_dnscat2                   alerts   4020  recall  10.48%
+LOTO_dnsexfiltrator            alerts  37775  recall  98.46%
+LOTO_dnspot                    alerts  37768  recall  98.44%
+LOTO_iodine                    alerts   3755  recall   9.79%
+LOTO_ozymandns                 alerts  38019  recall  99.10%
+LOTO_tcp_over_dns              alerts  37770  recall  98.45%

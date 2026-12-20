@@ -1,0 +1,39 @@
+seed 0 thresholds: {'orig_1pct': '2.12101e-07', 'orig_0.1pct': '5.76126e-06', 'cal_time_1pct': '0.991654', 'cal_time_0.1pct': '0.999965', 'cal_hosts_1pct': '0.974055', 'cal_hosts_0.1pct': '0.999959'}
+model sha256 OK: 279dd250be125940 ...
+pre-check OK: all 12 captures ready
+  tunnel dmachard      dns2tcp.pcap                             queries       22  OK: saved score_pcap result reproduced (2 copy/copies)  feat 875d605b3d65
+  tunnel dmachard      dnscat2.pcap                             queries       12  OK: saved score_pcap result reproduced (2 copy/copies)  feat 1d25e639fbfb
+  tunnel dmachard      dnsextrator.pcap                         queries       14  OK: saved score_pcap result reproduced (2 copy/copies)  feat ce107759349a
+  tunnel dmachard      iodine.pcap                              queries       12  OK: saved score_pcap result reproduced (2 copy/copies)  feat f38e6ba5445c
+  tunnel dmachard      sods.pcap                                queries      493  OK: saved score_pcap result reproduced (2 copy/copies)  feat daa764369ccb
+  tunnel tianjin       det_a_up.pcap                            queries   38,365  OK: saved score_pcap result reproduced (1 copy/copies)  feat 456941747758
+  tunnel tianjin       dnsshell_txt_down.pcap                   queries   12,500  OK: saved score_pcap result reproduced (1 copy/copies)  feat b4bbf6afe660
+  tunnel tianjin       dnsshell_txt_up.pcap                     queries   62,529  OK: saved score_pcap result reproduced (1 copy/copies)  feat 32b7c256a04e
+  benign tianjin_daily daily_dns_00001_20210801210619.pcap      queries  274,501  OK: saved score_pcap result reproduced (1 copy/copies)  feat c7bdf10fe174
+  benign tianjin_daily daily_dns_00002_20210802150257.pcap      queries  300,165  OK: saved score_pcap result reproduced (1 copy/copies)  feat 278c94970267
+  benign tianjin_daily daily_dns_00003_20210803112034.pcap      queries  223,688  OK: saved score_pcap result reproduced (1 copy/copies)  feat dcc35695ed28
+  benign tianjin_ALEXA ALEXA.pcap                               queries   68,710  OK: saved score_pcap result reproduced (1 copy/copies)  feat c5167f14c40f
+
+=== per capture: % of queries alerted (tunnel = recall, benign = FPR) ===
+  kind        source                             capture  queries  orig_1pct  orig_0.1pct  cal_time_1pct  cal_time_0.1pct  cal_hosts_1pct  cal_hosts_0.1pct
+tunnel      dmachard                        dns2tcp.pcap       22    100.000      100.000        100.000           86.364         100.000            90.909
+tunnel      dmachard                        dnscat2.pcap       12    100.000      100.000        100.000           83.333         100.000            83.333
+tunnel      dmachard                    dnsextrator.pcap       14    100.000      100.000        100.000           92.857         100.000            92.857
+tunnel      dmachard                         iodine.pcap       12     91.667       91.667         41.667           25.000          41.667            25.000
+tunnel      dmachard                           sods.pcap      493    100.000      100.000         99.797           99.189          99.797            99.189
+tunnel       tianjin                       det_a_up.pcap    38365    100.000      100.000         99.612           98.639          99.614            98.712
+tunnel       tianjin              dnsshell_txt_down.pcap    12500    100.000      100.000         99.872           99.864          99.872            99.864
+tunnel       tianjin                dnsshell_txt_up.pcap    62529    100.000      100.000         99.998           99.992          99.998            99.992
+benign tianjin_daily daily_dns_00001_20210801210619.pcap   274501     71.770       48.647          1.862            0.042           1.961             0.044
+benign tianjin_daily daily_dns_00002_20210802150257.pcap   300165     72.279       47.935          2.168            0.051           2.320             0.057
+benign tianjin_daily daily_dns_00003_20210803112034.pcap   223688     79.213       58.511          1.797            0.041           1.841             0.051
+benign tianjin_ALEXA                          ALEXA.pcap    68710     99.604       92.431          4.149            0.052          66.970             0.074
+
+=== pooled (% of queries alerted) ===
+  TUNNEL dmachard (env-independent for this model)        n=     553 | orig_1pct 99.819% | orig_0.1pct 99.819% | cal_time_1pct 98.553% | cal_time_0.1pct 96.564% | cal_hosts_1pct 98.553% | cal_hosts_0.1pct 96.745%
+  TUNNEL tianjin (Chen lab network: seen by this model)   n= 113,394 | orig_1pct 100.000% | orig_0.1pct 100.000% | cal_time_1pct 99.854% | cal_time_0.1pct 99.520% | cal_hosts_1pct 99.854% | cal_hosts_0.1pct 99.545%
+  TUNNEL all external (dominated by tianjin)              n= 113,947 | orig_1pct 99.999% | orig_0.1pct 99.999% | cal_time_1pct 99.847% | cal_time_0.1pct 99.506% | cal_hosts_1pct 99.848% | cal_hosts_0.1pct 99.531%
+  BENIGN tianjin daily (not used for calibration) -> FPR  n= 798,354 | orig_1pct 74.047% | orig_0.1pct 51.143% | cal_time_1pct 1.959% | cal_time_0.1pct 0.045% | cal_hosts_1pct 2.062% | cal_hosts_0.1pct 0.051%
+  BENIGN tianjin ALEXA (reported separately)              n=  68,710 | orig_1pct 99.604% | orig_0.1pct 92.431% | cal_time_1pct 4.149% | cal_time_0.1pct 0.052% | cal_hosts_1pct 66.970% | cal_hosts_0.1pct 0.074%
+
+seed 0: all 12 captures passed the fail-closed checks.

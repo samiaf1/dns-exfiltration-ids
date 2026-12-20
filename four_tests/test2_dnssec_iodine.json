@@ -1,0 +1,37 @@
+{
+  "pcap": "four_tests/dnssec_iodine.pcap",
+  "seed": 0,
+  "tool_rule": "iodine",
+  "queries": 1459,
+  "skipped": {
+    "non-DNS payload on port 53": 1
+  },
+  "results": [
+    {
+      "model": "LOTO_iodine",
+      "queries": 1459,
+      "thresholds": {
+        "worst_0.1pct": 0.00210710786870828,
+        "fixed_0.5": 0.5
+      },
+      "worst_0.1pct": {
+        "alerts": 58,
+        "alert_rate": 0.0398,
+        "seconds_to_first_alert": 7.8,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "tunnel.lab": 58
+        }
+      },
+      "fixed_0.5": {
+        "alerts": 53,
+        "alert_rate": 0.0363,
+        "seconds_to_first_alert": 7.8,
+        "keys_alerted": 1,
+        "top_alerted_domains": {
+          "tunnel.lab": 53
+        }
+      }
+    }
+  ]
+}
